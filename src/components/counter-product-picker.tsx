@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { Icon } from "@/components/icons";
 import { formatCurrency } from "@/lib/format";
 
@@ -29,6 +29,7 @@ export function CounterProductPicker({
   onSelect: (product: PickerProduct) => void;
   placeholder?: string;
 }) {
+  const listboxId = useId();
   const containerRef = useRef<HTMLDivElement | null>(null);
   const selectedProduct = useMemo(
     () => products.find((p) => p.id === selectedId) ?? null,
@@ -108,7 +109,9 @@ export function CounterProductPicker({
             setQuery(e.target.value);
             if (!open) setOpen(true);
           }}
+          role="combobox"
           aria-expanded={open}
+          aria-controls={listboxId}
           aria-autocomplete="list"
           required={!selectedId}
         />
@@ -126,7 +129,7 @@ export function CounterProductPicker({
       </div>
 
       {open ? (
-        <div className="rt-picker__dropdown" role="listbox">
+        <div id={listboxId} className="rt-picker__dropdown" role="listbox">
           {query.trim() ? (
             <div className="rt-picker__search-list">
               {searchMatches.length === 0 ? (

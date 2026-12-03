@@ -233,6 +233,12 @@ export function AdminSection({ section, role }: { section: AdminSectionKey; role
   const [query, setQuery] = useState("");
   const [rangePreset, setRangePreset] = useState("month");
   const [quoteFilter, setQuoteFilter] = useState("all");
+  const [prevSection, setPrevSection] = useState(section);
+  if (prevSection !== section) {
+    setPrevSection(section);
+    setQuery("");
+    setQuoteFilter("all");
+  }
   const [reportFrom, setReportFrom] = useState(() => dateRangeFor("month").from);
   const [reportTo, setReportTo] = useState(todayString());
   const [loadError, setLoadError] = useState("");
@@ -322,8 +328,13 @@ export function AdminSection({ section, role }: { section: AdminSectionKey; role
     } finally { setLoading(false); }
   }, [section, rangePreset, reportFrom, reportTo, router]);
 
-  useEffect(() => { void refresh(); }, [refresh]);
-  useEffect(() => { setQuery(""); setQuoteFilter("all"); }, [section]);
+  useEffect(() => {
+    let active = true;
+    queueMicrotask(() => {
+      if (active) void refresh();
+    });
+    return () => { active = false; };
+  }, [refresh]);
   useEffect(() => {
     if (!toast) return;
     const timer = window.setTimeout(() => setToast(null), 3600);
@@ -366,7 +377,7 @@ export function AdminSection({ section, role }: { section: AdminSectionKey; role
       return;
     }
     if (channel === "email") {
-      window.location.href = `mailto:${email ?? ""}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(url)}`;
+      window.location.assign(`mailto:${email ?? ""}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(url)}`);
       return;
     }
     try {
