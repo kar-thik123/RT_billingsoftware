@@ -1,0 +1,3 @@
+{
+  "/api/quotations/[token]/revisions/route": "app/api/quotations/[token]/revisions/route.js"
+}

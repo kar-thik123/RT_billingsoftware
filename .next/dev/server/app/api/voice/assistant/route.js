@@ -1,0 +1,11 @@
+var R=require("../../../../chunks/[turbopack]_runtime.js")("server/app/api/voice/assistant/route.js")
+R.c("server/chunks/[root-of-the-server]__1dhgrjmfmg8z6._.js")
+R.c("server/chunks/node_modules_next_1s0cl5eoqe5cf._.js")
+R.c("server/chunks/node_modules_drizzle-orm_08-psa2al08fy._.js")
+R.c("server/chunks/node_modules_zod_v4_classic_1jzzveisajmim._.js")
+R.c("server/chunks/node_modules_zod_v4_core_0yfsh0dphquad._.js")
+R.c("server/chunks/node_modules_zod_v4_locales_0on3-qho2_wkm._.js")
+R.c("server/chunks/[externals]_pg_1ve3oz33vol1o._.js")
+R.c("server/chunks/_next-internal_server_app_api_voice_assistant_route_actions_03drnb4hwynqf.js")
+R.m("[project]/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/src/app/api/voice/assistant/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)")
+module.exports=R.m("[project]/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/src/app/api/voice/assistant/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)").exports

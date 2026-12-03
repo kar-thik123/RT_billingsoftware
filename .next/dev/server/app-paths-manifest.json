@@ -1,0 +1,18 @@
+{
+  "/(app)/[section]/page": "app/(app)/[section]/page.js",
+  "/api/catalog/categories/[id]/route": "app/api/catalog/categories/[id]/route.js",
+  "/api/catalog/products/[id]/route": "app/api/catalog/products/[id]/route.js",
+  "/api/catalog/products/route": "app/api/catalog/products/route.js",
+  "/api/customers/route": "app/api/customers/route.js",
+  "/api/dashboard/route": "app/api/dashboard/route.js",
+  "/api/events/route": "app/api/events/route.js",
+  "/api/invoices/route": "app/api/invoices/route.js",
+  "/api/payments/route": "app/api/payments/route.js",
+  "/api/quotations/[token]/revisions/route": "app/api/quotations/[token]/revisions/route.js",
+  "/api/quotations/[token]/share/route": "app/api/quotations/[token]/share/route.js",
+  "/api/quotations/route": "app/api/quotations/route.js",
+  "/api/reports/route": "app/api/reports/route.js",
+  "/api/settings/route": "app/api/settings/route.js",
+  "/login/page": "app/login/page.js",
+  "/page": "app/page.js"
+}
