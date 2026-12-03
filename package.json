@@ -6,7 +6,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "seed:prices": "node scripts/seed-price-list.mjs"
   },
   "dependencies": {
     "@types/pdfkit": "^0.17.7",

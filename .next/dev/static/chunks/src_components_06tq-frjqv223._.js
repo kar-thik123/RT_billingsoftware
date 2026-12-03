@@ -18,6 +18,7 @@ var _s = __turbopack_context__.k.signature();
 ;
 function CounterProductPicker({ products, selectedId, orderPricingTier, onSelect, placeholder = "Select counter & product (type to search)…" }) {
     _s();
+    const listboxId = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useId"])();
     const containerRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(null);
     const selectedProduct = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useMemo"])({
         "CounterProductPicker.useMemo[selectedProduct]": ()=>products.find({
@@ -111,12 +112,14 @@ function CounterProductPicker({ products, selectedId, orderPricingTier, onSelect
                             setQuery(e.target.value);
                             if (!open) setOpen(true);
                         },
+                        role: "combobox",
                         "aria-expanded": open,
+                        "aria-controls": listboxId,
                         "aria-autocomplete": "list",
                         required: !selectedId
                     }, void 0, false, {
                         fileName: "[project]/src/components/counter-product-picker.tsx",
-                        lineNumber: 97,
+                        lineNumber: 98,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -136,21 +139,22 @@ function CounterProductPicker({ products, selectedId, orderPricingTier, onSelect
                             }
                         }, void 0, false, {
                             fileName: "[project]/src/components/counter-product-picker.tsx",
-                            lineNumber: 124,
+                            lineNumber: 127,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/counter-product-picker.tsx",
-                        lineNumber: 115,
+                        lineNumber: 118,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/counter-product-picker.tsx",
-                lineNumber: 96,
+                lineNumber: 97,
                 columnNumber: 7
             }, this),
             open ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                id: listboxId,
                 className: "rt-picker__dropdown",
                 role: "listbox",
                 children: query.trim() ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -160,7 +164,7 @@ function CounterProductPicker({ products, selectedId, orderPricingTier, onSelect
                         children: "No matching counter items or flavours found."
                     }, void 0, false, {
                         fileName: "[project]/src/components/counter-product-picker.tsx",
-                        lineNumber: 133,
+                        lineNumber: 136,
                         columnNumber: 17
                     }, this) : searchMatches.map((p)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                             type: "button",
@@ -178,7 +182,7 @@ function CounterProductPicker({ products, selectedId, orderPricingTier, onSelect
                                             children: p.name
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/counter-product-picker.tsx",
-                                            lineNumber: 147,
+                                            lineNumber: 150,
                                             columnNumber: 23
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -189,13 +193,13 @@ function CounterProductPicker({ products, selectedId, orderPricingTier, onSelect
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/counter-product-picker.tsx",
-                                            lineNumber: 148,
+                                            lineNumber: 151,
                                             columnNumber: 23
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/counter-product-picker.tsx",
-                                    lineNumber: 146,
+                                    lineNumber: 149,
                                     columnNumber: 21
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -207,18 +211,18 @@ function CounterProductPicker({ products, selectedId, orderPricingTier, onSelect
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/counter-product-picker.tsx",
-                                    lineNumber: 150,
+                                    lineNumber: 153,
                                     columnNumber: 21
                                 }, this)
                             ]
                         }, p.id, true, {
                             fileName: "[project]/src/components/counter-product-picker.tsx",
-                            lineNumber: 136,
+                            lineNumber: 139,
                             columnNumber: 19
                         }, this))
                 }, void 0, false, {
                     fileName: "[project]/src/components/counter-product-picker.tsx",
-                    lineNumber: 131,
+                    lineNumber: 134,
                     columnNumber: 13
                 }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                     className: "rt-picker__cascade",
@@ -231,7 +235,7 @@ function CounterProductPicker({ products, selectedId, orderPricingTier, onSelect
                                     children: "1. Counter"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/counter-product-picker.tsx",
-                                    lineNumber: 158,
+                                    lineNumber: 161,
                                     columnNumber: 17
                                 }, this),
                                 categories.map((cat)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -244,7 +248,7 @@ function CounterProductPicker({ products, selectedId, orderPricingTier, onSelect
                                                 children: cat.name
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/counter-product-picker.tsx",
-                                                lineNumber: 167,
+                                                lineNumber: 170,
                                                 columnNumber: 21
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -252,19 +256,19 @@ function CounterProductPicker({ products, selectedId, orderPricingTier, onSelect
                                                 children: cat.items.length
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/counter-product-picker.tsx",
-                                                lineNumber: 168,
+                                                lineNumber: 171,
                                                 columnNumber: 21
                                             }, this)
                                         ]
                                     }, cat.name, true, {
                                         fileName: "[project]/src/components/counter-product-picker.tsx",
-                                        lineNumber: 160,
+                                        lineNumber: 163,
                                         columnNumber: 19
                                     }, this))
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/counter-product-picker.tsx",
-                            lineNumber: 157,
+                            lineNumber: 160,
                             columnNumber: 15
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -279,7 +283,7 @@ function CounterProductPicker({ products, selectedId, orderPricingTier, onSelect
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/counter-product-picker.tsx",
-                                    lineNumber: 173,
+                                    lineNumber: 176,
                                     columnNumber: 17
                                 }, this),
                                 childItems.map((p)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -298,7 +302,7 @@ function CounterProductPicker({ products, selectedId, orderPricingTier, onSelect
                                                         children: p.name
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/counter-product-picker.tsx",
-                                                        lineNumber: 186,
+                                                        lineNumber: 189,
                                                         columnNumber: 23
                                                     }, this),
                                                     p.description ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -306,13 +310,13 @@ function CounterProductPicker({ products, selectedId, orderPricingTier, onSelect
                                                         children: p.description
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/counter-product-picker.tsx",
-                                                        lineNumber: 187,
+                                                        lineNumber: 190,
                                                         columnNumber: 40
                                                     }, this) : null
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/counter-product-picker.tsx",
-                                                lineNumber: 185,
+                                                lineNumber: 188,
                                                 columnNumber: 21
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -324,40 +328,44 @@ function CounterProductPicker({ products, selectedId, orderPricingTier, onSelect
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/counter-product-picker.tsx",
-                                                lineNumber: 189,
+                                                lineNumber: 192,
                                                 columnNumber: 21
                                             }, this)
                                         ]
                                     }, p.id, true, {
                                         fileName: "[project]/src/components/counter-product-picker.tsx",
-                                        lineNumber: 175,
+                                        lineNumber: 178,
                                         columnNumber: 19
                                     }, this))
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/counter-product-picker.tsx",
-                            lineNumber: 172,
+                            lineNumber: 175,
                             columnNumber: 15
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/counter-product-picker.tsx",
-                    lineNumber: 156,
+                    lineNumber: 159,
                     columnNumber: 13
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/components/counter-product-picker.tsx",
-                lineNumber: 129,
+                lineNumber: 132,
                 columnNumber: 9
             }, this) : null
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/counter-product-picker.tsx",
-        lineNumber: 95,
+        lineNumber: 96,
         columnNumber: 5
     }, this);
 }
-_s(CounterProductPicker, "cNxQCfrytYXM2VxwcVlTjmEniT8=");
+_s(CounterProductPicker, "mc4EZNs0LBdS2coRa88mEYK3M7Q=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useId"]
+    ];
+});
 _c = CounterProductPicker;
 var _c;
 __turbopack_context__.k.register(_c, "CounterProductPicker");

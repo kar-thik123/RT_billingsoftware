@@ -187,7 +187,7 @@ function StatusPill({ status }) {
         children: label
     }, void 0, false, {
         fileName: "[project]/src/components/admin-section.tsx",
-        lineNumber: 197,
+        lineNumber: 198,
         columnNumber: 10
     }, this);
 }
@@ -202,7 +202,7 @@ function Heading({ eyebrow, title, subtitle, actions }) {
                         children: eyebrow
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 200,
+                        lineNumber: 201,
                         columnNumber: 49
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
@@ -210,7 +210,7 @@ function Heading({ eyebrow, title, subtitle, actions }) {
                         children: title
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 200,
+                        lineNumber: 201,
                         columnNumber: 85
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -218,13 +218,13 @@ function Heading({ eyebrow, title, subtitle, actions }) {
                         children: subtitle
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 200,
+                        lineNumber: 201,
                         columnNumber: 124
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/admin-section.tsx",
-                lineNumber: 200,
+                lineNumber: 201,
                 columnNumber: 44
             }, this),
             actions ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -232,13 +232,13 @@ function Heading({ eyebrow, title, subtitle, actions }) {
                 children: actions
             }, void 0, false, {
                 fileName: "[project]/src/components/admin-section.tsx",
-                lineNumber: 200,
+                lineNumber: 201,
                 columnNumber: 184
             }, this) : null
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/admin-section.tsx",
-        lineNumber: 200,
+        lineNumber: 201,
         columnNumber: 10
     }, this);
 }
@@ -263,20 +263,20 @@ function Modal({ title, subtitle, wide, onClose, children }) {
                                     children: title
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 203,
+                                    lineNumber: 204,
                                     columnNumber: 270
                                 }, this),
                                 subtitle ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                     children: subtitle
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 203,
+                                    lineNumber: 204,
                                     columnNumber: 298
                                 }, this) : null
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 203,
+                            lineNumber: 204,
                             columnNumber: 265
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -289,30 +289,30 @@ function Modal({ title, subtitle, wide, onClose, children }) {
                                 size: 15
                             }, void 0, false, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 203,
+                                lineNumber: 204,
                                 columnNumber: 412
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 203,
+                            lineNumber: 204,
                             columnNumber: 329
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 203,
+                    lineNumber: 204,
                     columnNumber: 232
                 }, this),
                 children
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/admin-section.tsx",
-            lineNumber: 203,
+            lineNumber: 204,
             columnNumber: 124
         }, this)
     }, void 0, false, {
         fileName: "[project]/src/components/admin-section.tsx",
-        lineNumber: 203,
+        lineNumber: 204,
         columnNumber: 10
     }, this);
 }
@@ -328,38 +328,38 @@ function EmptyState({ title, copy, icon = "empty", action }) {
                         size: 18
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 206,
+                        lineNumber: 207,
                         columnNumber: 78
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 206,
+                    lineNumber: 207,
                     columnNumber: 44
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
                     children: title
                 }, void 0, false, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 206,
+                    lineNumber: 207,
                     columnNumber: 114
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                     children: copy
                 }, void 0, false, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 206,
+                    lineNumber: 207,
                     columnNumber: 130
                 }, this),
                 action
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/admin-section.tsx",
-            lineNumber: 206,
+            lineNumber: 207,
             columnNumber: 39
         }, this)
     }, void 0, false, {
         fileName: "[project]/src/components/admin-section.tsx",
-        lineNumber: 206,
+        lineNumber: 207,
         columnNumber: 10
     }, this);
 }
@@ -372,7 +372,7 @@ function SearchBox({ value, onChange, placeholder = "Search by name, reference o
                 size: 14
             }, void 0, false, {
                 fileName: "[project]/src/components/admin-section.tsx",
-                lineNumber: 209,
+                lineNumber: 210,
                 columnNumber: 42
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -383,13 +383,13 @@ function SearchBox({ value, onChange, placeholder = "Search by name, reference o
                 "aria-label": placeholder
             }, void 0, false, {
                 fileName: "[project]/src/components/admin-section.tsx",
-                lineNumber: 209,
+                lineNumber: 210,
                 columnNumber: 74
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/admin-section.tsx",
-        lineNumber: 209,
+        lineNumber: 210,
         columnNumber: 10
     }, this);
 }
@@ -404,7 +404,7 @@ function Metric({ label, value, caption, icon, tone }) {
                         children: label
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 212,
+                        lineNumber: 213,
                         columnNumber: 75
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -414,18 +414,18 @@ function Metric({ label, value, caption, icon, tone }) {
                             size: 15
                         }, void 0, false, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 212,
+                            lineNumber: 213,
                             columnNumber: 141
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 212,
+                        lineNumber: 213,
                         columnNumber: 95
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/admin-section.tsx",
-                lineNumber: 212,
+                lineNumber: 213,
                 columnNumber: 43
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -433,7 +433,7 @@ function Metric({ label, value, caption, icon, tone }) {
                 children: value
             }, void 0, false, {
                 fileName: "[project]/src/components/admin-section.tsx",
-                lineNumber: 212,
+                lineNumber: 213,
                 columnNumber: 184
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -441,13 +441,13 @@ function Metric({ label, value, caption, icon, tone }) {
                 children: caption
             }, void 0, false, {
                 fileName: "[project]/src/components/admin-section.tsx",
-                lineNumber: 212,
+                lineNumber: 213,
                 columnNumber: 227
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/admin-section.tsx",
-        lineNumber: 212,
+        lineNumber: 213,
         columnNumber: 10
     }, this);
 }
@@ -471,6 +471,12 @@ function AdminSection({ section, role }) {
     const [query, setQuery] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])("");
     const [rangePreset, setRangePreset] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])("month");
     const [quoteFilter, setQuoteFilter] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])("all");
+    const [prevSection, setPrevSection] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])(section);
+    if (prevSection !== section) {
+        setPrevSection(section);
+        setQuery("");
+        setQuoteFilter("all");
+    }
     const [reportFrom, setReportFrom] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])(()=>dateRangeFor("month").from);
     const [reportTo, setReportTo] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])(todayString());
     const [loadError, setLoadError] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])("");
@@ -566,15 +572,15 @@ function AdminSection({ section, role }) {
         router
     ]);
     (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"])(()=>{
-        void refresh();
+        let active = true;
+        queueMicrotask(()=>{
+            if (active) void refresh();
+        });
+        return ()=>{
+            active = false;
+        };
     }, [
         refresh
-    ]);
-    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"])(()=>{
-        setQuery("");
-        setQuoteFilter("all");
-    }, [
-        section
     ]);
     (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"])(()=>{
         if (!toast) return;
@@ -635,7 +641,7 @@ function AdminSection({ section, role }) {
             return;
         }
         if (channel === "email") {
-            window.location.href = `mailto:${email ?? ""}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(url)}`;
+            window.location.assign(`mailto:${email ?? ""}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(url)}`);
             return;
         }
         try {
@@ -780,14 +786,14 @@ function AdminSection({ section, role }) {
                     size: 14
                 }, void 0, false, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 507,
+                    lineNumber: 519,
                     columnNumber: 120
                 }, this),
                 " Add customer"
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/admin-section.tsx",
-            lineNumber: 507,
+            lineNumber: 519,
             columnNumber: 41
         }, this);
         if (section === "events") return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -802,14 +808,14 @@ function AdminSection({ section, role }) {
                     size: 14
                 }, void 0, false, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 508,
+                    lineNumber: 520,
                     columnNumber: 146
                 }, this),
                 " Add event"
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/admin-section.tsx",
-            lineNumber: 508,
+            lineNumber: 520,
             columnNumber: 38
         }, this);
         if (section === "catalog" && isAdmin) return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Fragment"], {
@@ -823,14 +829,14 @@ function AdminSection({ section, role }) {
                             size: 13
                         }, void 0, false, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 509,
+                            lineNumber: 521,
                             columnNumber: 133
                         }, this),
                         " Add counter"
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 509,
+                    lineNumber: 521,
                     columnNumber: 52
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -842,20 +848,20 @@ function AdminSection({ section, role }) {
                             size: 14
                         }, void 0, false, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 509,
+                            lineNumber: 521,
                             columnNumber: 262
                         }, this),
                         " Add product"
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 509,
+                    lineNumber: 521,
                     columnNumber: 184
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/admin-section.tsx",
-            lineNumber: 509,
+            lineNumber: 521,
             columnNumber: 50
         }, this);
         if (section === "quotations") return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -867,14 +873,14 @@ function AdminSection({ section, role }) {
                     size: 14
                 }, void 0, false, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 510,
+                    lineNumber: 522,
                     columnNumber: 121
                 }, this),
                 " Create quotation"
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/admin-section.tsx",
-            lineNumber: 510,
+            lineNumber: 522,
             columnNumber: 42
         }, this);
         if (section === "payments") return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -886,14 +892,14 @@ function AdminSection({ section, role }) {
                     size: 14
                 }, void 0, false, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 511,
+                    lineNumber: 523,
                     columnNumber: 109
                 }, this),
                 " Record payment"
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/admin-section.tsx",
-            lineNumber: 511,
+            lineNumber: 523,
             columnNumber: 40
         }, this);
         if (section === "team" && isAdmin) return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -905,14 +911,14 @@ function AdminSection({ section, role }) {
                     size: 14
                 }, void 0, false, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 512,
+                    lineNumber: 524,
                     columnNumber: 122
                 }, this),
                 " Add team member"
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/admin-section.tsx",
-            lineNumber: 512,
+            lineNumber: 524,
             columnNumber: 47
         }, this);
         return undefined;
@@ -934,19 +940,19 @@ function AdminSection({ section, role }) {
                             size: 14
                         }, void 0, false, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 520,
+                            lineNumber: 532,
                             columnNumber: 238
                         }, this),
                         " New quotation"
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 520,
+                    lineNumber: 532,
                     columnNumber: 153
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/components/admin-section.tsx",
-                lineNumber: 520,
+                lineNumber: 532,
                 columnNumber: 14
             }, this);
         }
@@ -957,7 +963,7 @@ function AdminSection({ section, role }) {
             actions: titleActions()
         }, void 0, false, {
             fileName: "[project]/src/components/admin-section.tsx",
-            lineNumber: 522,
+            lineNumber: 534,
             columnNumber: 12
         }, this);
     }
@@ -978,7 +984,7 @@ function AdminSection({ section, role }) {
                                     children: meta.eyebrow
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 531,
+                                    lineNumber: 543,
                                     columnNumber: 46
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
@@ -989,7 +995,7 @@ function AdminSection({ section, role }) {
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 531,
+                                    lineNumber: 543,
                                     columnNumber: 87
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -997,13 +1003,13 @@ function AdminSection({ section, role }) {
                                     children: "Here’s what’s happening across your celebrations."
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 531,
+                                    lineNumber: 543,
                                     columnNumber: 244
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 531,
+                            lineNumber: 543,
                             columnNumber: 41
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1017,25 +1023,25 @@ function AdminSection({ section, role }) {
                                         size: 14
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 531,
+                                        lineNumber: 543,
                                         columnNumber: 447
                                     }, this),
                                     " New quotation"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 531,
+                                lineNumber: 543,
                                 columnNumber: 362
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 531,
+                            lineNumber: 543,
                             columnNumber: 332
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 531,
+                    lineNumber: 543,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1055,7 +1061,7 @@ function AdminSection({ section, role }) {
                                 children: "Show activity for"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 532,
+                                lineNumber: 544,
                                 columnNumber: 118
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("select", {
@@ -1068,7 +1074,7 @@ function AdminSection({ section, role }) {
                                         children: "This month"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 532,
+                                        lineNumber: 544,
                                         columnNumber: 301
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -1076,7 +1082,7 @@ function AdminSection({ section, role }) {
                                         children: "Last 30 days"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 532,
+                                        lineNumber: 544,
                                         columnNumber: 342
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -1084,7 +1090,7 @@ function AdminSection({ section, role }) {
                                         children: "Last 90 days"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 532,
+                                        lineNumber: 544,
                                         columnNumber: 386
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -1092,7 +1098,7 @@ function AdminSection({ section, role }) {
                                         children: "This year"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 532,
+                                        lineNumber: 544,
                                         columnNumber: 430
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -1100,24 +1106,24 @@ function AdminSection({ section, role }) {
                                         children: "All time"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 532,
+                                        lineNumber: 544,
                                         columnNumber: 469
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 532,
+                                lineNumber: 544,
                                 columnNumber: 190
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 532,
+                        lineNumber: 544,
                         columnNumber: 87
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 532,
+                    lineNumber: 544,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1130,7 +1136,7 @@ function AdminSection({ section, role }) {
                             icon: "quote"
                         }, void 0, false, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 534,
+                            lineNumber: 546,
                             columnNumber: 9
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(Metric, {
@@ -1141,7 +1147,7 @@ function AdminSection({ section, role }) {
                             tone: "gold"
                         }, void 0, false, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 535,
+                            lineNumber: 547,
                             columnNumber: 9
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(Metric, {
@@ -1152,7 +1158,7 @@ function AdminSection({ section, role }) {
                             tone: "green"
                         }, void 0, false, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 536,
+                            lineNumber: 548,
                             columnNumber: 9
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(Metric, {
@@ -1163,13 +1169,13 @@ function AdminSection({ section, role }) {
                             tone: "sand"
                         }, void 0, false, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 537,
+                            lineNumber: 549,
                             columnNumber: 9
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 533,
+                    lineNumber: 545,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1191,7 +1197,7 @@ function AdminSection({ section, role }) {
                                                             children: "Revenue at a glance"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 542,
+                                                            lineNumber: 554,
                                                             columnNumber: 51
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1199,13 +1205,13 @@ function AdminSection({ section, role }) {
                                                             children: "Payments collected by month"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 542,
+                                                            lineNumber: 554,
                                                             columnNumber: 103
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 542,
+                                                    lineNumber: 554,
                                                     columnNumber: 46
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1213,13 +1219,13 @@ function AdminSection({ section, role }) {
                                                     children: "Live records"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 542,
+                                                    lineNumber: 554,
                                                     columnNumber: 170
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 542,
+                                            lineNumber: 554,
                                             columnNumber: 13
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1232,20 +1238,20 @@ function AdminSection({ section, role }) {
                                                             children: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["formatCurrency"])(summary?.revenue ?? 0)
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 543,
+                                                            lineNumber: 555,
                                                             columnNumber: 72
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                             children: "within the selected period"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 543,
+                                                            lineNumber: 555,
                                                             columnNumber: 128
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 543,
+                                                    lineNumber: 555,
                                                     columnNumber: 41
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1258,27 +1264,27 @@ function AdminSection({ section, role }) {
                                                                     children: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["formatCurrency"])(maxRevenue).replace("₹", "₹")
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                                    lineNumber: 544,
+                                                                    lineNumber: 556,
                                                                     columnNumber: 75
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                     children: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["formatCurrency"])(maxRevenue / 2)
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                                    lineNumber: 544,
+                                                                    lineNumber: 556,
                                                                     columnNumber: 134
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                     children: "₹0"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                                    lineNumber: 544,
+                                                                    lineNumber: 556,
                                                                     columnNumber: 179
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 544,
+                                                            lineNumber: 556,
                                                             columnNumber: 43
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1286,23 +1292,23 @@ function AdminSection({ section, role }) {
                                                             children: [
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {}, void 0, false, {
                                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                                    lineNumber: 544,
+                                                                    lineNumber: 556,
                                                                     columnNumber: 234
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {}, void 0, false, {
                                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                                    lineNumber: 544,
+                                                                    lineNumber: 556,
                                                                     columnNumber: 242
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {}, void 0, false, {
                                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                                    lineNumber: 544,
+                                                                    lineNumber: 556,
                                                                     columnNumber: 250
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 544,
+                                                            lineNumber: 556,
                                                             columnNumber: 200
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1318,7 +1324,7 @@ function AdminSection({ section, role }) {
                                                                             title: `${item.month}: ${(0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["formatCurrency"])(item.revenue)}`
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                                            lineNumber: 544,
+                                                                            lineNumber: 556,
                                                                             columnNumber: 384
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1326,13 +1332,13 @@ function AdminSection({ section, role }) {
                                                                             children: item.month.slice(5)
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                                            lineNumber: 544,
+                                                                            lineNumber: 556,
                                                                             columnNumber: 630
                                                                         }, this)
                                                                     ]
                                                                 }, item.month, true, {
                                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                                    lineNumber: 544,
+                                                                    lineNumber: 556,
                                                                     columnNumber: 337
                                                                 }, this)) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                                 className: "empty-inline",
@@ -1343,30 +1349,30 @@ function AdminSection({ section, role }) {
                                                                 children: "Recorded payments will appear here."
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                lineNumber: 544,
+                                                                lineNumber: 556,
                                                                 columnNumber: 698
                                                             }, this)
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 544,
+                                                            lineNumber: 556,
                                                             columnNumber: 264
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 544,
+                                                    lineNumber: 556,
                                                     columnNumber: 15
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 543,
+                                            lineNumber: 555,
                                             columnNumber: 13
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 541,
+                                    lineNumber: 553,
                                     columnNumber: 11
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -1382,7 +1388,7 @@ function AdminSection({ section, role }) {
                                                             children: "Recent quotations"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 547,
+                                                            lineNumber: 559,
                                                             columnNumber: 76
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1390,13 +1396,13 @@ function AdminSection({ section, role }) {
                                                             children: "The latest proposals in your workspace"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 547,
+                                                            lineNumber: 559,
                                                             columnNumber: 126
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 547,
+                                                    lineNumber: 559,
                                                     columnNumber: 71
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -1409,19 +1415,19 @@ function AdminSection({ section, role }) {
                                                             size: 12
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 547,
+                                                            lineNumber: 559,
                                                             columnNumber: 309
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 547,
+                                                    lineNumber: 559,
                                                     columnNumber: 204
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 547,
+                                            lineNumber: 559,
                                             columnNumber: 38
                                         }, this),
                                         dashboard?.recentQuotes?.length ?? 0 ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1436,46 +1442,46 @@ function AdminSection({ section, role }) {
                                                                     children: "Reference"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                                    lineNumber: 548,
+                                                                    lineNumber: 560,
                                                                     columnNumber: 124
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                                     children: "Customer"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                                    lineNumber: 548,
+                                                                    lineNumber: 560,
                                                                     columnNumber: 142
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                                     children: "Event"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                                    lineNumber: 548,
+                                                                    lineNumber: 560,
                                                                     columnNumber: 159
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                                     children: "Amount"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                                    lineNumber: 548,
+                                                                    lineNumber: 560,
                                                                     columnNumber: 173
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                                     children: "Status"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                                    lineNumber: 548,
+                                                                    lineNumber: 560,
                                                                     columnNumber: 188
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 548,
+                                                            lineNumber: 560,
                                                             columnNumber: 120
                                                         }, this)
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 548,
+                                                        lineNumber: 560,
                                                         columnNumber: 113
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("tbody", {
@@ -1486,14 +1492,14 @@ function AdminSection({ section, role }) {
                                                                         children: quote.quotationNumber
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                                        lineNumber: 548,
+                                                                        lineNumber: 560,
                                                                         columnNumber: 282
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
                                                                         children: quote.customerName
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                                        lineNumber: 548,
+                                                                        lineNumber: 560,
                                                                         columnNumber: 339
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -1501,7 +1507,7 @@ function AdminSection({ section, role }) {
                                                                             quote.eventType || "Celebration",
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                                lineNumber: 548,
+                                                                                lineNumber: 560,
                                                                                 columnNumber: 406
                                                                             }, this),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1509,13 +1515,13 @@ function AdminSection({ section, role }) {
                                                                                 children: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["formatDate"])(quote.eventDate)
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                                lineNumber: 548,
+                                                                                lineNumber: 560,
                                                                                 columnNumber: 412
                                                                             }, this)
                                                                         ]
                                                                     }, void 0, true, {
                                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                                        lineNumber: 548,
+                                                                        lineNumber: 560,
                                                                         columnNumber: 368
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -1523,7 +1529,7 @@ function AdminSection({ section, role }) {
                                                                         children: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["formatCurrency"])(quote.totalAmount)
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                                        lineNumber: 548,
+                                                                        lineNumber: 560,
                                                                         columnNumber: 482
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -1531,34 +1537,34 @@ function AdminSection({ section, role }) {
                                                                             status: quote.status
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                                            lineNumber: 548,
+                                                                            lineNumber: 560,
                                                                             columnNumber: 555
                                                                         }, this)
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                                        lineNumber: 548,
+                                                                        lineNumber: 560,
                                                                         columnNumber: 551
                                                                     }, this)
                                                                 ]
                                                             }, quote.id, true, {
                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                lineNumber: 548,
+                                                                lineNumber: 560,
                                                                 columnNumber: 263
                                                             }, this))
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 548,
+                                                        lineNumber: 560,
                                                         columnNumber: 216
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 548,
+                                                lineNumber: 560,
                                                 columnNumber: 83
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 548,
+                                            lineNumber: 560,
                                             columnNumber: 55
                                         }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(EmptyState, {
                                             title: "Your first proposal starts here",
@@ -1570,24 +1576,24 @@ function AdminSection({ section, role }) {
                                                 children: "Create a quotation"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 548,
+                                                lineNumber: 560,
                                                 columnNumber: 788
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 548,
+                                            lineNumber: 560,
                                             columnNumber: 628
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 547,
+                                    lineNumber: 559,
                                     columnNumber: 11
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 540,
+                            lineNumber: 552,
                             columnNumber: 9
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1606,7 +1612,7 @@ function AdminSection({ section, role }) {
                                                             children: "Business at a glance"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 552,
+                                                            lineNumber: 564,
                                                             columnNumber: 76
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1614,13 +1620,13 @@ function AdminSection({ section, role }) {
                                                             children: "Across your full workspace"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 552,
+                                                            lineNumber: 564,
                                                             columnNumber: 129
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 552,
+                                                    lineNumber: 564,
                                                     columnNumber: 71
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$icons$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Icon"], {
@@ -1631,13 +1637,13 @@ function AdminSection({ section, role }) {
                                                     }
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 552,
+                                                    lineNumber: 564,
                                                     columnNumber: 195
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 552,
+                                            lineNumber: 564,
                                             columnNumber: 38
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1655,7 +1661,7 @@ function AdminSection({ section, role }) {
                                                             children: "Total bookings"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 553,
+                                                            lineNumber: 565,
                                                             columnNumber: 18
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1668,13 +1674,13 @@ function AdminSection({ section, role }) {
                                                             children: summary?.bookings ?? 0
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 553,
+                                                            lineNumber: 565,
                                                             columnNumber: 75
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 553,
+                                                    lineNumber: 565,
                                                     columnNumber: 13
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1684,7 +1690,7 @@ function AdminSection({ section, role }) {
                                                             children: "Invoices issued"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 554,
+                                                            lineNumber: 566,
                                                             columnNumber: 18
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1697,13 +1703,13 @@ function AdminSection({ section, role }) {
                                                             children: summary?.invoices ?? 0
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 554,
+                                                            lineNumber: 566,
                                                             columnNumber: 76
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 554,
+                                                    lineNumber: 566,
                                                     columnNumber: 13
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1713,7 +1719,7 @@ function AdminSection({ section, role }) {
                                                             children: "Outstanding"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 555,
+                                                            lineNumber: 567,
                                                             columnNumber: 18
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1726,13 +1732,13 @@ function AdminSection({ section, role }) {
                                                             children: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["formatCurrency"])(summary?.outstanding ?? 0)
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 555,
+                                                            lineNumber: 567,
                                                             columnNumber: 72
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 555,
+                                                    lineNumber: 567,
                                                     columnNumber: 13
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1742,7 +1748,7 @@ function AdminSection({ section, role }) {
                                                             children: "Customers"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 556,
+                                                            lineNumber: 568,
                                                             columnNumber: 18
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1755,25 +1761,25 @@ function AdminSection({ section, role }) {
                                                             children: summary?.customers ?? 0
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 556,
+                                                            lineNumber: 568,
                                                             columnNumber: 70
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 556,
+                                                    lineNumber: 568,
                                                     columnNumber: 13
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 552,
+                                            lineNumber: 564,
                                             columnNumber: 266
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 552,
+                                    lineNumber: 564,
                                     columnNumber: 11
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -1789,7 +1795,7 @@ function AdminSection({ section, role }) {
                                                             children: "Upcoming celebrations"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 558,
+                                                            lineNumber: 570,
                                                             columnNumber: 76
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1797,13 +1803,13 @@ function AdminSection({ section, role }) {
                                                             children: "Dates on your active proposals"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 558,
+                                                            lineNumber: 570,
                                                             columnNumber: 130
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 558,
+                                                    lineNumber: 570,
                                                     columnNumber: 71
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$icons$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Icon"], {
@@ -1814,13 +1820,13 @@ function AdminSection({ section, role }) {
                                                     }
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 558,
+                                                    lineNumber: 570,
                                                     columnNumber: 200
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 558,
+                                            lineNumber: 570,
                                             columnNumber: 38
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1833,7 +1839,7 @@ function AdminSection({ section, role }) {
                                                             children: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["formatDate"])(event.eventDate)
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 558,
+                                                            lineNumber: 570,
                                                             columnNumber: 410
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1841,7 +1847,7 @@ function AdminSection({ section, role }) {
                                                             children: event.eventType || "Celebration"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 558,
+                                                            lineNumber: 570,
                                                             columnNumber: 478
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1852,31 +1858,31 @@ function AdminSection({ section, role }) {
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 558,
+                                                            lineNumber: 570,
                                                             columnNumber: 552
                                                         }, this)
                                                     ]
                                                 }, event.id, true, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 558,
+                                                    lineNumber: 570,
                                                     columnNumber: 364
                                                 }, this)) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                 className: "empty-inline",
                                                 children: "Upcoming event dates will appear here."
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 558,
+                                                lineNumber: 570,
                                                 columnNumber: 671
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 558,
+                                            lineNumber: 570,
                                             columnNumber: 272
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 558,
+                                    lineNumber: 570,
                                     columnNumber: 11
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -1892,7 +1898,7 @@ function AdminSection({ section, role }) {
                                                             children: "Recent activity"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 559,
+                                                            lineNumber: 571,
                                                             columnNumber: 76
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1900,13 +1906,13 @@ function AdminSection({ section, role }) {
                                                             children: "A little history, as it happens"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 559,
+                                                            lineNumber: 571,
                                                             columnNumber: 124
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 559,
+                                                    lineNumber: 571,
                                                     columnNumber: 71
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$icons$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Icon"], {
@@ -1917,13 +1923,13 @@ function AdminSection({ section, role }) {
                                                     }
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 559,
+                                                    lineNumber: 571,
                                                     columnNumber: 195
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 559,
+                                            lineNumber: 571,
                                             columnNumber: 38
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1940,12 +1946,12 @@ function AdminSection({ section, role }) {
                                                                     size: 12
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                                    lineNumber: 559,
+                                                                    lineNumber: 571,
                                                                     columnNumber: 474
                                                                 }, this)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                lineNumber: 559,
+                                                                lineNumber: 571,
                                                                 columnNumber: 442
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1955,7 +1961,7 @@ function AdminSection({ section, role }) {
                                                                         children: activity.actorName || "Customer"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                                        lineNumber: 559,
+                                                                        lineNumber: 571,
                                                                         columnNumber: 646
                                                                     }, this),
                                                                     " · ",
@@ -1968,60 +1974,60 @@ function AdminSection({ section, role }) {
                                                                         ]
                                                                     }, void 0, true, {
                                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                                        lineNumber: 559,
+                                                                        lineNumber: 571,
                                                                         columnNumber: 733
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                lineNumber: 559,
+                                                                lineNumber: 571,
                                                                 columnNumber: 615
                                                             }, this)
                                                         ]
                                                     }, activity.id, true, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 559,
+                                                        lineNumber: 571,
                                                         columnNumber: 394
                                                     }, this)) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                     className: "empty-inline",
                                                     children: "Workspace activity will appear here."
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 559,
+                                                    lineNumber: 571,
                                                     columnNumber: 911
                                                 }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 559,
+                                                lineNumber: 571,
                                                 columnNumber: 292
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 559,
+                                            lineNumber: 571,
                                             columnNumber: 264
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 559,
+                                    lineNumber: 571,
                                     columnNumber: 11
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 551,
+                            lineNumber: 563,
                             columnNumber: 9
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 539,
+                    lineNumber: 551,
                     columnNumber: 7
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/admin-section.tsx",
-            lineNumber: 530,
+            lineNumber: 542,
             columnNumber: 12
         }, this);
     }
@@ -2035,7 +2041,7 @@ function AdminSection({ section, role }) {
                     actions: titleActions()
                 }, void 0, false, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 566,
+                    lineNumber: 578,
                     columnNumber: 14
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2049,7 +2055,7 @@ function AdminSection({ section, role }) {
                                 placeholder: "Search name, mobile, email or city"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 567,
+                                lineNumber: 579,
                                 columnNumber: 62
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2064,18 +2070,18 @@ function AdminSection({ section, role }) {
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 567,
+                                lineNumber: 579,
                                 columnNumber: 158
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 567,
+                        lineNumber: 579,
                         columnNumber: 32
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 567,
+                    lineNumber: 579,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -2092,53 +2098,53 @@ function AdminSection({ section, role }) {
                                                 children: "Customer"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 568,
+                                                lineNumber: 580,
                                                 columnNumber: 131
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Contact"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 568,
+                                                lineNumber: 580,
                                                 columnNumber: 148
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "City"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 568,
+                                                lineNumber: 580,
                                                 columnNumber: 164
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "History"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 568,
+                                                lineNumber: 580,
                                                 columnNumber: 177
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Added"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 568,
+                                                lineNumber: 580,
                                                 columnNumber: 193
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Actions"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 568,
+                                                lineNumber: 580,
                                                 columnNumber: 207
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 568,
+                                        lineNumber: 580,
                                         columnNumber: 127
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 568,
+                                    lineNumber: 580,
                                     columnNumber: 120
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("tbody", {
@@ -2164,7 +2170,7 @@ function AdminSection({ section, role }) {
                                                                 children: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["initials"])(customer.name)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                lineNumber: 568,
+                                                                lineNumber: 580,
                                                                 columnNumber: 369
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2174,14 +2180,14 @@ function AdminSection({ section, role }) {
                                                                         children: customer.name
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                                        lineNumber: 568,
+                                                                        lineNumber: 580,
                                                                         columnNumber: 535
                                                                     }, this),
                                                                     customer.gstin ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Fragment"], {
                                                                         children: [
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                                lineNumber: 568,
+                                                                                lineNumber: 580,
                                                                                 columnNumber: 608
                                                                             }, this),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2192,30 +2198,30 @@ function AdminSection({ section, role }) {
                                                                                 ]
                                                                             }, void 0, true, {
                                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                                lineNumber: 568,
+                                                                                lineNumber: 580,
                                                                                 columnNumber: 614
                                                                             }, this)
                                                                         ]
                                                                     }, void 0, true, {
                                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                                        lineNumber: 568,
+                                                                        lineNumber: 580,
                                                                         columnNumber: 606
                                                                     }, this) : null
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                lineNumber: 568,
+                                                                lineNumber: 580,
                                                                 columnNumber: 530
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 568,
+                                                        lineNumber: 580,
                                                         columnNumber: 306
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 568,
+                                                    lineNumber: 580,
                                                     columnNumber: 302
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -2223,7 +2229,7 @@ function AdminSection({ section, role }) {
                                                         customer.mobile || customer.email || "—",
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 568,
+                                                            lineNumber: 580,
                                                             columnNumber: 744
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2234,20 +2240,20 @@ function AdminSection({ section, role }) {
                                                             ].filter(Boolean).join(" · ") || "—"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 568,
+                                                            lineNumber: 580,
                                                             columnNumber: 750
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 568,
+                                                    lineNumber: 580,
                                                     columnNumber: 698
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
                                                     children: customer.city || "—"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 568,
+                                                    lineNumber: 580,
                                                     columnNumber: 952
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -2261,12 +2267,12 @@ function AdminSection({ section, role }) {
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 568,
+                                                            lineNumber: 580,
                                                             columnNumber: 987
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 568,
+                                                            lineNumber: 580,
                                                             columnNumber: 1107
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2282,13 +2288,13 @@ function AdminSection({ section, role }) {
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 568,
+                                                            lineNumber: 580,
                                                             columnNumber: 1113
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 568,
+                                                    lineNumber: 580,
                                                     columnNumber: 983
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -2296,7 +2302,7 @@ function AdminSection({ section, role }) {
                                                     children: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["formatDate"])(customer.createdAt)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 568,
+                                                    lineNumber: 580,
                                                     columnNumber: 1313
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -2313,7 +2319,7 @@ function AdminSection({ section, role }) {
                                                                 children: "Profile"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                lineNumber: 568,
+                                                                lineNumber: 580,
                                                                 columnNumber: 1422
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -2329,45 +2335,45 @@ function AdminSection({ section, role }) {
                                                                     size: 14
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                                    lineNumber: 568,
+                                                                    lineNumber: 580,
                                                                     columnNumber: 1720
                                                                 }, this)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                lineNumber: 568,
+                                                                lineNumber: 580,
                                                                 columnNumber: 1562
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 568,
+                                                        lineNumber: 580,
                                                         columnNumber: 1381
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 568,
+                                                    lineNumber: 580,
                                                     columnNumber: 1377
                                                 }, this)
                                             ]
                                         }, customer.id, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 568,
+                                            lineNumber: 580,
                                             columnNumber: 280
                                         }, this))
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 568,
+                                    lineNumber: 580,
                                     columnNumber: 236
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 568,
+                            lineNumber: 580,
                             columnNumber: 90
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 568,
+                        lineNumber: 580,
                         columnNumber: 62
                     }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(EmptyState, {
                         title: query ? "No customers found" : "A lovely celebration begins with a name",
@@ -2379,23 +2385,23 @@ function AdminSection({ section, role }) {
                             children: "Add your first customer"
                         }, void 0, false, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 568,
+                            lineNumber: 580,
                             columnNumber: 2067
                         }, this) : undefined
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 568,
+                        lineNumber: 580,
                         columnNumber: 1806
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 568,
+                    lineNumber: 580,
                     columnNumber: 7
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/admin-section.tsx",
-            lineNumber: 566,
+            lineNumber: 578,
             columnNumber: 12
         }, this);
     }
@@ -2409,7 +2415,7 @@ function AdminSection({ section, role }) {
                     actions: titleActions()
                 }, void 0, false, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 573,
+                    lineNumber: 585,
                     columnNumber: 14
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2424,7 +2430,7 @@ function AdminSection({ section, role }) {
                                     placeholder: "Search event, customer, venue or city"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 574,
+                                    lineNumber: 586,
                                     columnNumber: 62
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2439,13 +2445,13 @@ function AdminSection({ section, role }) {
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 574,
+                                    lineNumber: 586,
                                     columnNumber: 161
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 574,
+                            lineNumber: 586,
                             columnNumber: 32
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2460,7 +2466,7 @@ function AdminSection({ section, role }) {
                                         children: "All statuses"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 574,
+                                        lineNumber: 586,
                                         columnNumber: 446
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -2468,7 +2474,7 @@ function AdminSection({ section, role }) {
                                         children: "Inquiry"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 574,
+                                        lineNumber: 586,
                                         columnNumber: 487
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -2476,7 +2482,7 @@ function AdminSection({ section, role }) {
                                         children: "Quoted"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 574,
+                                        lineNumber: 586,
                                         columnNumber: 527
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -2484,7 +2490,7 @@ function AdminSection({ section, role }) {
                                         children: "Confirmed"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 574,
+                                        lineNumber: 586,
                                         columnNumber: 565
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -2492,7 +2498,7 @@ function AdminSection({ section, role }) {
                                         children: "Completed"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 574,
+                                        lineNumber: 586,
                                         columnNumber: 609
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -2500,24 +2506,24 @@ function AdminSection({ section, role }) {
                                         children: "Cancelled"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 574,
+                                        lineNumber: 586,
                                         columnNumber: 653
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 574,
+                                lineNumber: 586,
                                 columnNumber: 323
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 574,
+                            lineNumber: 586,
                             columnNumber: 292
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 574,
+                    lineNumber: 586,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -2534,60 +2540,60 @@ function AdminSection({ section, role }) {
                                                 children: "Event"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 575,
+                                                lineNumber: 587,
                                                 columnNumber: 128
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Customer"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 575,
+                                                lineNumber: 587,
                                                 columnNumber: 142
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Date & time"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 575,
+                                                lineNumber: 587,
                                                 columnNumber: 159
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Venue & city"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 575,
+                                                lineNumber: 587,
                                                 columnNumber: 183
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Guests"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 575,
+                                                lineNumber: 587,
                                                 columnNumber: 208
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Status"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 575,
+                                                lineNumber: 587,
                                                 columnNumber: 223
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Actions"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 575,
+                                                lineNumber: 587,
                                                 columnNumber: 238
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 575,
+                                        lineNumber: 587,
                                         columnNumber: 124
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 575,
+                                    lineNumber: 587,
                                     columnNumber: 117
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("tbody", {
@@ -2600,12 +2606,12 @@ function AdminSection({ section, role }) {
                                                             children: ev.title
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 575,
+                                                            lineNumber: 587,
                                                             columnNumber: 322
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 575,
+                                                            lineNumber: 587,
                                                             columnNumber: 370
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2613,13 +2619,13 @@ function AdminSection({ section, role }) {
                                                             children: ev.eventType
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 575,
+                                                            lineNumber: 587,
                                                             columnNumber: 376
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 575,
+                                                    lineNumber: 587,
                                                     columnNumber: 318
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -2627,7 +2633,7 @@ function AdminSection({ section, role }) {
                                                         ev.customerName || "—",
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 575,
+                                                            lineNumber: 587,
                                                             columnNumber: 459
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2635,13 +2641,13 @@ function AdminSection({ section, role }) {
                                                             children: ev.contactPhone || ev.customerMobile || ""
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 575,
+                                                            lineNumber: 587,
                                                             columnNumber: 465
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 575,
+                                                    lineNumber: 587,
                                                     columnNumber: 431
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -2649,7 +2655,7 @@ function AdminSection({ section, role }) {
                                                         (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["formatDate"])(ev.eventDate),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 575,
+                                                            lineNumber: 587,
                                                             columnNumber: 580
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2657,13 +2663,13 @@ function AdminSection({ section, role }) {
                                                             children: ev.startTime ? `${ev.startTime}${ev.endTime ? ` – ${ev.endTime}` : ""}` : "Time TBD"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 575,
+                                                            lineNumber: 587,
                                                             columnNumber: 586
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 575,
+                                                    lineNumber: 587,
                                                     columnNumber: 550
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -2671,7 +2677,7 @@ function AdminSection({ section, role }) {
                                                         ev.venueName || "—",
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 575,
+                                                            lineNumber: 587,
                                                             columnNumber: 738
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2679,20 +2685,20 @@ function AdminSection({ section, role }) {
                                                             children: ev.city || ""
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 575,
+                                                            lineNumber: 587,
                                                             columnNumber: 744
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 575,
+                                                    lineNumber: 587,
                                                     columnNumber: 713
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
                                                     children: ev.guestCount ? ev.guestCount.toLocaleString("en-IN") : "—"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 575,
+                                                    lineNumber: 587,
                                                     columnNumber: 800
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -2700,12 +2706,12 @@ function AdminSection({ section, role }) {
                                                         status: ev.status
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 575,
+                                                        lineNumber: 587,
                                                         columnNumber: 874
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 575,
+                                                    lineNumber: 587,
                                                     columnNumber: 870
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -2721,7 +2727,7 @@ function AdminSection({ section, role }) {
                                                                 children: "Create quote"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                lineNumber: 575,
+                                                                lineNumber: 587,
                                                                 columnNumber: 957
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -2733,40 +2739,40 @@ function AdminSection({ section, role }) {
                                                                 children: "Edit"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                lineNumber: 575,
+                                                                lineNumber: 587,
                                                                 columnNumber: 1090
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 575,
+                                                        lineNumber: 587,
                                                         columnNumber: 916
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 575,
+                                                    lineNumber: 587,
                                                     columnNumber: 912
                                                 }, this)
                                             ]
                                         }, ev.id, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 575,
+                                            lineNumber: 587,
                                             columnNumber: 302
                                         }, this))
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 575,
+                                    lineNumber: 587,
                                     columnNumber: 267
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 575,
+                            lineNumber: 587,
                             columnNumber: 87
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 575,
+                        lineNumber: 587,
                         columnNumber: 59
                     }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(EmptyState, {
                         title: query || eventStatusFilter !== "all" ? "No events match" : "No events scheduled yet",
@@ -2781,23 +2787,23 @@ function AdminSection({ section, role }) {
                             children: "Add an event"
                         }, void 0, false, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 575,
+                            lineNumber: 587,
                             columnNumber: 1596
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 575,
+                        lineNumber: 587,
                         columnNumber: 1268
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 575,
+                    lineNumber: 587,
                     columnNumber: 7
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/admin-section.tsx",
-            lineNumber: 573,
+            lineNumber: 585,
             columnNumber: 12
         }, this);
     }
@@ -2812,7 +2818,7 @@ function AdminSection({ section, role }) {
                     actions: titleActions()
                 }, void 0, false, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 581,
+                    lineNumber: 593,
                     columnNumber: 14
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2827,7 +2833,7 @@ function AdminSection({ section, role }) {
                                     placeholder: "Search products or counter category"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 582,
+                                    lineNumber: 594,
                                     columnNumber: 62
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2842,13 +2848,13 @@ function AdminSection({ section, role }) {
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 582,
+                                    lineNumber: 594,
                                     columnNumber: 159
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 582,
+                            lineNumber: 594,
                             columnNumber: 32
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2861,18 +2867,18 @@ function AdminSection({ section, role }) {
                                 children: "Sync Official Price List"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 582,
+                                lineNumber: 594,
                                 columnNumber: 322
                             }, this) : null
                         }, void 0, false, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 582,
+                            lineNumber: 594,
                             columnNumber: 280
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 582,
+                    lineNumber: 594,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2906,7 +2912,7 @@ function AdminSection({ section, role }) {
                                             children: category.name
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 583,
+                                            lineNumber: 595,
                                             columnNumber: 379
                                         }, this),
                                         isAdmin ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2931,12 +2937,12 @@ function AdminSection({ section, role }) {
                                                         size: 12
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 583,
+                                                        lineNumber: 595,
                                                         columnNumber: 674
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 583,
+                                                    lineNumber: 595,
                                                     columnNumber: 509
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -2954,24 +2960,24 @@ function AdminSection({ section, role }) {
                                                         size: 12
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 583,
+                                                        lineNumber: 595,
                                                         columnNumber: 1033
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 583,
+                                                    lineNumber: 595,
                                                     columnNumber: 717
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 583,
+                                            lineNumber: 595,
                                             columnNumber: 468
                                         }, this) : null
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 583,
+                                    lineNumber: 595,
                                     columnNumber: 305
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2987,18 +2993,18 @@ function AdminSection({ section, role }) {
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 583,
+                                    lineNumber: 595,
                                     columnNumber: 1125
                                 }, this)
                             ]
                         }, category.id, true, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 583,
+                            lineNumber: 595,
                             columnNumber: 156
                         }, this))
                 }, void 0, false, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 583,
+                    lineNumber: 595,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -3015,58 +3021,58 @@ function AdminSection({ section, role }) {
                                                 children: "Product"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 584,
+                                                lineNumber: 596,
                                                 columnNumber: 130
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Counter"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 584,
+                                                lineNumber: 596,
                                                 columnNumber: 146
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Pricing"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 584,
+                                                lineNumber: 596,
                                                 columnNumber: 162
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Options"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 584,
+                                                lineNumber: 596,
                                                 columnNumber: 178
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Client / Caterer Rate"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 584,
+                                                lineNumber: 596,
                                                 columnNumber: 194
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Availability"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 584,
+                                                lineNumber: 596,
                                                 columnNumber: 224
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {}, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 584,
+                                                lineNumber: 596,
                                                 columnNumber: 245
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 584,
+                                        lineNumber: 596,
                                         columnNumber: 126
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 584,
+                                    lineNumber: 596,
                                     columnNumber: 119
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("tbody", {
@@ -3092,7 +3098,7 @@ function AdminSection({ section, role }) {
                                                                 }
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                lineNumber: 584,
+                                                                lineNumber: 596,
                                                                 columnNumber: 414
                                                             }, this) : null,
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3102,12 +3108,12 @@ function AdminSection({ section, role }) {
                                                                         children: product.name
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                                        lineNumber: 584,
+                                                                        lineNumber: 596,
                                                                         columnNumber: 558
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                                        lineNumber: 584,
+                                                                        lineNumber: 596,
                                                                         columnNumber: 610
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -3115,31 +3121,31 @@ function AdminSection({ section, role }) {
                                                                         children: product.description || product.unitLabel
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                                        lineNumber: 584,
+                                                                        lineNumber: 596,
                                                                         columnNumber: 616
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                lineNumber: 584,
+                                                                lineNumber: 596,
                                                                 columnNumber: 553
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 584,
+                                                        lineNumber: 596,
                                                         columnNumber: 331
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 584,
+                                                    lineNumber: 596,
                                                     columnNumber: 327
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
                                                     children: product.categoryName
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 584,
+                                                    lineNumber: 596,
                                                     columnNumber: 711
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -3150,7 +3156,7 @@ function AdminSection({ section, role }) {
                                                         product.pricingMode.replaceAll("_", " "),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 584,
+                                                            lineNumber: 596,
                                                             columnNumber: 828
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -3161,13 +3167,13 @@ function AdminSection({ section, role }) {
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 584,
+                                                            lineNumber: 596,
                                                             columnNumber: 834
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 584,
+                                                    lineNumber: 596,
                                                     columnNumber: 742
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -3181,12 +3187,12 @@ function AdminSection({ section, role }) {
                                                         ].filter(Boolean).join(" · ") || "—"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 584,
+                                                        lineNumber: 596,
                                                         columnNumber: 902
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 584,
+                                                    lineNumber: 596,
                                                     columnNumber: 898
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -3197,7 +3203,7 @@ function AdminSection({ section, role }) {
                                                             children: [
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                                    lineNumber: 584,
+                                                                    lineNumber: 596,
                                                                     columnNumber: 1407
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -3208,19 +3214,19 @@ function AdminSection({ section, role }) {
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                                    lineNumber: 584,
+                                                                    lineNumber: 596,
                                                                     columnNumber: 1413
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 584,
+                                                            lineNumber: 596,
                                                             columnNumber: 1405
                                                         }, this) : null
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 584,
+                                                    lineNumber: 596,
                                                     columnNumber: 1263
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -3228,12 +3234,12 @@ function AdminSection({ section, role }) {
                                                         status: product.isAvailable ? "approved" : "draft"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 584,
+                                                        lineNumber: 596,
                                                         columnNumber: 1516
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 584,
+                                                    lineNumber: 596,
                                                     columnNumber: 1512
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -3252,7 +3258,7 @@ function AdminSection({ section, role }) {
                                                                 children: "Edit"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                lineNumber: 584,
+                                                                lineNumber: 596,
                                                                 columnNumber: 1643
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -3263,40 +3269,40 @@ function AdminSection({ section, role }) {
                                                                 children: product.isAvailable ? "Deactivate" : "Activate"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                lineNumber: 584,
+                                                                lineNumber: 596,
                                                                 columnNumber: 1783
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 584,
+                                                        lineNumber: 596,
                                                         columnNumber: 1602
                                                     }, this) : null
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 584,
+                                                    lineNumber: 596,
                                                     columnNumber: 1587
                                                 }, this)
                                             ]
                                         }, product.id, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 584,
+                                            lineNumber: 596,
                                             columnNumber: 306
                                         }, this))
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 584,
+                                    lineNumber: 596,
                                     columnNumber: 264
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 584,
+                            lineNumber: 596,
                             columnNumber: 89
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 584,
+                        lineNumber: 596,
                         columnNumber: 61
                     }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(EmptyState, {
                         title: products.length ? "No products match" : "Your treats menu is ready to grow",
@@ -3308,23 +3314,23 @@ function AdminSection({ section, role }) {
                             children: "Add a product"
                         }, void 0, false, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 584,
+                            lineNumber: 596,
                             columnNumber: 2423
                         }, this) : undefined
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 584,
+                        lineNumber: 596,
                         columnNumber: 2131
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 584,
+                    lineNumber: 596,
                     columnNumber: 7
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/admin-section.tsx",
-            lineNumber: 581,
+            lineNumber: 593,
             columnNumber: 12
         }, this);
     }
@@ -3339,7 +3345,7 @@ function AdminSection({ section, role }) {
                     actions: titleActions()
                 }, void 0, false, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 590,
+                    lineNumber: 602,
                     columnNumber: 14
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3354,7 +3360,7 @@ function AdminSection({ section, role }) {
                                     placeholder: "Search reference, customer or event"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 591,
+                                    lineNumber: 603,
                                     columnNumber: 62
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -3369,13 +3375,13 @@ function AdminSection({ section, role }) {
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 591,
+                                    lineNumber: 603,
                                     columnNumber: 159
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 591,
+                            lineNumber: 603,
                             columnNumber: 32
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3390,7 +3396,7 @@ function AdminSection({ section, role }) {
                                         children: "All statuses"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 591,
+                                        lineNumber: 603,
                                         columnNumber: 419
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -3398,7 +3404,7 @@ function AdminSection({ section, role }) {
                                         children: "Awaiting response"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 591,
+                                        lineNumber: 603,
                                         columnNumber: 460
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -3406,7 +3412,7 @@ function AdminSection({ section, role }) {
                                         children: "Approved"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 591,
+                                        lineNumber: 603,
                                         columnNumber: 507
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -3414,7 +3420,7 @@ function AdminSection({ section, role }) {
                                         children: "Declined"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 591,
+                                        lineNumber: 603,
                                         columnNumber: 549
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -3422,24 +3428,24 @@ function AdminSection({ section, role }) {
                                         children: "Invoiced"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 591,
+                                        lineNumber: 603,
                                         columnNumber: 591
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 591,
+                                lineNumber: 603,
                                 columnNumber: 308
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 591,
+                            lineNumber: 603,
                             columnNumber: 277
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 591,
+                    lineNumber: 603,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -3456,60 +3462,60 @@ function AdminSection({ section, role }) {
                                                 children: "Quotation"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 592,
+                                                lineNumber: 604,
                                                 columnNumber: 128
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Customer"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 592,
+                                                lineNumber: 604,
                                                 columnNumber: 146
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Celebration"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 592,
+                                                lineNumber: 604,
                                                 columnNumber: 163
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Amount"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 592,
+                                                lineNumber: 604,
                                                 columnNumber: 183
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Status"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 592,
+                                                lineNumber: 604,
                                                 columnNumber: 198
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Created"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 592,
+                                                lineNumber: 604,
                                                 columnNumber: 213
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Actions & share"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 592,
+                                                lineNumber: 604,
                                                 columnNumber: 229
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 592,
+                                        lineNumber: 604,
                                         columnNumber: 124
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 592,
+                                    lineNumber: 604,
                                     columnNumber: 117
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("tbody", {
@@ -3528,7 +3534,7 @@ function AdminSection({ section, role }) {
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 592,
+                                                            lineNumber: 604,
                                                             columnNumber: 380
                                                         }, this),
                                                         quote.parentQuotationId ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Fragment"], {
@@ -3539,18 +3545,18 @@ function AdminSection({ section, role }) {
                                                                     children: "Addendum"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                                    lineNumber: 592,
+                                                                    lineNumber: 604,
                                                                     columnNumber: 479
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 592,
+                                                            lineNumber: 604,
                                                             columnNumber: 476
                                                         }, this) : null,
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 592,
+                                                            lineNumber: 604,
                                                             columnNumber: 549
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -3558,13 +3564,13 @@ function AdminSection({ section, role }) {
                                                             children: quote.invoiceNumber ? `Invoice ${quote.invoiceNumber}` : quote.allowCustomerEdits ? "Customer edits enabled" : "Fixed selection"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 592,
+                                                            lineNumber: 604,
                                                             columnNumber: 555
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 592,
+                                                    lineNumber: 604,
                                                     columnNumber: 327
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -3572,7 +3578,7 @@ function AdminSection({ section, role }) {
                                                         quote.customerName,
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 592,
+                                                            lineNumber: 604,
                                                             columnNumber: 750
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -3580,13 +3586,13 @@ function AdminSection({ section, role }) {
                                                             children: quote.customerEmail || quote.customerWhatsapp || ""
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 592,
+                                                            lineNumber: 604,
                                                             columnNumber: 756
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 592,
+                                                    lineNumber: 604,
                                                     columnNumber: 726
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -3594,7 +3600,7 @@ function AdminSection({ section, role }) {
                                                         quote.eventTitle || quote.eventType || "Celebration",
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 592,
+                                                            lineNumber: 604,
                                                             columnNumber: 908
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -3602,13 +3608,13 @@ function AdminSection({ section, role }) {
                                                             children: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["formatDate"])(quote.eventDate)
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 592,
+                                                            lineNumber: 604,
                                                             columnNumber: 914
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 592,
+                                                    lineNumber: 604,
                                                     columnNumber: 850
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -3616,7 +3622,7 @@ function AdminSection({ section, role }) {
                                                     children: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["formatCurrency"])(quote.totalAmount)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 592,
+                                                    lineNumber: 604,
                                                     columnNumber: 984
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -3624,12 +3630,12 @@ function AdminSection({ section, role }) {
                                                         status: quote.status
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 592,
+                                                        lineNumber: 604,
                                                         columnNumber: 1057
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 592,
+                                                    lineNumber: 604,
                                                     columnNumber: 1053
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -3637,7 +3643,7 @@ function AdminSection({ section, role }) {
                                                     children: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["formatDate"])(quote.createdAt)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 592,
+                                                    lineNumber: 604,
                                                     columnNumber: 1098
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -3655,7 +3661,7 @@ function AdminSection({ section, role }) {
                                                                 children: "Revise"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                lineNumber: 593,
+                                                                lineNumber: 605,
                                                                 columnNumber: 66
                                                             }, this) : null,
                                                             quote.status === "approved" || quote.status === "rejected" ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -3665,7 +3671,7 @@ function AdminSection({ section, role }) {
                                                                 children: "Re-open"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                lineNumber: 594,
+                                                                lineNumber: 606,
                                                                 columnNumber: 73
                                                             }, this) : null,
                                                             quote.status === "converted" ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -3679,7 +3685,7 @@ function AdminSection({ section, role }) {
                                                                 children: "+ Addendum"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                lineNumber: 595,
+                                                                lineNumber: 607,
                                                                 columnNumber: 41
                                                             }, this) : null,
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -3689,7 +3695,7 @@ function AdminSection({ section, role }) {
                                                                 children: "Revisions"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                lineNumber: 596,
+                                                                lineNumber: 608,
                                                                 columnNumber: 9
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -3702,12 +3708,12 @@ function AdminSection({ section, role }) {
                                                                     size: 13
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                                    lineNumber: 597,
+                                                                    lineNumber: 609,
                                                                     columnNumber: 147
                                                                 }, this)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                lineNumber: 597,
+                                                                lineNumber: 609,
                                                                 columnNumber: 9
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -3720,12 +3726,12 @@ function AdminSection({ section, role }) {
                                                                     size: 13
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                                    lineNumber: 597,
+                                                                    lineNumber: 609,
                                                                     columnNumber: 330
                                                                 }, this)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                lineNumber: 597,
+                                                                lineNumber: 609,
                                                                 columnNumber: 186
                                                             }, this),
                                                             quote.customerEmail ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -3738,12 +3744,12 @@ function AdminSection({ section, role }) {
                                                                     size: 13
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                                    lineNumber: 597,
+                                                                    lineNumber: 609,
                                                                     columnNumber: 528
                                                                 }, this)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                lineNumber: 597,
+                                                                lineNumber: 609,
                                                                 columnNumber: 393
                                                             }, this) : null,
                                                             quote.linkActive ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -3756,45 +3762,45 @@ function AdminSection({ section, role }) {
                                                                     size: 13
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                                    lineNumber: 597,
+                                                                    lineNumber: 609,
                                                                     columnNumber: 798
                                                                 }, this)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                lineNumber: 597,
+                                                                lineNumber: 609,
                                                                 columnNumber: 595
                                                             }, this) : null
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 592,
+                                                        lineNumber: 604,
                                                         columnNumber: 1163
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 592,
+                                                    lineNumber: 604,
                                                     columnNumber: 1159
                                                 }, this)
                                             ]
                                         }, quote.id, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 592,
+                                            lineNumber: 604,
                                             columnNumber: 308
                                         }, this))
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 592,
+                                    lineNumber: 604,
                                     columnNumber: 270
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 592,
+                            lineNumber: 604,
                             columnNumber: 87
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 592,
+                        lineNumber: 604,
                         columnNumber: 59
                     }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(EmptyState, {
                         title: query ? "No quotations match" : "No quotations yet",
@@ -3806,23 +3812,23 @@ function AdminSection({ section, role }) {
                             children: "Create quotation"
                         }, void 0, false, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 597,
+                            lineNumber: 609,
                             columnNumber: 1113
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 597,
+                        lineNumber: 609,
                         columnNumber: 889
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 592,
+                    lineNumber: 604,
                     columnNumber: 7
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/admin-section.tsx",
-            lineNumber: 590,
+            lineNumber: 602,
             columnNumber: 12
         }, this);
     }
@@ -3838,7 +3844,7 @@ function AdminSection({ section, role }) {
                     subtitle: meta.subtitle
                 }, void 0, false, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 605,
+                    lineNumber: 617,
                     columnNumber: 14
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3854,7 +3860,7 @@ function AdminSection({ section, role }) {
                             icon: "receipt"
                         }, void 0, false, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 606,
+                            lineNumber: 618,
                             columnNumber: 95
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(Metric, {
@@ -3865,7 +3871,7 @@ function AdminSection({ section, role }) {
                             tone: "gold"
                         }, void 0, false, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 606,
+                            lineNumber: 618,
                             columnNumber: 206
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(Metric, {
@@ -3876,13 +3882,13 @@ function AdminSection({ section, role }) {
                             tone: "green"
                         }, void 0, false, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 606,
+                            lineNumber: 618,
                             columnNumber: 333
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 606,
+                    lineNumber: 618,
                     columnNumber: 7
                 }, this),
                 approved.length ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -3900,7 +3906,7 @@ function AdminSection({ section, role }) {
                                         children: "Approved & ready to bill"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 607,
+                                        lineNumber: 619,
                                         columnNumber: 120
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -3908,18 +3914,18 @@ function AdminSection({ section, role }) {
                                         children: "Create a final invoice from an approved quotation"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 607,
+                                        lineNumber: 619,
                                         columnNumber: 181
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 607,
+                                lineNumber: 619,
                                 columnNumber: 115
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 607,
+                            lineNumber: 619,
                             columnNumber: 82
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -3934,44 +3940,44 @@ function AdminSection({ section, role }) {
                                                     children: "Quotation"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 607,
+                                                    lineNumber: 619,
                                                     columnNumber: 348
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                     children: "Customer"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 607,
+                                                    lineNumber: 619,
                                                     columnNumber: 366
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                     children: "Event date"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 607,
+                                                    lineNumber: 619,
                                                     columnNumber: 383
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                     children: "Total"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 607,
+                                                    lineNumber: 619,
                                                     columnNumber: 402
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {}, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 607,
+                                                    lineNumber: 619,
                                                     columnNumber: 416
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 607,
+                                            lineNumber: 619,
                                             columnNumber: 344
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 607,
+                                        lineNumber: 619,
                                         columnNumber: 337
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("tbody", {
@@ -3982,21 +3988,21 @@ function AdminSection({ section, role }) {
                                                         children: quote.quotationNumber
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 607,
+                                                        lineNumber: 619,
                                                         columnNumber: 486
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
                                                         children: quote.customerName
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 607,
+                                                        lineNumber: 619,
                                                         columnNumber: 543
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
                                                         children: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["formatDate"])(quote.eventDate)
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 607,
+                                                        lineNumber: 619,
                                                         columnNumber: 572
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -4004,7 +4010,7 @@ function AdminSection({ section, role }) {
                                                         children: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["formatCurrency"])(quote.totalAmount)
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 607,
+                                                        lineNumber: 619,
                                                         columnNumber: 610
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -4019,46 +4025,46 @@ function AdminSection({ section, role }) {
                                                                     size: 12
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                                    lineNumber: 607,
+                                                                    lineNumber: 619,
                                                                     columnNumber: 811
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 607,
+                                                            lineNumber: 619,
                                                             columnNumber: 683
                                                         }, this)
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 607,
+                                                        lineNumber: 619,
                                                         columnNumber: 679
                                                     }, this)
                                                 ]
                                             }, quote.id, true, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 607,
+                                                lineNumber: 619,
                                                 columnNumber: 467
                                             }, this))
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 607,
+                                        lineNumber: 619,
                                         columnNumber: 435
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 607,
+                                lineNumber: 619,
                                 columnNumber: 307
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 607,
+                            lineNumber: 619,
                             columnNumber: 279
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 607,
+                    lineNumber: 619,
                     columnNumber: 26
                 }, this) : null,
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4071,17 +4077,17 @@ function AdminSection({ section, role }) {
                             placeholder: "Search invoice or customer"
                         }, void 0, false, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 608,
+                            lineNumber: 620,
                             columnNumber: 62
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 608,
+                        lineNumber: 620,
                         columnNumber: 32
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 608,
+                    lineNumber: 620,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -4098,67 +4104,67 @@ function AdminSection({ section, role }) {
                                                 children: "Invoice"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 609,
+                                                lineNumber: 621,
                                                 columnNumber: 130
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Customer"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 609,
+                                                lineNumber: 621,
                                                 columnNumber: 146
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Event"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 609,
+                                                lineNumber: 621,
                                                 columnNumber: 163
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Total"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 609,
+                                                lineNumber: 621,
                                                 columnNumber: 177
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Paid"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 609,
+                                                lineNumber: 621,
                                                 columnNumber: 191
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Balance"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 609,
+                                                lineNumber: 621,
                                                 columnNumber: 204
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Status"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 609,
+                                                lineNumber: 621,
                                                 columnNumber: 220
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Documents"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 609,
+                                                lineNumber: 621,
                                                 columnNumber: 235
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 609,
+                                        lineNumber: 621,
                                         columnNumber: 126
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 609,
+                                    lineNumber: 621,
                                     columnNumber: 119
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("tbody", {
@@ -4170,7 +4176,7 @@ function AdminSection({ section, role }) {
                                                         invoice.invoiceNumber,
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 609,
+                                                            lineNumber: 621,
                                                             columnNumber: 381
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -4178,20 +4184,20 @@ function AdminSection({ section, role }) {
                                                             children: invoice.quotationNumber || "Direct invoice"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 609,
+                                                            lineNumber: 621,
                                                             columnNumber: 387
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 609,
+                                                    lineNumber: 621,
                                                     columnNumber: 329
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
                                                     children: invoice.customerName
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 609,
+                                                    lineNumber: 621,
                                                     columnNumber: 473
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -4199,7 +4205,7 @@ function AdminSection({ section, role }) {
                                                         invoice.eventType || "Celebration",
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 609,
+                                                            lineNumber: 621,
                                                             columnNumber: 544
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -4207,27 +4213,27 @@ function AdminSection({ section, role }) {
                                                             children: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["formatDate"])(invoice.eventDate)
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 609,
+                                                            lineNumber: 621,
                                                             columnNumber: 550
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 609,
+                                                    lineNumber: 621,
                                                     columnNumber: 504
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
                                                     children: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["formatCurrency"])(invoice.totalAmount)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 609,
+                                                    lineNumber: 621,
                                                     columnNumber: 622
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
                                                     children: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["formatCurrency"])(invoice.amountPaid)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 609,
+                                                    lineNumber: 621,
                                                     columnNumber: 668
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -4235,7 +4241,7 @@ function AdminSection({ section, role }) {
                                                     children: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["formatCurrency"])(invoice.balanceAmount)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 609,
+                                                    lineNumber: 621,
                                                     columnNumber: 713
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -4243,12 +4249,12 @@ function AdminSection({ section, role }) {
                                                         status: Number(invoice.balanceAmount) <= 0.005 ? "paid" : Number(invoice.amountPaid) > 0 ? "partially-paid" : "unpaid"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 609,
+                                                        lineNumber: 621,
                                                         columnNumber: 790
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 609,
+                                                    lineNumber: 621,
                                                     columnNumber: 786
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -4268,12 +4274,12 @@ function AdminSection({ section, role }) {
                                                                     size: 13
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                                    lineNumber: 609,
+                                                                    lineNumber: 621,
                                                                     columnNumber: 1098
                                                                 }, this)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                lineNumber: 609,
+                                                                lineNumber: 621,
                                                                 columnNumber: 974
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -4286,12 +4292,12 @@ function AdminSection({ section, role }) {
                                                                     size: 13
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                                    lineNumber: 609,
+                                                                    lineNumber: 621,
                                                                     columnNumber: 1265
                                                                 }, this)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                lineNumber: 609,
+                                                                lineNumber: 621,
                                                                 columnNumber: 1137
                                                             }, this),
                                                             invoice.linkActive ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -4304,45 +4310,45 @@ function AdminSection({ section, role }) {
                                                                     size: 13
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                                    lineNumber: 609,
+                                                                    lineNumber: 621,
                                                                     columnNumber: 1531
                                                                 }, this)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                lineNumber: 609,
+                                                                lineNumber: 621,
                                                                 columnNumber: 1330
                                                             }, this) : null
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 609,
+                                                        lineNumber: 621,
                                                         columnNumber: 933
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 609,
+                                                    lineNumber: 621,
                                                     columnNumber: 929
                                                 }, this)
                                             ]
                                         }, invoice.id, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 609,
+                                            lineNumber: 621,
                                             columnNumber: 308
                                         }, this))
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 609,
+                                    lineNumber: 621,
                                     columnNumber: 266
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 609,
+                            lineNumber: 621,
                             columnNumber: 89
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 609,
+                        lineNumber: 621,
                         columnNumber: 61
                     }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(EmptyState, {
                         title: "No invoices to show",
@@ -4350,18 +4356,18 @@ function AdminSection({ section, role }) {
                         icon: "receipt"
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 609,
+                        lineNumber: 621,
                         columnNumber: 1622
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 609,
+                    lineNumber: 621,
                     columnNumber: 7
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/admin-section.tsx",
-            lineNumber: 605,
+            lineNumber: 617,
             columnNumber: 12
         }, this);
     }
@@ -4395,7 +4401,7 @@ function AdminSection({ section, role }) {
                     actions: titleActions()
                 }, void 0, false, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 630,
+                    lineNumber: 642,
                     columnNumber: 14
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4411,7 +4417,7 @@ function AdminSection({ section, role }) {
                             icon: "wallet"
                         }, void 0, false, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 631,
+                            lineNumber: 643,
                             columnNumber: 95
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(Metric, {
@@ -4422,7 +4428,7 @@ function AdminSection({ section, role }) {
                             tone: "green"
                         }, void 0, false, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 631,
+                            lineNumber: 643,
                             columnNumber: 272
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(Metric, {
@@ -4433,13 +4439,13 @@ function AdminSection({ section, role }) {
                             tone: "gold"
                         }, void 0, false, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 631,
+                            lineNumber: 643,
                             columnNumber: 405
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 631,
+                    lineNumber: 643,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4452,17 +4458,17 @@ function AdminSection({ section, role }) {
                             placeholder: "Search invoice, customer or reference"
                         }, void 0, false, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 632,
+                            lineNumber: 644,
                             columnNumber: 62
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 632,
+                        lineNumber: 644,
                         columnNumber: 32
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 632,
+                    lineNumber: 644,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -4479,67 +4485,67 @@ function AdminSection({ section, role }) {
                                                 children: "Receipt entry"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 633,
+                                                lineNumber: 645,
                                                 columnNumber: 130
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Customer"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 633,
+                                                lineNumber: 645,
                                                 columnNumber: 152
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Invoice"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 633,
+                                                lineNumber: 645,
                                                 columnNumber: 169
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Date"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 633,
+                                                lineNumber: 645,
                                                 columnNumber: 185
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Method"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 633,
+                                                lineNumber: 645,
                                                 columnNumber: 198
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Reference"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 633,
+                                                lineNumber: 645,
                                                 columnNumber: 213
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Amount"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 633,
+                                                lineNumber: 645,
                                                 columnNumber: 231
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Type"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 633,
+                                                lineNumber: 645,
                                                 columnNumber: 246
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 633,
+                                        lineNumber: 645,
                                         columnNumber: 126
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 633,
+                                    lineNumber: 645,
                                     columnNumber: 119
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("tbody", {
@@ -4551,7 +4557,7 @@ function AdminSection({ section, role }) {
                                                         payment.type === "refund" ? "Refund" : "Payment",
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 633,
+                                                            lineNumber: 645,
                                                             columnNumber: 414
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -4559,20 +4565,20 @@ function AdminSection({ section, role }) {
                                                             children: payment.notes || "Recorded"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 633,
+                                                            lineNumber: 645,
                                                             columnNumber: 420
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 633,
+                                                    lineNumber: 645,
                                                     columnNumber: 335
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
                                                     children: payment.customerName
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 633,
+                                                    lineNumber: 645,
                                                     columnNumber: 490
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -4580,14 +4586,14 @@ function AdminSection({ section, role }) {
                                                     children: payment.invoiceNumber
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 633,
+                                                    lineNumber: 645,
                                                     columnNumber: 521
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
                                                     children: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["formatDate"])(payment.paymentDate)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 633,
+                                                    lineNumber: 645,
                                                     columnNumber: 578
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -4597,7 +4603,7 @@ function AdminSection({ section, role }) {
                                                     children: payment.method.replaceAll("_", " ")
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 633,
+                                                    lineNumber: 645,
                                                     columnNumber: 620
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -4605,7 +4611,7 @@ function AdminSection({ section, role }) {
                                                     children: payment.transactionReference || "—"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 633,
+                                                    lineNumber: 645,
                                                     columnNumber: 706
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -4619,7 +4625,7 @@ function AdminSection({ section, role }) {
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 633,
+                                                    lineNumber: 645,
                                                     columnNumber: 775
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -4627,34 +4633,34 @@ function AdminSection({ section, role }) {
                                                         status: payment.type === "refund" ? "refunded" : "paid"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 633,
+                                                        lineNumber: 645,
                                                         columnNumber: 953
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 633,
+                                                    lineNumber: 645,
                                                     columnNumber: 949
                                                 }, this)
                                             ]
                                         }, payment.id, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 633,
+                                            lineNumber: 645,
                                             columnNumber: 314
                                         }, this))
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 633,
+                                    lineNumber: 645,
                                     columnNumber: 272
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 633,
+                            lineNumber: 645,
                             columnNumber: 89
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 633,
+                        lineNumber: 645,
                         columnNumber: 61
                     }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(EmptyState, {
                         title: "No payments recorded",
@@ -4666,23 +4672,23 @@ function AdminSection({ section, role }) {
                             children: "Record a payment"
                         }, void 0, false, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 633,
+                            lineNumber: 645,
                             columnNumber: 1233
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 633,
+                        lineNumber: 645,
                         columnNumber: 1061
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 633,
+                    lineNumber: 645,
                     columnNumber: 7
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/admin-section.tsx",
-            lineNumber: 630,
+            lineNumber: 642,
             columnNumber: 12
         }, this);
     }
@@ -4709,14 +4715,14 @@ function AdminSection({ section, role }) {
                                         size: 13
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 643,
+                                        lineNumber: 655,
                                         columnNumber: 204
                                     }, this),
                                     " Product CSV"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 643,
+                                lineNumber: 655,
                                 columnNumber: 101
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -4728,25 +4734,25 @@ function AdminSection({ section, role }) {
                                         size: 13
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 643,
+                                        lineNumber: 655,
                                         columnNumber: 339
                                     }, this),
                                     " Export report"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 643,
+                                lineNumber: 655,
                                 columnNumber: 254
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 643,
+                        lineNumber: 655,
                         columnNumber: 99
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 643,
+                    lineNumber: 655,
                     columnNumber: 14
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4769,13 +4775,13 @@ function AdminSection({ section, role }) {
                                             onChange: (event)=>setReportFrom(event.target.value)
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 644,
+                                            lineNumber: 656,
                                             columnNumber: 116
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 644,
+                                    lineNumber: 656,
                                     columnNumber: 62
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -4792,19 +4798,19 @@ function AdminSection({ section, role }) {
                                             onChange: (event)=>setReportTo(event.target.value)
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 644,
+                                            lineNumber: 656,
                                             columnNumber: 298
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 644,
+                                    lineNumber: 656,
                                     columnNumber: 246
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 644,
+                            lineNumber: 656,
                             columnNumber: 32
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4819,24 +4825,24 @@ function AdminSection({ section, role }) {
                                         size: 12
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 644,
+                                        lineNumber: 656,
                                         columnNumber: 585
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 644,
+                                lineNumber: 656,
                                 columnNumber: 461
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 644,
+                            lineNumber: 656,
                             columnNumber: 430
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 644,
+                    lineNumber: 656,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4849,7 +4855,7 @@ function AdminSection({ section, role }) {
                             icon: "quote"
                         }, void 0, false, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 645,
+                            lineNumber: 657,
                             columnNumber: 36
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(Metric, {
@@ -4860,7 +4866,7 @@ function AdminSection({ section, role }) {
                             tone: "green"
                         }, void 0, false, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 645,
+                            lineNumber: 657,
                             columnNumber: 227
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(Metric, {
@@ -4871,7 +4877,7 @@ function AdminSection({ section, role }) {
                             tone: "gold"
                         }, void 0, false, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 645,
+                            lineNumber: 657,
                             columnNumber: 360
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(Metric, {
@@ -4882,13 +4888,13 @@ function AdminSection({ section, role }) {
                             tone: "sand"
                         }, void 0, false, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 645,
+                            lineNumber: 657,
                             columnNumber: 508
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 645,
+                    lineNumber: 657,
                     columnNumber: 7
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4909,7 +4915,7 @@ function AdminSection({ section, role }) {
                                                         children: "Monthly revenue"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 647,
+                                                        lineNumber: 659,
                                                         columnNumber: 107
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -4917,18 +4923,18 @@ function AdminSection({ section, role }) {
                                                         children: "Based on payment dates in your records"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 647,
+                                                        lineNumber: 659,
                                                         columnNumber: 155
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 647,
+                                                lineNumber: 659,
                                                 columnNumber: 102
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 647,
+                                            lineNumber: 659,
                                             columnNumber: 69
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4943,27 +4949,27 @@ function AdminSection({ section, role }) {
                                                                 children: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["formatCurrency"])(maxRevenue)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                lineNumber: 647,
+                                                                lineNumber: 659,
                                                                 columnNumber: 330
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                 children: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["formatCurrency"])(maxRevenue / 2)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                lineNumber: 647,
+                                                                lineNumber: 659,
                                                                 columnNumber: 371
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                 children: "₹0"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                lineNumber: 647,
+                                                                lineNumber: 659,
                                                                 columnNumber: 416
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 647,
+                                                        lineNumber: 659,
                                                         columnNumber: 298
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4971,23 +4977,23 @@ function AdminSection({ section, role }) {
                                                         children: [
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {}, void 0, false, {
                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                lineNumber: 647,
+                                                                lineNumber: 659,
                                                                 columnNumber: 471
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {}, void 0, false, {
                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                lineNumber: 647,
+                                                                lineNumber: 659,
                                                                 columnNumber: 479
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {}, void 0, false, {
                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                lineNumber: 647,
+                                                                lineNumber: 659,
                                                                 columnNumber: 487
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 647,
+                                                        lineNumber: 659,
                                                         columnNumber: 437
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5003,7 +5009,7 @@ function AdminSection({ section, role }) {
                                                                         title: `${row.month}: ${(0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["formatCurrency"])(row.revenue)}`
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                                        lineNumber: 647,
+                                                                        lineNumber: 659,
                                                                         columnNumber: 669
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -5011,13 +5017,13 @@ function AdminSection({ section, role }) {
                                                                         children: row.month.slice(5)
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                                        lineNumber: 647,
+                                                                        lineNumber: 659,
                                                                         columnNumber: 905
                                                                     }, this)
                                                                 ]
                                                             }, row.month, true, {
                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                lineNumber: 647,
+                                                                lineNumber: 659,
                                                                 columnNumber: 623
                                                             }, this)) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                             className: "empty-inline",
@@ -5028,29 +5034,29 @@ function AdminSection({ section, role }) {
                                                             children: "Revenue appears after payments are recorded."
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 647,
+                                                            lineNumber: 659,
                                                             columnNumber: 972
                                                         }, this)
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 647,
+                                                        lineNumber: 659,
                                                         columnNumber: 501
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 647,
+                                                lineNumber: 659,
                                                 columnNumber: 270
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 647,
+                                            lineNumber: 659,
                                             columnNumber: 242
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 647,
+                                    lineNumber: 659,
                                     columnNumber: 42
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -5065,7 +5071,7 @@ function AdminSection({ section, role }) {
                                                         children: "Product sales"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 648,
+                                                        lineNumber: 660,
                                                         columnNumber: 76
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -5073,18 +5079,18 @@ function AdminSection({ section, role }) {
                                                         children: "Historical invoice line items · top 30"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 648,
+                                                        lineNumber: 660,
                                                         columnNumber: 122
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 648,
+                                                lineNumber: 660,
                                                 columnNumber: 71
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 648,
+                                            lineNumber: 660,
                                             columnNumber: 38
                                         }, this),
                                         reports?.productSales.length ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5099,32 +5105,32 @@ function AdminSection({ section, role }) {
                                                                     children: "Product"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                                    lineNumber: 648,
+                                                                    lineNumber: 660,
                                                                     columnNumber: 310
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                                     children: "Quantity"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                                    lineNumber: 648,
+                                                                    lineNumber: 660,
                                                                     columnNumber: 326
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                                     children: "Revenue"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                                    lineNumber: 648,
+                                                                    lineNumber: 660,
                                                                     columnNumber: 343
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 648,
+                                                            lineNumber: 660,
                                                             columnNumber: 306
                                                         }, this)
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 648,
+                                                        lineNumber: 660,
                                                         columnNumber: 299
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("tbody", {
@@ -5135,62 +5141,62 @@ function AdminSection({ section, role }) {
                                                                         children: row.productName
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                                        lineNumber: 648,
+                                                                        lineNumber: 660,
                                                                         columnNumber: 440
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
                                                                         children: Number(row.quantity).toLocaleString("en-IN")
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                                        lineNumber: 648,
+                                                                        lineNumber: 660,
                                                                         columnNumber: 491
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
                                                                         children: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["formatCurrency"])(row.revenue)
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                                        lineNumber: 648,
+                                                                        lineNumber: 660,
                                                                         columnNumber: 546
                                                                     }, this)
                                                                 ]
                                                             }, row.productName, true, {
                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                lineNumber: 648,
+                                                                lineNumber: 660,
                                                                 columnNumber: 414
                                                             }, this))
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 648,
+                                                        lineNumber: 660,
                                                         columnNumber: 372
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 648,
+                                                lineNumber: 660,
                                                 columnNumber: 269
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 648,
+                                            lineNumber: 660,
                                             columnNumber: 241
                                         }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                             className: "empty-inline",
                                             children: "No product sales in this date range."
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 648,
+                                            lineNumber: 660,
                                             columnNumber: 616
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 648,
+                                    lineNumber: 660,
                                     columnNumber: 11
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 647,
+                            lineNumber: 659,
                             columnNumber: 9
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5208,7 +5214,7 @@ function AdminSection({ section, role }) {
                                                         children: "Counter performance"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 650,
+                                                        lineNumber: 662,
                                                         columnNumber: 107
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -5216,18 +5222,18 @@ function AdminSection({ section, role }) {
                                                         children: "Sales grouped by counter category"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 650,
+                                                        lineNumber: 662,
                                                         columnNumber: 159
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 650,
+                                                lineNumber: 662,
                                                 columnNumber: 102
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 650,
+                                            lineNumber: 662,
                                             columnNumber: 69
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5254,20 +5260,20 @@ function AdminSection({ section, role }) {
                                                                     children: row.categoryName
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                                    lineNumber: 650,
+                                                                    lineNumber: 662,
                                                                     columnNumber: 683
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
                                                                     children: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["formatCurrency"])(row.revenue)
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                                    lineNumber: 650,
+                                                                    lineNumber: 662,
                                                                     columnNumber: 714
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 650,
+                                                            lineNumber: 662,
                                                             columnNumber: 560
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5286,18 +5292,18 @@ function AdminSection({ section, role }) {
                                                                 }
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                lineNumber: 650,
+                                                                lineNumber: 662,
                                                                 columnNumber: 853
                                                             }, this)
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 650,
+                                                            lineNumber: 662,
                                                             columnNumber: 766
                                                         }, this)
                                                     ]
                                                 }, row.categoryName, true, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 650,
+                                                    lineNumber: 662,
                                                     columnNumber: 503
                                                 }, this);
                                             }) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5305,18 +5311,18 @@ function AdminSection({ section, role }) {
                                                 children: "Counter totals appear after invoicing."
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 650,
+                                                lineNumber: 662,
                                                 columnNumber: 994
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 650,
+                                            lineNumber: 662,
                                             columnNumber: 241
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 650,
+                                    lineNumber: 662,
                                     columnNumber: 42
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -5331,7 +5337,7 @@ function AdminSection({ section, role }) {
                                                         children: "Top customers"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 651,
+                                                        lineNumber: 663,
                                                         columnNumber: 76
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -5339,18 +5345,18 @@ function AdminSection({ section, role }) {
                                                         children: "By invoice value in this range"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 651,
+                                                        lineNumber: 663,
                                                         columnNumber: 122
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 651,
+                                                lineNumber: 663,
                                                 columnNumber: 71
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 651,
+                                            lineNumber: 663,
                                             columnNumber: 38
                                         }, this),
                                         reports?.customerSales.length ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5376,7 +5382,7 @@ function AdminSection({ section, role }) {
                                                             children: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["initials"])(customer.customerName)
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 651,
+                                                            lineNumber: 663,
                                                             columnNumber: 528
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -5400,13 +5406,13 @@ function AdminSection({ section, role }) {
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                                    lineNumber: 651,
+                                                                    lineNumber: 663,
                                                                     columnNumber: 777
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 651,
+                                                            lineNumber: 663,
                                                             columnNumber: 697
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
@@ -5417,49 +5423,49 @@ function AdminSection({ section, role }) {
                                                             children: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["formatCurrency"])(customer.revenue)
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 651,
+                                                            lineNumber: 663,
                                                             columnNumber: 931
                                                         }, this)
                                                     ]
                                                 }, customer.customerName, true, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 651,
+                                                    lineNumber: 663,
                                                     columnNumber: 322
                                                 }, this))
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 651,
+                                            lineNumber: 663,
                                             columnNumber: 234
                                         }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                             className: "empty-inline",
                                             children: "Customer sales will appear here."
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 651,
+                                            lineNumber: 663,
                                             columnNumber: 1041
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 651,
+                                    lineNumber: 663,
                                     columnNumber: 11
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 650,
+                            lineNumber: 662,
                             columnNumber: 9
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 646,
+                    lineNumber: 658,
                     columnNumber: 7
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/admin-section.tsx",
-            lineNumber: 643,
+            lineNumber: 655,
             columnNumber: 12
         }, this);
     }
@@ -5472,7 +5478,7 @@ function AdminSection({ section, role }) {
                     subtitle: meta.subtitle
                 }, void 0, false, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 657,
+                    lineNumber: 669,
                     columnNumber: 28
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -5483,18 +5489,18 @@ function AdminSection({ section, role }) {
                         icon: "lock"
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 657,
+                        lineNumber: 669,
                         columnNumber: 133
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 657,
+                    lineNumber: 669,
                     columnNumber: 106
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/admin-section.tsx",
-            lineNumber: 657,
+            lineNumber: 669,
             columnNumber: 26
         }, this);
         const team = data.team ?? [];
@@ -5507,7 +5513,7 @@ function AdminSection({ section, role }) {
                     actions: titleActions()
                 }, void 0, false, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 659,
+                    lineNumber: 671,
                     columnNumber: 14
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -5524,51 +5530,51 @@ function AdminSection({ section, role }) {
                                                 children: "Member"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 659,
+                                                lineNumber: 671,
                                                 columnNumber: 228
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Role"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 659,
+                                                lineNumber: 671,
                                                 columnNumber: 243
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Status"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 659,
+                                                lineNumber: 671,
                                                 columnNumber: 256
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Last sign-in"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 659,
+                                                lineNumber: 671,
                                                 columnNumber: 271
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Added"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 659,
+                                                lineNumber: 671,
                                                 columnNumber: 292
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {}, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 659,
+                                                lineNumber: 671,
                                                 columnNumber: 306
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 659,
+                                        lineNumber: 671,
                                         columnNumber: 224
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 659,
+                                    lineNumber: 671,
                                     columnNumber: 217
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("tbody", {
@@ -5581,12 +5587,12 @@ function AdminSection({ section, role }) {
                                                             children: member.name
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 659,
+                                                            lineNumber: 671,
                                                             columnNumber: 378
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 659,
+                                                            lineNumber: 671,
                                                             columnNumber: 429
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -5594,13 +5600,13 @@ function AdminSection({ section, role }) {
                                                             children: member.email
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 659,
+                                                            lineNumber: 671,
                                                             columnNumber: 435
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 659,
+                                                    lineNumber: 671,
                                                     columnNumber: 374
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -5610,7 +5616,7 @@ function AdminSection({ section, role }) {
                                                     children: member.role
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 659,
+                                                    lineNumber: 671,
                                                     columnNumber: 490
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -5618,12 +5624,12 @@ function AdminSection({ section, role }) {
                                                         status: member.isActive ? "approved" : "draft"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 659,
+                                                        lineNumber: 671,
                                                         columnNumber: 556
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 659,
+                                                    lineNumber: 671,
                                                     columnNumber: 552
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -5631,7 +5637,7 @@ function AdminSection({ section, role }) {
                                                     children: member.lastLoginAt ? (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["formatDate"])(member.lastLoginAt) : "Never"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 659,
+                                                    lineNumber: 671,
                                                     columnNumber: 623
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -5639,7 +5645,7 @@ function AdminSection({ section, role }) {
                                                     children: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["formatDate"])(member.createdAt)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 659,
+                                                    lineNumber: 671,
                                                     columnNumber: 718
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -5652,34 +5658,34 @@ function AdminSection({ section, role }) {
                                                         children: member.isActive ? "Deactivate" : "Activate"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 659,
+                                                        lineNumber: 671,
                                                         columnNumber: 784
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 659,
+                                                    lineNumber: 671,
                                                     columnNumber: 780
                                                 }, this)
                                             ]
                                         }, member.id, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 659,
+                                            lineNumber: 671,
                                             columnNumber: 354
                                         }, this))
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 659,
+                                    lineNumber: 671,
                                     columnNumber: 325
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 659,
+                            lineNumber: 671,
                             columnNumber: 187
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 659,
+                        lineNumber: 671,
                         columnNumber: 159
                     }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(EmptyState, {
                         title: "Set up your team",
@@ -5691,17 +5697,17 @@ function AdminSection({ section, role }) {
                             children: "Add team member"
                         }, void 0, false, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 659,
+                            lineNumber: 671,
                             columnNumber: 1314
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 659,
+                        lineNumber: 671,
                         columnNumber: 1169
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 659,
+                    lineNumber: 671,
                     columnNumber: 117
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -5712,13 +5718,13 @@ function AdminSection({ section, role }) {
                     children: "New staff accounts receive the permissions assigned to the Staff role. Passwords must be at least 12 characters."
                 }, void 0, false, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 659,
+                    lineNumber: 671,
                     columnNumber: 1441
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/admin-section.tsx",
-            lineNumber: 659,
+            lineNumber: 671,
             columnNumber: 12
         }, this);
     }
@@ -5732,7 +5738,7 @@ function AdminSection({ section, role }) {
                     subtitle: meta.subtitle
                 }, void 0, false, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 664,
+                    lineNumber: 676,
                     columnNumber: 28
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -5743,18 +5749,18 @@ function AdminSection({ section, role }) {
                         icon: "lock"
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 664,
+                        lineNumber: 676,
                         columnNumber: 133
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 664,
+                    lineNumber: 676,
                     columnNumber: 106
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/admin-section.tsx",
-            lineNumber: 664,
+            lineNumber: 676,
             columnNumber: 26
         }, this);
         return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Fragment"], {
@@ -5765,7 +5771,7 @@ function AdminSection({ section, role }) {
                     subtitle: meta.subtitle
                 }, void 0, false, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 665,
+                    lineNumber: 677,
                     columnNumber: 14
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("form", {
@@ -5793,7 +5799,7 @@ function AdminSection({ section, role }) {
                                             children: "Business identity & non-GST billing"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 675,
+                                            lineNumber: 687,
                                             columnNumber: 45
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -5801,13 +5807,13 @@ function AdminSection({ section, role }) {
                                             children: "Used across quotations, invoices, receipts and PDFs"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 675,
+                                            lineNumber: 687,
                                             columnNumber: 117
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 675,
+                                    lineNumber: 687,
                                     columnNumber: 40
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -5815,13 +5821,13 @@ function AdminSection({ section, role }) {
                                     children: profile?.gstRegistered ? "GST Registered" : "Non-GST Billing"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 675,
+                                    lineNumber: 687,
                                     columnNumber: 208
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 675,
+                            lineNumber: 687,
                             columnNumber: 7
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5838,7 +5844,7 @@ function AdminSection({ section, role }) {
                                                     children: "Business name"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 677,
+                                                    lineNumber: 689,
                                                     columnNumber: 39
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -5848,13 +5854,13 @@ function AdminSection({ section, role }) {
                                                     required: true
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 677,
+                                                    lineNumber: 689,
                                                     columnNumber: 89
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 677,
+                                            lineNumber: 689,
                                             columnNumber: 9
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -5865,7 +5871,7 @@ function AdminSection({ section, role }) {
                                                     children: "Proprietor name"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 678,
+                                                    lineNumber: 690,
                                                     columnNumber: 39
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -5874,13 +5880,13 @@ function AdminSection({ section, role }) {
                                                     defaultValue: profile?.proprietorName ?? "S. Ganesan"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 678,
+                                                    lineNumber: 690,
                                                     columnNumber: 91
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 678,
+                                            lineNumber: 690,
                                             columnNumber: 9
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -5891,7 +5897,7 @@ function AdminSection({ section, role }) {
                                                     children: "Slogan / tagline"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 679,
+                                                    lineNumber: 691,
                                                     columnNumber: 39
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -5900,13 +5906,13 @@ function AdminSection({ section, role }) {
                                                     defaultValue: profile?.slogan ?? "Treats for Every Celebration"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 679,
+                                                    lineNumber: 691,
                                                     columnNumber: 92
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 679,
+                                            lineNumber: 691,
                                             columnNumber: 9
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -5917,7 +5923,7 @@ function AdminSection({ section, role }) {
                                                     children: "Business email (optional)"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 680,
+                                                    lineNumber: 692,
                                                     columnNumber: 39
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -5928,13 +5934,41 @@ function AdminSection({ section, role }) {
                                                     placeholder: "royaltreats.booking@gmail.com"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 680,
+                                                    lineNumber: 692,
                                                     columnNumber: 101
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 680,
+                                            lineNumber: 692,
+                                            columnNumber: 9
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
+                                            className: "form-field",
+                                            children: [
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                    className: "field-label",
+                                                    children: "Website"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/src/components/admin-section.tsx",
+                                                    lineNumber: 693,
+                                                    columnNumber: 39
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
+                                                    className: "field",
+                                                    type: "url",
+                                                    name: "website",
+                                                    defaultValue: profile?.website ?? "https://royaltreats.in.net/",
+                                                    placeholder: "https://royaltreats.in.net/"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/src/components/admin-section.tsx",
+                                                    lineNumber: 693,
+                                                    columnNumber: 83
+                                                }, this)
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "[project]/src/components/admin-section.tsx",
+                                            lineNumber: 693,
                                             columnNumber: 9
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -5945,7 +5979,7 @@ function AdminSection({ section, role }) {
                                                     children: "Phone numbers"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 681,
+                                                    lineNumber: 694,
                                                     columnNumber: 39
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -5955,13 +5989,13 @@ function AdminSection({ section, role }) {
                                                     placeholder: "9486384911, 9080220839, 7904100277"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 681,
+                                                    lineNumber: 694,
                                                     columnNumber: 89
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 681,
+                                            lineNumber: 694,
                                             columnNumber: 9
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -5972,7 +6006,7 @@ function AdminSection({ section, role }) {
                                                     children: "WhatsApp number"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 682,
+                                                    lineNumber: 695,
                                                     columnNumber: 39
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -5982,13 +6016,13 @@ function AdminSection({ section, role }) {
                                                     placeholder: "9486384911"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 682,
+                                                    lineNumber: 695,
                                                     columnNumber: 91
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 682,
+                                            lineNumber: 695,
                                             columnNumber: 9
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -5999,7 +6033,7 @@ function AdminSection({ section, role }) {
                                                     children: "Operating base city"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 683,
+                                                    lineNumber: 696,
                                                     columnNumber: 39
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -6008,13 +6042,13 @@ function AdminSection({ section, role }) {
                                                     defaultValue: profile?.operatingCity ?? "Coimbatore"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 683,
+                                                    lineNumber: 696,
                                                     columnNumber: 95
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 683,
+                                            lineNumber: 696,
                                             columnNumber: 9
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -6025,7 +6059,7 @@ function AdminSection({ section, role }) {
                                                     children: "Operating state"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 684,
+                                                    lineNumber: 697,
                                                     columnNumber: 39
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -6034,13 +6068,13 @@ function AdminSection({ section, role }) {
                                                     defaultValue: profile?.operatingState ?? "Tamil Nadu"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 684,
+                                                    lineNumber: 697,
                                                     columnNumber: 91
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 684,
+                                            lineNumber: 697,
                                             columnNumber: 9
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -6051,7 +6085,7 @@ function AdminSection({ section, role }) {
                                                     children: "Operating country"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 685,
+                                                    lineNumber: 698,
                                                     columnNumber: 39
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -6060,13 +6094,13 @@ function AdminSection({ section, role }) {
                                                     defaultValue: profile?.operatingCountry ?? "India"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 685,
+                                                    lineNumber: 698,
                                                     columnNumber: 93
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 685,
+                                            lineNumber: 698,
                                             columnNumber: 9
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -6077,7 +6111,7 @@ function AdminSection({ section, role }) {
                                                     children: "Currency"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 686,
+                                                    lineNumber: 699,
                                                     columnNumber: 39
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -6087,13 +6121,13 @@ function AdminSection({ section, role }) {
                                                     readOnly: true
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 686,
+                                                    lineNumber: 699,
                                                     columnNumber: 84
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 686,
+                                            lineNumber: 699,
                                             columnNumber: 9
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -6114,7 +6148,7 @@ function AdminSection({ section, role }) {
                                                     defaultChecked: Boolean(profile?.gstRegistered)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 688,
+                                                    lineNumber: 701,
                                                     columnNumber: 11
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -6127,20 +6161,20 @@ function AdminSection({ section, role }) {
                                                             children: "Enable GST Registered Billing"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 689,
+                                                            lineNumber: 702,
                                                             columnNumber: 60
                                                         }, this),
                                                         " (leave unchecked for Non-GST “INVOICE” documents with 0% tax)"
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 689,
+                                                    lineNumber: 702,
                                                     columnNumber: 11
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 687,
+                                            lineNumber: 700,
                                             columnNumber: 9
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -6151,7 +6185,7 @@ function AdminSection({ section, role }) {
                                                     children: "GSTIN (optional, only if GST registered)"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 691,
+                                                    lineNumber: 704,
                                                     columnNumber: 39
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -6161,13 +6195,13 @@ function AdminSection({ section, role }) {
                                                     placeholder: "Optional 15-digit GSTIN"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 691,
+                                                    lineNumber: 704,
                                                     columnNumber: 116
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 691,
+                                            lineNumber: 704,
                                             columnNumber: 9
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -6178,7 +6212,7 @@ function AdminSection({ section, role }) {
                                                     children: "Default tax rate (%)"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 692,
+                                                    lineNumber: 705,
                                                     columnNumber: 39
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -6191,13 +6225,13 @@ function AdminSection({ section, role }) {
                                                     defaultValue: profile?.taxRate ?? 0
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 692,
+                                                    lineNumber: 705,
                                                     columnNumber: 96
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 692,
+                                            lineNumber: 705,
                                             columnNumber: 9
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -6208,7 +6242,7 @@ function AdminSection({ section, role }) {
                                                     children: "Quotation link validity (days)"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 693,
+                                                    lineNumber: 706,
                                                     columnNumber: 39
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -6221,13 +6255,13 @@ function AdminSection({ section, role }) {
                                                     defaultValue: profile?.quotationValidityDays ?? 14
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 693,
+                                                    lineNumber: 706,
                                                     columnNumber: 106
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 693,
+                                            lineNumber: 706,
                                             columnNumber: 9
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -6238,7 +6272,7 @@ function AdminSection({ section, role }) {
                                                     children: "UPI ID (optional, shown on invoices)"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 694,
+                                                    lineNumber: 707,
                                                     columnNumber: 39
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -6248,13 +6282,13 @@ function AdminSection({ section, role }) {
                                                     placeholder: "e.g. royaltreats@okicici"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 694,
+                                                    lineNumber: 707,
                                                     columnNumber: 112
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 694,
+                                            lineNumber: 707,
                                             columnNumber: 9
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -6265,7 +6299,7 @@ function AdminSection({ section, role }) {
                                                     children: "Business address (optional)"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 695,
+                                                    lineNumber: 708,
                                                     columnNumber: 46
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("textarea", {
@@ -6275,13 +6309,13 @@ function AdminSection({ section, role }) {
                                                     placeholder: "Kanuvai, Coimbatore - 641108"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 695,
+                                                    lineNumber: 708,
                                                     columnNumber: 110
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 695,
+                                            lineNumber: 708,
                                             columnNumber: 9
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -6292,7 +6326,7 @@ function AdminSection({ section, role }) {
                                                     children: "Bank details (optional, shown on invoices)"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 696,
+                                                    lineNumber: 709,
                                                     columnNumber: 46
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("textarea", {
@@ -6302,13 +6336,13 @@ function AdminSection({ section, role }) {
                                                     placeholder: "Account name, bank, account number, IFSC"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 696,
+                                                    lineNumber: 709,
                                                     columnNumber: 125
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 696,
+                                            lineNumber: 709,
                                             columnNumber: 9
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -6319,7 +6353,7 @@ function AdminSection({ section, role }) {
                                                     children: "Default booking terms"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 697,
+                                                    lineNumber: 710,
                                                     columnNumber: 46
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("textarea", {
@@ -6331,19 +6365,19 @@ function AdminSection({ section, role }) {
                                                     }
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 697,
+                                                    lineNumber: 710,
                                                     columnNumber: 104
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 697,
+                                            lineNumber: 710,
                                             columnNumber: 9
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 676,
+                                    lineNumber: 688,
                                     columnNumber: 35
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6363,30 +6397,30 @@ function AdminSection({ section, role }) {
                                                 size: 14
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 698,
+                                                lineNumber: 711,
                                                 columnNumber: 206
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 698,
+                                        lineNumber: 711,
                                         columnNumber: 89
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 698,
+                                    lineNumber: 711,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 676,
+                            lineNumber: 688,
                             columnNumber: 7
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 665,
+                    lineNumber: 677,
                     columnNumber: 92
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -6405,7 +6439,7 @@ function AdminSection({ section, role }) {
                                             children: "Document security"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 699,
+                                            lineNumber: 712,
                                             columnNumber: 103
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -6413,13 +6447,13 @@ function AdminSection({ section, role }) {
                                             children: "Public links are random bearer tokens and can be regenerated from their records."
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 699,
+                                            lineNumber: 712,
                                             columnNumber: 153
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 699,
+                                    lineNumber: 712,
                                     columnNumber: 98
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$icons$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Icon"], {
@@ -6430,13 +6464,13 @@ function AdminSection({ section, role }) {
                                     }
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 699,
+                                    lineNumber: 712,
                                     columnNumber: 273
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 699,
+                            lineNumber: 712,
                             columnNumber: 65
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6449,19 +6483,19 @@ function AdminSection({ section, role }) {
                             children: "Only a digest of each public access token is stored in PostgreSQL. Quotation links expire according to your default validity; invoice links may be regenerated with a new expiry period. Internal customer and document IDs are not used as public URLs."
                         }, void 0, false, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 699,
+                            lineNumber: 712,
                             columnNumber: 341
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 699,
+                    lineNumber: 712,
                     columnNumber: 12
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/admin-section.tsx",
-            lineNumber: 665,
+            lineNumber: 677,
             columnNumber: 12
         }, this);
     }
@@ -6490,7 +6524,7 @@ function AdminSection({ section, role }) {
                                             children: "Customer name *"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 706,
+                                            lineNumber: 719,
                                             columnNumber: 48
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -6501,13 +6535,13 @@ function AdminSection({ section, role }) {
                                             placeholder: "Full name or company"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 706,
+                                            lineNumber: 719,
                                             columnNumber: 100
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 706,
+                                    lineNumber: 719,
                                     columnNumber: 11
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -6518,7 +6552,7 @@ function AdminSection({ section, role }) {
                                             children: "Mobile number"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 707,
+                                            lineNumber: 720,
                                             columnNumber: 41
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -6527,13 +6561,13 @@ function AdminSection({ section, role }) {
                                             placeholder: "+91…"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 707,
+                                            lineNumber: 720,
                                             columnNumber: 91
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 707,
+                                    lineNumber: 720,
                                     columnNumber: 11
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -6544,7 +6578,7 @@ function AdminSection({ section, role }) {
                                             children: "Alternate number"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 708,
+                                            lineNumber: 721,
                                             columnNumber: 41
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -6553,13 +6587,13 @@ function AdminSection({ section, role }) {
                                             placeholder: "Optional"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 708,
+                                            lineNumber: 721,
                                             columnNumber: 94
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 708,
+                                    lineNumber: 721,
                                     columnNumber: 11
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -6570,7 +6604,7 @@ function AdminSection({ section, role }) {
                                             children: "Email address"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 709,
+                                            lineNumber: 722,
                                             columnNumber: 41
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -6580,13 +6614,13 @@ function AdminSection({ section, role }) {
                                             placeholder: "name@example.com"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 709,
+                                            lineNumber: 722,
                                             columnNumber: 91
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 709,
+                                    lineNumber: 722,
                                     columnNumber: 11
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -6597,7 +6631,7 @@ function AdminSection({ section, role }) {
                                             children: "City"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 710,
+                                            lineNumber: 723,
                                             columnNumber: 41
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -6606,13 +6640,13 @@ function AdminSection({ section, role }) {
                                             placeholder: "Coimbatore, Madurai, Chennai…"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 710,
+                                            lineNumber: 723,
                                             columnNumber: 82
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 710,
+                                    lineNumber: 723,
                                     columnNumber: 11
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -6623,7 +6657,7 @@ function AdminSection({ section, role }) {
                                             children: "Address"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 711,
+                                            lineNumber: 724,
                                             columnNumber: 48
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("textarea", {
@@ -6632,13 +6666,13 @@ function AdminSection({ section, role }) {
                                             placeholder: "Street address and locality"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 711,
+                                            lineNumber: 724,
                                             columnNumber: 92
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 711,
+                                    lineNumber: 724,
                                     columnNumber: 11
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -6649,7 +6683,7 @@ function AdminSection({ section, role }) {
                                             children: "GST details (optional)"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 712,
+                                            lineNumber: 725,
                                             columnNumber: 41
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -6658,13 +6692,13 @@ function AdminSection({ section, role }) {
                                             placeholder: "15-digit GSTIN"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 712,
+                                            lineNumber: 725,
                                             columnNumber: 100
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 712,
+                                    lineNumber: 725,
                                     columnNumber: 11
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -6675,7 +6709,7 @@ function AdminSection({ section, role }) {
                                             children: "Notes"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 713,
+                                            lineNumber: 726,
                                             columnNumber: 41
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -6684,24 +6718,24 @@ function AdminSection({ section, role }) {
                                             placeholder: "Preferences or notes"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 713,
+                                            lineNumber: 726,
                                             columnNumber: 83
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 713,
+                                    lineNumber: 726,
                                     columnNumber: 11
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 705,
+                            lineNumber: 718,
                             columnNumber: 37
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 705,
+                        lineNumber: 718,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6714,7 +6748,7 @@ function AdminSection({ section, role }) {
                                 children: "Cancel"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 714,
+                                lineNumber: 727,
                                 columnNumber: 51
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -6724,24 +6758,24 @@ function AdminSection({ section, role }) {
                                 children: busy ? "Saving…" : "Save customer"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 714,
+                                lineNumber: 727,
                                 columnNumber: 155
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 714,
+                        lineNumber: 727,
                         columnNumber: 21
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/admin-section.tsx",
-                lineNumber: 704,
+                lineNumber: 717,
                 columnNumber: 7
             }, this)
         }, void 0, false, {
             fileName: "[project]/src/components/admin-section.tsx",
-            lineNumber: 703,
+            lineNumber: 716,
             columnNumber: 38
         }, this);
         if (modal === "editCustomer" && selectedCustomer) return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(Modal, {
@@ -6768,7 +6802,7 @@ function AdminSection({ section, role }) {
                                             children: "Customer name *"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 718,
+                                            lineNumber: 731,
                                             columnNumber: 44
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -6779,13 +6813,13 @@ function AdminSection({ section, role }) {
                                             minLength: 2
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 718,
+                                            lineNumber: 731,
                                             columnNumber: 96
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 718,
+                                    lineNumber: 731,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -6796,7 +6830,7 @@ function AdminSection({ section, role }) {
                                             children: "Mobile number"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 719,
+                                            lineNumber: 732,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -6805,13 +6839,13 @@ function AdminSection({ section, role }) {
                                             defaultValue: selectedCustomer.mobile ?? ""
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 719,
+                                            lineNumber: 732,
                                             columnNumber: 87
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 719,
+                                    lineNumber: 732,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -6822,7 +6856,7 @@ function AdminSection({ section, role }) {
                                             children: "Alternate number"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 720,
+                                            lineNumber: 733,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -6831,13 +6865,13 @@ function AdminSection({ section, role }) {
                                             defaultValue: selectedCustomer.alternateMobile ?? ""
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 720,
+                                            lineNumber: 733,
                                             columnNumber: 90
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 720,
+                                    lineNumber: 733,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -6848,7 +6882,7 @@ function AdminSection({ section, role }) {
                                             children: "Email address"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 721,
+                                            lineNumber: 734,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -6858,13 +6892,13 @@ function AdminSection({ section, role }) {
                                             defaultValue: selectedCustomer.email ?? ""
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 721,
+                                            lineNumber: 734,
                                             columnNumber: 87
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 721,
+                                    lineNumber: 734,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -6875,7 +6909,7 @@ function AdminSection({ section, role }) {
                                             children: "City"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 722,
+                                            lineNumber: 735,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -6884,13 +6918,13 @@ function AdminSection({ section, role }) {
                                             defaultValue: selectedCustomer.city ?? ""
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 722,
+                                            lineNumber: 735,
                                             columnNumber: 78
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 722,
+                                    lineNumber: 735,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -6901,7 +6935,7 @@ function AdminSection({ section, role }) {
                                             children: "Address"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 723,
+                                            lineNumber: 736,
                                             columnNumber: 44
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("textarea", {
@@ -6910,13 +6944,13 @@ function AdminSection({ section, role }) {
                                             defaultValue: selectedCustomer.billingAddress ?? ""
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 723,
+                                            lineNumber: 736,
                                             columnNumber: 88
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 723,
+                                    lineNumber: 736,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -6927,7 +6961,7 @@ function AdminSection({ section, role }) {
                                             children: "GST details (optional)"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 724,
+                                            lineNumber: 737,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -6936,13 +6970,13 @@ function AdminSection({ section, role }) {
                                             defaultValue: selectedCustomer.gstin ?? ""
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 724,
+                                            lineNumber: 737,
                                             columnNumber: 96
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 724,
+                                    lineNumber: 737,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -6953,7 +6987,7 @@ function AdminSection({ section, role }) {
                                             children: "Notes"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 725,
+                                            lineNumber: 738,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -6962,24 +6996,24 @@ function AdminSection({ section, role }) {
                                             defaultValue: selectedCustomer.notes ?? ""
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 725,
+                                            lineNumber: 738,
                                             columnNumber: 79
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 725,
+                                    lineNumber: 738,
                                     columnNumber: 7
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 717,
+                            lineNumber: 730,
                             columnNumber: 478
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 717,
+                        lineNumber: 730,
                         columnNumber: 450
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6992,7 +7026,7 @@ function AdminSection({ section, role }) {
                                 children: "Cancel"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 726,
+                                lineNumber: 739,
                                 columnNumber: 47
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -7002,24 +7036,24 @@ function AdminSection({ section, role }) {
                                 children: busy ? "Saving…" : "Save changes"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 726,
+                                lineNumber: 739,
                                 columnNumber: 151
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 726,
+                        lineNumber: 739,
                         columnNumber: 17
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/admin-section.tsx",
-                lineNumber: 717,
+                lineNumber: 730,
                 columnNumber: 217
             }, this)
         }, void 0, false, {
             fileName: "[project]/src/components/admin-section.tsx",
-            lineNumber: 717,
+            lineNumber: 730,
             columnNumber: 62
         }, this);
         if (modal === "customerHistory" && customerHistory) return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(Modal, {
@@ -7057,7 +7091,7 @@ function AdminSection({ section, role }) {
                                         ].filter(Boolean).join(" · ") || "No contact info"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 727,
+                                        lineNumber: 740,
                                         columnNumber: 426
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7073,13 +7107,13 @@ function AdminSection({ section, role }) {
                                         ].filter(Boolean).join(" · ") || "No address recorded"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 727,
+                                        lineNumber: 740,
                                         columnNumber: 655
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 727,
+                                lineNumber: 740,
                                 columnNumber: 421
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7097,7 +7131,7 @@ function AdminSection({ section, role }) {
                                         children: "+ Add event"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 727,
+                                        lineNumber: 740,
                                         columnNumber: 977
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -7109,19 +7143,19 @@ function AdminSection({ section, role }) {
                                         children: "Edit profile"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 727,
+                                        lineNumber: 740,
                                         columnNumber: 1138
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 727,
+                                lineNumber: 740,
                                 columnNumber: 936
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 727,
+                        lineNumber: 740,
                         columnNumber: 242
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
@@ -7136,7 +7170,7 @@ function AdminSection({ section, role }) {
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 728,
+                        lineNumber: 741,
                         columnNumber: 7
                     }, this),
                     customerHistory.eventHistory.length ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7151,46 +7185,46 @@ function AdminSection({ section, role }) {
                                                 children: "Event"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 728,
+                                                lineNumber: 741,
                                                 columnNumber: 227
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Date"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 728,
+                                                lineNumber: 741,
                                                 columnNumber: 241
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Venue & city"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 728,
+                                                lineNumber: 741,
                                                 columnNumber: 254
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Guests"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 728,
+                                                lineNumber: 741,
                                                 columnNumber: 279
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Status"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 728,
+                                                lineNumber: 741,
                                                 columnNumber: 294
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 728,
+                                        lineNumber: 741,
                                         columnNumber: 223
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 728,
+                                    lineNumber: 741,
                                     columnNumber: 216
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("tbody", {
@@ -7202,7 +7236,7 @@ function AdminSection({ section, role }) {
                                                         ev.title,
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 728,
+                                                            lineNumber: 741,
                                                             columnNumber: 426
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -7210,20 +7244,20 @@ function AdminSection({ section, role }) {
                                                             children: ev.eventType
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 728,
+                                                            lineNumber: 741,
                                                             columnNumber: 432
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 728,
+                                                    lineNumber: 741,
                                                     columnNumber: 387
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
                                                     children: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["formatDate"])(ev.eventDate)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 728,
+                                                    lineNumber: 741,
                                                     columnNumber: 487
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -7233,14 +7267,14 @@ function AdminSection({ section, role }) {
                                                     ].filter(Boolean).join(", ") || "—"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 728,
+                                                    lineNumber: 741,
                                                     columnNumber: 522
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
                                                     children: ev.guestCount ?? "—"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 728,
+                                                    lineNumber: 741,
                                                     columnNumber: 590
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -7248,41 +7282,41 @@ function AdminSection({ section, role }) {
                                                         status: ev.status
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 728,
+                                                        lineNumber: 741,
                                                         columnNumber: 625
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 728,
+                                                    lineNumber: 741,
                                                     columnNumber: 621
                                                 }, this)
                                             ]
                                         }, ev.id, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 728,
+                                            lineNumber: 741,
                                             columnNumber: 371
                                         }, this))
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 728,
+                                    lineNumber: 741,
                                     columnNumber: 322
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 728,
+                            lineNumber: 741,
                             columnNumber: 186
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 728,
+                        lineNumber: 741,
                         columnNumber: 158
                     }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "empty-inline",
                         children: "No events recorded for this customer yet."
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 728,
+                        lineNumber: 741,
                         columnNumber: 695
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
@@ -7297,7 +7331,7 @@ function AdminSection({ section, role }) {
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 729,
+                        lineNumber: 742,
                         columnNumber: 7
                     }, this),
                     customerHistory.quotationHistory.length ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7312,46 +7346,46 @@ function AdminSection({ section, role }) {
                                                 children: "Reference"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 729,
+                                                lineNumber: 742,
                                                 columnNumber: 239
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Event"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 729,
+                                                lineNumber: 742,
                                                 columnNumber: 257
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Date"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 729,
+                                                lineNumber: 742,
                                                 columnNumber: 271
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Amount"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 729,
+                                                lineNumber: 742,
                                                 columnNumber: 284
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Status"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 729,
+                                                lineNumber: 742,
                                                 columnNumber: 299
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 729,
+                                        lineNumber: 742,
                                         columnNumber: 235
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 729,
+                                    lineNumber: 742,
                                     columnNumber: 228
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("tbody", {
@@ -7362,28 +7396,28 @@ function AdminSection({ section, role }) {
                                                     children: quote.quotationNumber
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 729,
+                                                    lineNumber: 742,
                                                     columnNumber: 402
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
                                                     children: quote.eventType || "Celebration"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 729,
+                                                    lineNumber: 742,
                                                     columnNumber: 459
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
                                                     children: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["formatDate"])(quote.eventDate)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 729,
+                                                    lineNumber: 742,
                                                     columnNumber: 502
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
                                                     children: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["formatCurrency"])(quote.totalAmount)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 729,
+                                                    lineNumber: 742,
                                                     columnNumber: 540
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -7391,41 +7425,41 @@ function AdminSection({ section, role }) {
                                                         status: quote.status
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 729,
+                                                        lineNumber: 742,
                                                         columnNumber: 588
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 729,
+                                                    lineNumber: 742,
                                                     columnNumber: 584
                                                 }, this)
                                             ]
                                         }, quote.id, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 729,
+                                            lineNumber: 742,
                                             columnNumber: 383
                                         }, this))
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 729,
+                                    lineNumber: 742,
                                     columnNumber: 327
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 729,
+                            lineNumber: 742,
                             columnNumber: 198
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 729,
+                        lineNumber: 742,
                         columnNumber: 170
                     }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "empty-inline",
                         children: "No quotations for this customer yet."
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 729,
+                        lineNumber: 742,
                         columnNumber: 661
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
@@ -7440,7 +7474,7 @@ function AdminSection({ section, role }) {
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 730,
+                        lineNumber: 743,
                         columnNumber: 7
                     }, this),
                     customerHistory.invoiceHistory.length ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7455,53 +7489,53 @@ function AdminSection({ section, role }) {
                                                 children: "Invoice"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 730,
+                                                lineNumber: 743,
                                                 columnNumber: 233
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Event"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 730,
+                                                lineNumber: 743,
                                                 columnNumber: 249
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Date"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 730,
+                                                lineNumber: 743,
                                                 columnNumber: 263
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Total"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 730,
+                                                lineNumber: 743,
                                                 columnNumber: 276
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Balance"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 730,
+                                                lineNumber: 743,
                                                 columnNumber: 290
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Status"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 730,
+                                                lineNumber: 743,
                                                 columnNumber: 306
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 730,
+                                        lineNumber: 743,
                                         columnNumber: 229
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 730,
+                                    lineNumber: 743,
                                     columnNumber: 222
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("tbody", {
@@ -7512,35 +7546,35 @@ function AdminSection({ section, role }) {
                                                     children: invoice.invoiceNumber
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 730,
+                                                    lineNumber: 743,
                                                     columnNumber: 411
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
                                                     children: invoice.eventType || "Celebration"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 730,
+                                                    lineNumber: 743,
                                                     columnNumber: 468
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
                                                     children: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["formatDate"])(invoice.eventDate)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 730,
+                                                    lineNumber: 743,
                                                     columnNumber: 513
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
                                                     children: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["formatCurrency"])(invoice.totalAmount)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 730,
+                                                    lineNumber: 743,
                                                     columnNumber: 553
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
                                                     children: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["formatCurrency"])(invoice.balanceAmount)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 730,
+                                                    lineNumber: 743,
                                                     columnNumber: 599
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -7548,41 +7582,41 @@ function AdminSection({ section, role }) {
                                                         status: Number(invoice.balanceAmount) <= 0.005 ? "paid" : Number(invoice.amountPaid) > 0 ? "partially-paid" : "unpaid"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 730,
+                                                        lineNumber: 743,
                                                         columnNumber: 651
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 730,
+                                                    lineNumber: 743,
                                                     columnNumber: 647
                                                 }, this)
                                             ]
                                         }, invoice.id, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 730,
+                                            lineNumber: 743,
                                             columnNumber: 390
                                         }, this))
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 730,
+                                    lineNumber: 743,
                                     columnNumber: 334
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 730,
+                            lineNumber: 743,
                             columnNumber: 192
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 730,
+                        lineNumber: 743,
                         columnNumber: 164
                     }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "empty-inline",
                         children: "No invoices for this customer yet."
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 730,
+                        lineNumber: 743,
                         columnNumber: 822
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
@@ -7597,7 +7631,7 @@ function AdminSection({ section, role }) {
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 731,
+                        lineNumber: 744,
                         columnNumber: 7
                     }, this),
                     customerHistory.paymentHistory.length ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7612,46 +7646,46 @@ function AdminSection({ section, role }) {
                                                 children: "Date"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 731,
+                                                lineNumber: 744,
                                                 columnNumber: 240
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Invoice"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 731,
+                                                lineNumber: 744,
                                                 columnNumber: 253
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Type"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 731,
+                                                lineNumber: 744,
                                                 columnNumber: 269
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Method"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 731,
+                                                lineNumber: 744,
                                                 columnNumber: 282
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 children: "Amount"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 731,
+                                                lineNumber: 744,
                                                 columnNumber: 297
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 731,
+                                        lineNumber: 744,
                                         columnNumber: 236
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 731,
+                                    lineNumber: 744,
                                     columnNumber: 229
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("tbody", {
@@ -7661,7 +7695,7 @@ function AdminSection({ section, role }) {
                                                     children: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$format$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["formatDate"])(pay.paymentDate)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 731,
+                                                    lineNumber: 744,
                                                     columnNumber: 394
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -7669,7 +7703,7 @@ function AdminSection({ section, role }) {
                                                     children: pay.invoiceNumber
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 731,
+                                                    lineNumber: 744,
                                                     columnNumber: 432
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -7679,7 +7713,7 @@ function AdminSection({ section, role }) {
                                                     children: pay.type
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 731,
+                                                    lineNumber: 744,
                                                     columnNumber: 485
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -7689,7 +7723,7 @@ function AdminSection({ section, role }) {
                                                     children: pay.method.replaceAll("_", " ")
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 731,
+                                                    lineNumber: 744,
                                                     columnNumber: 544
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -7700,47 +7734,47 @@ function AdminSection({ section, role }) {
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 731,
+                                                    lineNumber: 744,
                                                     columnNumber: 626
                                                 }, this)
                                             ]
                                         }, pay.id, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 731,
+                                            lineNumber: 744,
                                             columnNumber: 377
                                         }, this))
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 731,
+                                    lineNumber: 744,
                                     columnNumber: 325
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 731,
+                            lineNumber: 744,
                             columnNumber: 199
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 731,
+                        lineNumber: 744,
                         columnNumber: 171
                     }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "empty-inline",
                         children: "No payments recorded for this customer yet."
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 731,
+                        lineNumber: 744,
                         columnNumber: 755
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/admin-section.tsx",
-                lineNumber: 727,
+                lineNumber: 740,
                 columnNumber: 214
             }, this)
         }, void 0, false, {
             fileName: "[project]/src/components/admin-section.tsx",
-            lineNumber: 727,
+            lineNumber: 740,
             columnNumber: 64
         }, this);
         if (modal === "event") return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(Modal, {
@@ -7768,7 +7802,7 @@ function AdminSection({ section, role }) {
                                             children: "Customer *"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 733,
+                                            lineNumber: 746,
                                             columnNumber: 44
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("select", {
@@ -7783,7 +7817,7 @@ function AdminSection({ section, role }) {
                                                     children: "Choose a customer…"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 733,
+                                                    lineNumber: 746,
                                                     columnNumber: 193
                                                 }, this),
                                                 customers.map((c)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -7795,19 +7829,19 @@ function AdminSection({ section, role }) {
                                                         ]
                                                     }, c.id, true, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 733,
+                                                        lineNumber: 746,
                                                         columnNumber: 268
                                                     }, this))
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 733,
+                                            lineNumber: 746,
                                             columnNumber: 91
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 733,
+                                    lineNumber: 746,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -7818,7 +7852,7 @@ function AdminSection({ section, role }) {
                                             children: "Event title *"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 734,
+                                            lineNumber: 747,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -7829,13 +7863,13 @@ function AdminSection({ section, role }) {
                                             placeholder: "e.g. Karthik & Priya Wedding"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 734,
+                                            lineNumber: 747,
                                             columnNumber: 87
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 734,
+                                    lineNumber: 747,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -7846,7 +7880,7 @@ function AdminSection({ section, role }) {
                                             children: "Event type *"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 735,
+                                            lineNumber: 748,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -7857,13 +7891,13 @@ function AdminSection({ section, role }) {
                                             placeholder: "Wedding, Birthday, Corporate…"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 735,
+                                            lineNumber: 748,
                                             columnNumber: 86
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 735,
+                                    lineNumber: 748,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -7874,7 +7908,7 @@ function AdminSection({ section, role }) {
                                             children: "Event date"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 736,
+                                            lineNumber: 749,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -7883,13 +7917,13 @@ function AdminSection({ section, role }) {
                                             type: "date"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 736,
+                                            lineNumber: 749,
                                             columnNumber: 84
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 736,
+                                    lineNumber: 749,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7907,7 +7941,7 @@ function AdminSection({ section, role }) {
                                                     children: "Start time"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 737,
+                                                    lineNumber: 750,
                                                     columnNumber: 110
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -7916,13 +7950,13 @@ function AdminSection({ section, role }) {
                                                     type: "time"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 737,
+                                                    lineNumber: 750,
                                                     columnNumber: 157
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 737,
+                                            lineNumber: 750,
                                             columnNumber: 80
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -7933,7 +7967,7 @@ function AdminSection({ section, role }) {
                                                     children: "End time"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 737,
+                                                    lineNumber: 750,
                                                     columnNumber: 251
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -7942,19 +7976,19 @@ function AdminSection({ section, role }) {
                                                     type: "time"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 737,
+                                                    lineNumber: 750,
                                                     columnNumber: 296
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 737,
+                                            lineNumber: 750,
                                             columnNumber: 221
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 737,
+                                    lineNumber: 750,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -7965,7 +7999,7 @@ function AdminSection({ section, role }) {
                                             children: "Venue name"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 738,
+                                            lineNumber: 751,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -7974,13 +8008,13 @@ function AdminSection({ section, role }) {
                                             placeholder: "Mahal, hotel or hall"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 738,
+                                            lineNumber: 751,
                                             columnNumber: 84
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 738,
+                                    lineNumber: 751,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -7991,7 +8025,7 @@ function AdminSection({ section, role }) {
                                             children: "City"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 739,
+                                            lineNumber: 752,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -8000,13 +8034,13 @@ function AdminSection({ section, role }) {
                                             placeholder: "Coimbatore, Karaikudi, Chennai…"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 739,
+                                            lineNumber: 752,
                                             columnNumber: 78
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 739,
+                                    lineNumber: 752,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -8017,7 +8051,7 @@ function AdminSection({ section, role }) {
                                             children: "District"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 740,
+                                            lineNumber: 753,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -8026,13 +8060,13 @@ function AdminSection({ section, role }) {
                                             placeholder: "e.g. Coimbatore, Sivaganga"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 740,
+                                            lineNumber: 753,
                                             columnNumber: 82
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 740,
+                                    lineNumber: 753,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -8043,7 +8077,7 @@ function AdminSection({ section, role }) {
                                             children: "State"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 741,
+                                            lineNumber: 754,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -8053,13 +8087,13 @@ function AdminSection({ section, role }) {
                                             placeholder: "Tamil Nadu"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 741,
+                                            lineNumber: 754,
                                             columnNumber: 79
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 741,
+                                    lineNumber: 754,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -8070,7 +8104,7 @@ function AdminSection({ section, role }) {
                                             children: "PIN code"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 742,
+                                            lineNumber: 755,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -8079,13 +8113,13 @@ function AdminSection({ section, role }) {
                                             placeholder: "641108"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 742,
+                                            lineNumber: 755,
                                             columnNumber: 82
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 742,
+                                    lineNumber: 755,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -8096,7 +8130,7 @@ function AdminSection({ section, role }) {
                                             children: "Full venue address"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 743,
+                                            lineNumber: 756,
                                             columnNumber: 44
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("textarea", {
@@ -8105,13 +8139,13 @@ function AdminSection({ section, role }) {
                                             placeholder: "Street, landmark and pin code"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 743,
+                                            lineNumber: 756,
                                             columnNumber: 99
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 743,
+                                    lineNumber: 756,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -8122,7 +8156,7 @@ function AdminSection({ section, role }) {
                                             children: "Guest count"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 744,
+                                            lineNumber: 757,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -8134,13 +8168,13 @@ function AdminSection({ section, role }) {
                                             placeholder: "Optional"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 744,
+                                            lineNumber: 757,
                                             columnNumber: 85
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 744,
+                                    lineNumber: 757,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -8151,7 +8185,7 @@ function AdminSection({ section, role }) {
                                             children: "Event status"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 745,
+                                            lineNumber: 758,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("select", {
@@ -8164,7 +8198,7 @@ function AdminSection({ section, role }) {
                                                     children: "Inquiry"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 745,
+                                                    lineNumber: 758,
                                                     columnNumber: 156
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -8172,7 +8206,7 @@ function AdminSection({ section, role }) {
                                                     children: "Quoted"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 745,
+                                                    lineNumber: 758,
                                                     columnNumber: 196
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -8180,7 +8214,7 @@ function AdminSection({ section, role }) {
                                                     children: "Confirmed"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 745,
+                                                    lineNumber: 758,
                                                     columnNumber: 234
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -8188,7 +8222,7 @@ function AdminSection({ section, role }) {
                                                     children: "Completed"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 745,
+                                                    lineNumber: 758,
                                                     columnNumber: 278
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -8196,19 +8230,19 @@ function AdminSection({ section, role }) {
                                                     children: "Cancelled"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 745,
+                                                    lineNumber: 758,
                                                     columnNumber: 322
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 745,
+                                            lineNumber: 758,
                                             columnNumber: 86
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 745,
+                                    lineNumber: 758,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -8219,7 +8253,7 @@ function AdminSection({ section, role }) {
                                             children: "Event contact person"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 746,
+                                            lineNumber: 759,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -8228,13 +8262,13 @@ function AdminSection({ section, role }) {
                                             placeholder: "Optional"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 746,
+                                            lineNumber: 759,
                                             columnNumber: 94
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 746,
+                                    lineNumber: 759,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -8245,7 +8279,7 @@ function AdminSection({ section, role }) {
                                             children: "Event contact phone"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 747,
+                                            lineNumber: 760,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -8254,13 +8288,13 @@ function AdminSection({ section, role }) {
                                             placeholder: "Optional"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 747,
+                                            lineNumber: 760,
                                             columnNumber: 93
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 747,
+                                    lineNumber: 760,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -8271,7 +8305,7 @@ function AdminSection({ section, role }) {
                                             children: "Requirements"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 748,
+                                            lineNumber: 761,
                                             columnNumber: 44
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("textarea", {
@@ -8280,13 +8314,13 @@ function AdminSection({ section, role }) {
                                             placeholder: "Counter placement, timing or setup requirements"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 748,
+                                            lineNumber: 761,
                                             columnNumber: 93
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 748,
+                                    lineNumber: 761,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -8297,7 +8331,7 @@ function AdminSection({ section, role }) {
                                             children: "Notes"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 749,
+                                            lineNumber: 762,
                                             columnNumber: 44
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("textarea", {
@@ -8306,24 +8340,24 @@ function AdminSection({ section, role }) {
                                             placeholder: "Internal notes"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 749,
+                                            lineNumber: 762,
                                             columnNumber: 86
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 749,
+                                    lineNumber: 762,
                                     columnNumber: 7
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 732,
+                            lineNumber: 745,
                             columnNumber: 381
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 732,
+                        lineNumber: 745,
                         columnNumber: 353
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -8336,7 +8370,7 @@ function AdminSection({ section, role }) {
                                 children: "Cancel"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 750,
+                                lineNumber: 763,
                                 columnNumber: 47
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -8346,24 +8380,24 @@ function AdminSection({ section, role }) {
                                 children: busy ? "Saving…" : "Save event"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 750,
+                                lineNumber: 763,
                                 columnNumber: 151
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 750,
+                        lineNumber: 763,
                         columnNumber: 17
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/admin-section.tsx",
-                lineNumber: 732,
+                lineNumber: 745,
                 columnNumber: 160
             }, this)
         }, void 0, false, {
             fileName: "[project]/src/components/admin-section.tsx",
-            lineNumber: 732,
+            lineNumber: 745,
             columnNumber: 35
         }, this);
         if (modal === "editEvent" && selectedEvent) return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(Modal, {
@@ -8391,7 +8425,7 @@ function AdminSection({ section, role }) {
                                             children: "Event title *"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 752,
+                                            lineNumber: 765,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -8402,13 +8436,13 @@ function AdminSection({ section, role }) {
                                             defaultValue: selectedEvent.title
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 752,
+                                            lineNumber: 765,
                                             columnNumber: 87
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 752,
+                                    lineNumber: 765,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -8419,7 +8453,7 @@ function AdminSection({ section, role }) {
                                             children: "Event type *"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 753,
+                                            lineNumber: 766,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -8430,13 +8464,13 @@ function AdminSection({ section, role }) {
                                             defaultValue: selectedEvent.eventType
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 753,
+                                            lineNumber: 766,
                                             columnNumber: 86
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 753,
+                                    lineNumber: 766,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -8447,7 +8481,7 @@ function AdminSection({ section, role }) {
                                             children: "Event date"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 754,
+                                            lineNumber: 767,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -8457,13 +8491,13 @@ function AdminSection({ section, role }) {
                                             defaultValue: selectedEvent.eventDate ?? ""
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 754,
+                                            lineNumber: 767,
                                             columnNumber: 84
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 754,
+                                    lineNumber: 767,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -8481,7 +8515,7 @@ function AdminSection({ section, role }) {
                                                     children: "Start time"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 755,
+                                                    lineNumber: 768,
                                                     columnNumber: 110
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -8491,13 +8525,13 @@ function AdminSection({ section, role }) {
                                                     defaultValue: selectedEvent.startTime ?? ""
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 755,
+                                                    lineNumber: 768,
                                                     columnNumber: 157
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 755,
+                                            lineNumber: 768,
                                             columnNumber: 80
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -8508,7 +8542,7 @@ function AdminSection({ section, role }) {
                                                     children: "End time"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 755,
+                                                    lineNumber: 768,
                                                     columnNumber: 296
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -8518,19 +8552,19 @@ function AdminSection({ section, role }) {
                                                     defaultValue: selectedEvent.endTime ?? ""
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 755,
+                                                    lineNumber: 768,
                                                     columnNumber: 341
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 755,
+                                            lineNumber: 768,
                                             columnNumber: 266
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 755,
+                                    lineNumber: 768,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -8541,7 +8575,7 @@ function AdminSection({ section, role }) {
                                             children: "Venue name"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 756,
+                                            lineNumber: 769,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -8550,13 +8584,13 @@ function AdminSection({ section, role }) {
                                             defaultValue: selectedEvent.venueName ?? ""
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 756,
+                                            lineNumber: 769,
                                             columnNumber: 84
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 756,
+                                    lineNumber: 769,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -8567,7 +8601,7 @@ function AdminSection({ section, role }) {
                                             children: "City"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 757,
+                                            lineNumber: 770,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -8576,13 +8610,13 @@ function AdminSection({ section, role }) {
                                             defaultValue: selectedEvent.city ?? ""
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 757,
+                                            lineNumber: 770,
                                             columnNumber: 78
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 757,
+                                    lineNumber: 770,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -8593,7 +8627,7 @@ function AdminSection({ section, role }) {
                                             children: "District"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 758,
+                                            lineNumber: 771,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -8602,13 +8636,13 @@ function AdminSection({ section, role }) {
                                             defaultValue: selectedEvent.district ?? ""
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 758,
+                                            lineNumber: 771,
                                             columnNumber: 82
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 758,
+                                    lineNumber: 771,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -8619,7 +8653,7 @@ function AdminSection({ section, role }) {
                                             children: "State"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 759,
+                                            lineNumber: 772,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -8628,13 +8662,13 @@ function AdminSection({ section, role }) {
                                             defaultValue: selectedEvent.state ?? "Tamil Nadu"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 759,
+                                            lineNumber: 772,
                                             columnNumber: 79
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 759,
+                                    lineNumber: 772,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -8645,7 +8679,7 @@ function AdminSection({ section, role }) {
                                             children: "PIN code"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 760,
+                                            lineNumber: 773,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -8654,13 +8688,13 @@ function AdminSection({ section, role }) {
                                             defaultValue: selectedEvent.pinCode ?? ""
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 760,
+                                            lineNumber: 773,
                                             columnNumber: 82
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 760,
+                                    lineNumber: 773,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -8671,7 +8705,7 @@ function AdminSection({ section, role }) {
                                             children: "Full venue address"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 761,
+                                            lineNumber: 774,
                                             columnNumber: 44
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("textarea", {
@@ -8680,13 +8714,13 @@ function AdminSection({ section, role }) {
                                             defaultValue: selectedEvent.venueAddress ?? ""
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 761,
+                                            lineNumber: 774,
                                             columnNumber: 99
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 761,
+                                    lineNumber: 774,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -8697,7 +8731,7 @@ function AdminSection({ section, role }) {
                                             children: "Guest count"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 762,
+                                            lineNumber: 775,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -8709,13 +8743,13 @@ function AdminSection({ section, role }) {
                                             defaultValue: selectedEvent.guestCount ?? ""
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 762,
+                                            lineNumber: 775,
                                             columnNumber: 85
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 762,
+                                    lineNumber: 775,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -8726,7 +8760,7 @@ function AdminSection({ section, role }) {
                                             children: "Event status"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 763,
+                                            lineNumber: 776,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("select", {
@@ -8739,7 +8773,7 @@ function AdminSection({ section, role }) {
                                                     children: "Inquiry"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 763,
+                                                    lineNumber: 776,
                                                     columnNumber: 169
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -8747,7 +8781,7 @@ function AdminSection({ section, role }) {
                                                     children: "Quoted"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 763,
+                                                    lineNumber: 776,
                                                     columnNumber: 209
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -8755,7 +8789,7 @@ function AdminSection({ section, role }) {
                                                     children: "Confirmed"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 763,
+                                                    lineNumber: 776,
                                                     columnNumber: 247
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -8763,7 +8797,7 @@ function AdminSection({ section, role }) {
                                                     children: "Completed"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 763,
+                                                    lineNumber: 776,
                                                     columnNumber: 291
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -8771,19 +8805,19 @@ function AdminSection({ section, role }) {
                                                     children: "Cancelled"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 763,
+                                                    lineNumber: 776,
                                                     columnNumber: 335
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 763,
+                                            lineNumber: 776,
                                             columnNumber: 86
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 763,
+                                    lineNumber: 776,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -8794,7 +8828,7 @@ function AdminSection({ section, role }) {
                                             children: "Event contact person"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 764,
+                                            lineNumber: 777,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -8803,13 +8837,13 @@ function AdminSection({ section, role }) {
                                             defaultValue: selectedEvent.contactName ?? ""
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 764,
+                                            lineNumber: 777,
                                             columnNumber: 94
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 764,
+                                    lineNumber: 777,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -8820,7 +8854,7 @@ function AdminSection({ section, role }) {
                                             children: "Event contact phone"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 765,
+                                            lineNumber: 778,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -8829,13 +8863,13 @@ function AdminSection({ section, role }) {
                                             defaultValue: selectedEvent.contactPhone ?? ""
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 765,
+                                            lineNumber: 778,
                                             columnNumber: 93
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 765,
+                                    lineNumber: 778,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -8846,7 +8880,7 @@ function AdminSection({ section, role }) {
                                             children: "Requirements"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 766,
+                                            lineNumber: 779,
                                             columnNumber: 44
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("textarea", {
@@ -8855,13 +8889,13 @@ function AdminSection({ section, role }) {
                                             defaultValue: selectedEvent.requirements ?? ""
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 766,
+                                            lineNumber: 779,
                                             columnNumber: 93
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 766,
+                                    lineNumber: 779,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -8872,7 +8906,7 @@ function AdminSection({ section, role }) {
                                             children: "Notes"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 767,
+                                            lineNumber: 780,
                                             columnNumber: 44
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("textarea", {
@@ -8881,24 +8915,24 @@ function AdminSection({ section, role }) {
                                             defaultValue: selectedEvent.notes ?? ""
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 767,
+                                            lineNumber: 780,
                                             columnNumber: 86
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 767,
+                                    lineNumber: 780,
                                     columnNumber: 7
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 751,
+                            lineNumber: 764,
                             columnNumber: 454
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 751,
+                        lineNumber: 764,
                         columnNumber: 426
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -8911,7 +8945,7 @@ function AdminSection({ section, role }) {
                                 children: "Cancel"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 768,
+                                lineNumber: 781,
                                 columnNumber: 47
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -8921,24 +8955,24 @@ function AdminSection({ section, role }) {
                                 children: busy ? "Saving…" : "Save changes"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 768,
+                                lineNumber: 781,
                                 columnNumber: 151
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 768,
+                        lineNumber: 781,
                         columnNumber: 17
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/admin-section.tsx",
-                lineNumber: 751,
+                lineNumber: 764,
                 columnNumber: 210
             }, this)
         }, void 0, false, {
             fileName: "[project]/src/components/admin-section.tsx",
-            lineNumber: 751,
+            lineNumber: 764,
             columnNumber: 56
         }, this);
         if (modal === "category") return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(Modal, {
@@ -8963,7 +8997,7 @@ function AdminSection({ section, role }) {
                                         children: "Category name *"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 769,
+                                        lineNumber: 782,
                                         columnNumber: 446
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -8974,13 +9008,13 @@ function AdminSection({ section, role }) {
                                         placeholder: "e.g. Waffle Counter"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 769,
+                                        lineNumber: 782,
                                         columnNumber: 498
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 769,
+                                lineNumber: 782,
                                 columnNumber: 416
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -8995,7 +9029,7 @@ function AdminSection({ section, role }) {
                                         children: "Description"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 769,
+                                        lineNumber: 782,
                                         columnNumber: 676
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("textarea", {
@@ -9004,19 +9038,19 @@ function AdminSection({ section, role }) {
                                         placeholder: "A short description for your team"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 769,
+                                        lineNumber: 782,
                                         columnNumber: 724
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 769,
+                                lineNumber: 782,
                                 columnNumber: 602
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 769,
+                        lineNumber: 782,
                         columnNumber: 388
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -9029,7 +9063,7 @@ function AdminSection({ section, role }) {
                                 children: "Cancel"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 769,
+                                lineNumber: 782,
                                 columnNumber: 874
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -9039,24 +9073,24 @@ function AdminSection({ section, role }) {
                                 children: "Create category"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 769,
+                                lineNumber: 782,
                                 columnNumber: 978
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 769,
+                        lineNumber: 782,
                         columnNumber: 844
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/admin-section.tsx",
-                lineNumber: 769,
+                lineNumber: 782,
                 columnNumber: 170
             }, this)
         }, void 0, false, {
             fileName: "[project]/src/components/admin-section.tsx",
-            lineNumber: 769,
+            lineNumber: 782,
             columnNumber: 38
         }, this);
         if (modal === "editCategory" && selectedCategory) return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(Modal, {
@@ -9081,7 +9115,7 @@ function AdminSection({ section, role }) {
                                         children: "Category name *"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 770,
+                                        lineNumber: 783,
                                         columnNumber: 496
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -9092,13 +9126,13 @@ function AdminSection({ section, role }) {
                                         minLength: 2
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 770,
+                                        lineNumber: 783,
                                         columnNumber: 548
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 770,
+                                lineNumber: 783,
                                 columnNumber: 466
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -9113,7 +9147,7 @@ function AdminSection({ section, role }) {
                                         children: "Description"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 770,
+                                        lineNumber: 783,
                                         columnNumber: 729
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("textarea", {
@@ -9122,19 +9156,19 @@ function AdminSection({ section, role }) {
                                         defaultValue: selectedCategory.description ?? ""
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 770,
+                                        lineNumber: 783,
                                         columnNumber: 777
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 770,
+                                lineNumber: 783,
                                 columnNumber: 655
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 770,
+                        lineNumber: 783,
                         columnNumber: 438
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -9147,7 +9181,7 @@ function AdminSection({ section, role }) {
                                 children: "Cancel"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 770,
+                                lineNumber: 783,
                                 columnNumber: 929
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -9157,24 +9191,24 @@ function AdminSection({ section, role }) {
                                 children: busy ? "Saving…" : "Save counter"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 770,
+                                lineNumber: 783,
                                 columnNumber: 1033
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 770,
+                        lineNumber: 783,
                         columnNumber: 899
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/admin-section.tsx",
-                lineNumber: 770,
+                lineNumber: 783,
                 columnNumber: 196
             }, this)
         }, void 0, false, {
             fileName: "[project]/src/components/admin-section.tsx",
-            lineNumber: 770,
+            lineNumber: 783,
             columnNumber: 62
         }, this);
         if (modal === "editProduct" && selectedProduct) return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(Modal, {
@@ -9213,7 +9247,7 @@ function AdminSection({ section, role }) {
                                             children: "Product name *"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 771,
+                                            lineNumber: 784,
                                             columnNumber: 1340
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -9224,13 +9258,13 @@ function AdminSection({ section, role }) {
                                             minLength: 2
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 771,
+                                            lineNumber: 784,
                                             columnNumber: 1391
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 771,
+                                    lineNumber: 784,
                                     columnNumber: 1303
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -9241,7 +9275,7 @@ function AdminSection({ section, role }) {
                                             children: "Client / Party rate (INR)"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 771,
+                                            lineNumber: 784,
                                             columnNumber: 1527
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -9253,13 +9287,13 @@ function AdminSection({ section, role }) {
                                             defaultValue: selectedProduct.basePrice
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 771,
+                                            lineNumber: 784,
                                             columnNumber: 1589
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 771,
+                                    lineNumber: 784,
                                     columnNumber: 1497
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -9270,7 +9304,7 @@ function AdminSection({ section, role }) {
                                             children: "Caterer rate (INR, optional)"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 771,
+                                            lineNumber: 784,
                                             columnNumber: 1746
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -9283,13 +9317,13 @@ function AdminSection({ section, role }) {
                                             placeholder: "Same as Client rate if blank"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 771,
+                                            lineNumber: 784,
                                             columnNumber: 1811
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 771,
+                                    lineNumber: 784,
                                     columnNumber: 1716
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -9300,7 +9334,7 @@ function AdminSection({ section, role }) {
                                             children: "Pricing structure"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 771,
+                                            lineNumber: 784,
                                             columnNumber: 2023
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("select", {
@@ -9313,7 +9347,7 @@ function AdminSection({ section, role }) {
                                                     children: "Per serving / per person"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 771,
+                                                    lineNumber: 784,
                                                     columnNumber: 2172
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -9321,7 +9355,7 @@ function AdminSection({ section, role }) {
                                                     children: "Fixed counter fee"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 771,
+                                                    lineNumber: 784,
                                                     columnNumber: 2233
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -9329,7 +9363,7 @@ function AdminSection({ section, role }) {
                                                     children: "Bulk package + overage"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 771,
+                                                    lineNumber: 784,
                                                     columnNumber: 2289
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -9337,7 +9371,7 @@ function AdminSection({ section, role }) {
                                                     children: "Tiered quantity"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 771,
+                                                    lineNumber: 784,
                                                     columnNumber: 2349
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -9345,7 +9379,7 @@ function AdminSection({ section, role }) {
                                                     children: "Composition / option groups"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 771,
+                                                    lineNumber: 784,
                                                     columnNumber: 2403
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -9353,7 +9387,7 @@ function AdminSection({ section, role }) {
                                                     children: "Custom negotiated"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 771,
+                                                    lineNumber: 784,
                                                     columnNumber: 2467
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -9361,7 +9395,7 @@ function AdminSection({ section, role }) {
                                                     children: "Fixed price"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 771,
+                                                    lineNumber: 784,
                                                     columnNumber: 2516
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -9369,7 +9403,7 @@ function AdminSection({ section, role }) {
                                                     children: "Quantity based"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 771,
+                                                    lineNumber: 784,
                                                     columnNumber: 2558
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -9377,7 +9411,7 @@ function AdminSection({ section, role }) {
                                                     children: "Variant based"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 771,
+                                                    lineNumber: 784,
                                                     columnNumber: 2606
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -9385,19 +9419,19 @@ function AdminSection({ section, role }) {
                                                     children: "Ingredient based"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 771,
+                                                    lineNumber: 784,
                                                     columnNumber: 2652
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 771,
+                                            lineNumber: 784,
                                             columnNumber: 2077
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 771,
+                                    lineNumber: 784,
                                     columnNumber: 1993
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -9408,7 +9442,7 @@ function AdminSection({ section, role }) {
                                             children: "Minimum qty (optional)"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 771,
+                                            lineNumber: 784,
                                             columnNumber: 2751
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -9421,13 +9455,13 @@ function AdminSection({ section, role }) {
                                             placeholder: "No forced minimum"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 771,
+                                            lineNumber: 784,
                                             columnNumber: 2810
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 771,
+                                    lineNumber: 784,
                                     columnNumber: 2721
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -9438,7 +9472,7 @@ function AdminSection({ section, role }) {
                                             children: "Maximum qty (optional)"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 771,
+                                            lineNumber: 784,
                                             columnNumber: 3012
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -9451,13 +9485,13 @@ function AdminSection({ section, role }) {
                                             placeholder: "No limit"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 771,
+                                            lineNumber: 784,
                                             columnNumber: 3071
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 771,
+                                    lineNumber: 784,
                                     columnNumber: 2982
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -9468,7 +9502,7 @@ function AdminSection({ section, role }) {
                                             children: "Package included qty"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 771,
+                                            lineNumber: 784,
                                             columnNumber: 3264
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -9481,13 +9515,13 @@ function AdminSection({ section, role }) {
                                             placeholder: "For bulk packages"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 771,
+                                            lineNumber: 784,
                                             columnNumber: 3321
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 771,
+                                    lineNumber: 784,
                                     columnNumber: 3234
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -9498,7 +9532,7 @@ function AdminSection({ section, role }) {
                                             children: "Overage unit rate (INR)"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 771,
+                                            lineNumber: 784,
                                             columnNumber: 3535
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -9511,13 +9545,13 @@ function AdminSection({ section, role }) {
                                             placeholder: "Extra unit rate"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 771,
+                                            lineNumber: 784,
                                             columnNumber: 3595
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 771,
+                                    lineNumber: 784,
                                     columnNumber: 3505
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -9528,7 +9562,7 @@ function AdminSection({ section, role }) {
                                             children: "Description"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 771,
+                                            lineNumber: 784,
                                             columnNumber: 3809
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("textarea", {
@@ -9537,13 +9571,13 @@ function AdminSection({ section, role }) {
                                             defaultValue: selectedProduct.description ?? ""
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 771,
+                                            lineNumber: 784,
                                             columnNumber: 3857
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 771,
+                                    lineNumber: 784,
                                     columnNumber: 3772
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -9554,7 +9588,7 @@ function AdminSection({ section, role }) {
                                             children: "Option groups (composition / size / fruit picker)"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 771,
+                                            lineNumber: 784,
                                             columnNumber: 4009
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("textarea", {
@@ -9564,13 +9598,13 @@ function AdminSection({ section, role }) {
                                             placeholder: "Bowl Size | single | 1 | 1 :: 4-Fruit Bowl | 0, 7-Fruit Bowl | 40\nFruits | multi | 1 | 7 :: Mango | 0, Pomegranate | 0"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 771,
+                                            lineNumber: 784,
                                             columnNumber: 4095
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 771,
+                                    lineNumber: 784,
                                     columnNumber: 3972
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -9581,7 +9615,7 @@ function AdminSection({ section, role }) {
                                             children: "Variants · name | price modifier"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 771,
+                                            lineNumber: 784,
                                             columnNumber: 4392
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("textarea", {
@@ -9590,13 +9624,13 @@ function AdminSection({ section, role }) {
                                             defaultValue: optionLines(selectedProduct.variants, "priceModifier")
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 771,
+                                            lineNumber: 784,
                                             columnNumber: 4461
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 771,
+                                    lineNumber: 784,
                                     columnNumber: 4362
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -9607,7 +9641,7 @@ function AdminSection({ section, role }) {
                                             children: "Brands · name | price modifier"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 771,
+                                            lineNumber: 784,
                                             columnNumber: 4624
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("textarea", {
@@ -9616,13 +9650,13 @@ function AdminSection({ section, role }) {
                                             defaultValue: optionLines(selectedProduct.brands, "priceModifier")
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 771,
+                                            lineNumber: 784,
                                             columnNumber: 4691
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 771,
+                                    lineNumber: 784,
                                     columnNumber: 4594
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -9633,7 +9667,7 @@ function AdminSection({ section, role }) {
                                             children: "Flavours · name | price modifier"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 771,
+                                            lineNumber: 784,
                                             columnNumber: 4850
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("textarea", {
@@ -9642,13 +9676,13 @@ function AdminSection({ section, role }) {
                                             defaultValue: optionLines(selectedProduct.flavours, "priceModifier")
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 771,
+                                            lineNumber: 784,
                                             columnNumber: 4919
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 771,
+                                    lineNumber: 784,
                                     columnNumber: 4820
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -9659,7 +9693,7 @@ function AdminSection({ section, role }) {
                                             children: "Ingredients · name | price"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 771,
+                                            lineNumber: 784,
                                             columnNumber: 5082
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("textarea", {
@@ -9668,13 +9702,13 @@ function AdminSection({ section, role }) {
                                             defaultValue: optionLines(selectedProduct.ingredients, "price")
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 771,
+                                            lineNumber: 784,
                                             columnNumber: 5145
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 771,
+                                    lineNumber: 784,
                                     columnNumber: 5052
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -9685,7 +9719,7 @@ function AdminSection({ section, role }) {
                                             children: "Quantity tiers · minimum | unit rate"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 771,
+                                            lineNumber: 784,
                                             columnNumber: 5313
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("textarea", {
@@ -9695,13 +9729,13 @@ function AdminSection({ section, role }) {
                                             placeholder: "1 | 250\n50 | 220"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 771,
+                                            lineNumber: 784,
                                             columnNumber: 5386
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 771,
+                                    lineNumber: 784,
                                     columnNumber: 5276
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -9712,7 +9746,7 @@ function AdminSection({ section, role }) {
                                             children: "Image URL"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 771,
+                                            lineNumber: 784,
                                             columnNumber: 5575
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -9722,13 +9756,13 @@ function AdminSection({ section, role }) {
                                             defaultValue: selectedProduct.imageUrl ?? ""
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 771,
+                                            lineNumber: 784,
                                             columnNumber: 5621
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 771,
+                                    lineNumber: 784,
                                     columnNumber: 5538
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -9746,14 +9780,14 @@ function AdminSection({ section, role }) {
                                             defaultChecked: selectedProduct.isAvailable
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 771,
+                                            lineNumber: 784,
                                             columnNumber: 5826
                                         }, this),
                                         " Available for quotations"
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 771,
+                                    lineNumber: 784,
                                     columnNumber: 5729
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -9771,14 +9805,14 @@ function AdminSection({ section, role }) {
                                             defaultChecked: selectedProduct.allowCustomerCustomize
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 771,
+                                            lineNumber: 784,
                                             columnNumber: 6045
                                         }, this),
                                         " Customer quantity changes allowed"
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 771,
+                                    lineNumber: 784,
                                     columnNumber: 5948
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -9797,25 +9831,25 @@ function AdminSection({ section, role }) {
                                             defaultChecked: selectedProduct.allowComplimentary !== false
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 771,
+                                            lineNumber: 784,
                                             columnNumber: 6325
                                         }, this),
                                         " Allow marking as complimentary (₹0) on quotations"
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 771,
+                                    lineNumber: 784,
                                     columnNumber: 6198
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 771,
+                            lineNumber: 784,
                             columnNumber: 1276
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 771,
+                        lineNumber: 784,
                         columnNumber: 1248
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -9828,7 +9862,7 @@ function AdminSection({ section, role }) {
                                 children: "Cancel"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 771,
+                                lineNumber: 784,
                                 columnNumber: 6538
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -9838,24 +9872,24 @@ function AdminSection({ section, role }) {
                                 children: busy ? "Saving…" : "Save product"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 771,
+                                lineNumber: 784,
                                 columnNumber: 6642
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 771,
+                        lineNumber: 784,
                         columnNumber: 6508
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/admin-section.tsx",
-                lineNumber: 771,
+                lineNumber: 784,
                 columnNumber: 204
             }, this)
         }, void 0, false, {
             fileName: "[project]/src/components/admin-section.tsx",
-            lineNumber: 771,
+            lineNumber: 784,
             columnNumber: 60
         }, this);
         if (modal === "product") return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(Modal, {
@@ -9914,7 +9948,7 @@ function AdminSection({ section, role }) {
                                             children: "Product name *"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 797,
+                                            lineNumber: 810,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -9925,13 +9959,13 @@ function AdminSection({ section, role }) {
                                             placeholder: "e.g. Fresh fruit bowl"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 797,
+                                            lineNumber: 810,
                                             columnNumber: 88
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 797,
+                                    lineNumber: 810,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -9942,7 +9976,7 @@ function AdminSection({ section, role }) {
                                             children: "Counter category *"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 798,
+                                            lineNumber: 811,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("select", {
@@ -9957,7 +9991,7 @@ function AdminSection({ section, role }) {
                                                     children: "Choose category…"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 798,
+                                                    lineNumber: 811,
                                                     columnNumber: 168
                                                 }, this),
                                                 (data.categories ?? []).filter((category)=>category.isActive).map((category)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -9965,19 +9999,19 @@ function AdminSection({ section, role }) {
                                                         children: category.name
                                                     }, category.id, false, {
                                                         fileName: "[project]/src/components/admin-section.tsx",
-                                                        lineNumber: 798,
+                                                        lineNumber: 811,
                                                         columnNumber: 302
                                                     }, this))
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 798,
+                                            lineNumber: 811,
                                             columnNumber: 92
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 798,
+                                    lineNumber: 811,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -9988,7 +10022,7 @@ function AdminSection({ section, role }) {
                                             children: "Base rate (INR) *"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 799,
+                                            lineNumber: 812,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -10001,13 +10035,13 @@ function AdminSection({ section, role }) {
                                             defaultValue: "0"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 799,
+                                            lineNumber: 812,
                                             columnNumber: 91
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 799,
+                                    lineNumber: 812,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -10018,7 +10052,7 @@ function AdminSection({ section, role }) {
                                             children: "Pricing structure"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 800,
+                                            lineNumber: 813,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("select", {
@@ -10031,7 +10065,7 @@ function AdminSection({ section, role }) {
                                                     children: "Per serving / per person"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 800,
+                                                    lineNumber: 813,
                                                     columnNumber: 170
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -10039,7 +10073,7 @@ function AdminSection({ section, role }) {
                                                     children: "Fixed counter fee"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 800,
+                                                    lineNumber: 813,
                                                     columnNumber: 231
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -10047,7 +10081,7 @@ function AdminSection({ section, role }) {
                                                     children: "Bulk package + overage"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 800,
+                                                    lineNumber: 813,
                                                     columnNumber: 287
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -10055,7 +10089,7 @@ function AdminSection({ section, role }) {
                                                     children: "Tiered quantity"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 800,
+                                                    lineNumber: 813,
                                                     columnNumber: 347
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -10063,7 +10097,7 @@ function AdminSection({ section, role }) {
                                                     children: "Composition / option groups"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 800,
+                                                    lineNumber: 813,
                                                     columnNumber: 401
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -10071,7 +10105,7 @@ function AdminSection({ section, role }) {
                                                     children: "Custom negotiated"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 800,
+                                                    lineNumber: 813,
                                                     columnNumber: 465
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -10079,7 +10113,7 @@ function AdminSection({ section, role }) {
                                                     children: "Fixed price"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 800,
+                                                    lineNumber: 813,
                                                     columnNumber: 514
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -10087,7 +10121,7 @@ function AdminSection({ section, role }) {
                                                     children: "Quantity based"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 800,
+                                                    lineNumber: 813,
                                                     columnNumber: 556
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -10095,7 +10129,7 @@ function AdminSection({ section, role }) {
                                                     children: "Variant based"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 800,
+                                                    lineNumber: 813,
                                                     columnNumber: 604
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -10103,19 +10137,19 @@ function AdminSection({ section, role }) {
                                                     children: "Ingredient based"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 800,
+                                                    lineNumber: 813,
                                                     columnNumber: 650
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 800,
+                                            lineNumber: 813,
                                             columnNumber: 91
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 800,
+                                    lineNumber: 813,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -10126,7 +10160,7 @@ function AdminSection({ section, role }) {
                                             children: "Unit label"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 801,
+                                            lineNumber: 814,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -10136,13 +10170,13 @@ function AdminSection({ section, role }) {
                                             placeholder: "serving, cup, counter, bowl…"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 801,
+                                            lineNumber: 814,
                                             columnNumber: 84
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 801,
+                                    lineNumber: 814,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -10160,7 +10194,7 @@ function AdminSection({ section, role }) {
                                                     children: "Minimum qty (optional)"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 802,
+                                                    lineNumber: 815,
                                                     columnNumber: 110
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -10172,13 +10206,13 @@ function AdminSection({ section, role }) {
                                                     placeholder: "No minimum"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 802,
+                                                    lineNumber: 815,
                                                     columnNumber: 169
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 802,
+                                            lineNumber: 815,
                                             columnNumber: 80
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -10189,7 +10223,7 @@ function AdminSection({ section, role }) {
                                                     children: "Maximum qty (optional)"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 802,
+                                                    lineNumber: 815,
                                                     columnNumber: 315
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -10201,19 +10235,19 @@ function AdminSection({ section, role }) {
                                                     placeholder: "No limit"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 802,
+                                                    lineNumber: 815,
                                                     columnNumber: 374
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 802,
+                                            lineNumber: 815,
                                             columnNumber: 285
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 802,
+                                    lineNumber: 815,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -10224,7 +10258,7 @@ function AdminSection({ section, role }) {
                                             children: "Package included qty (for bulk package)"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 803,
+                                            lineNumber: 816,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -10236,13 +10270,13 @@ function AdminSection({ section, role }) {
                                             placeholder: "e.g. 500"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 803,
+                                            lineNumber: 816,
                                             columnNumber: 113
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 803,
+                                    lineNumber: 816,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -10253,7 +10287,7 @@ function AdminSection({ section, role }) {
                                             children: "Overage unit rate (INR)"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 804,
+                                            lineNumber: 817,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -10265,13 +10299,13 @@ function AdminSection({ section, role }) {
                                             placeholder: "Extra unit rate"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 804,
+                                            lineNumber: 817,
                                             columnNumber: 97
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 804,
+                                    lineNumber: 817,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -10282,7 +10316,7 @@ function AdminSection({ section, role }) {
                                             children: "Option groups (composition / size / fruit picker)"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 805,
+                                            lineNumber: 818,
                                             columnNumber: 44
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("textarea", {
@@ -10291,7 +10325,7 @@ function AdminSection({ section, role }) {
                                             placeholder: "Bowl Size | single | 1 | 1 :: 4-Fruit Bowl | 0, 7-Fruit Bowl | 40\nFruits | multi | 1 | 7 :: Mango | 0, Pomegranate | 0"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 805,
+                                            lineNumber: 818,
                                             columnNumber: 130
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -10299,13 +10333,13 @@ function AdminSection({ section, role }) {
                                             children: "Format: Group | single/multi | min | max :: Option | priceDelta, Option 2 | priceDelta"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 805,
+                                            lineNumber: 818,
                                             columnNumber: 325
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 805,
+                                    lineNumber: 818,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -10323,13 +10357,13 @@ function AdminSection({ section, role }) {
                                                     children: " · optional, applies to tiered quantity pricing"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 806,
+                                                    lineNumber: 819,
                                                     columnNumber: 95
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 806,
+                                            lineNumber: 819,
                                             columnNumber: 44
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("textarea", {
@@ -10338,7 +10372,7 @@ function AdminSection({ section, role }) {
                                             placeholder: "1 | 250\n50 | 220\n100 | 195"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 806,
+                                            lineNumber: 819,
                                             columnNumber: 215
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -10346,13 +10380,13 @@ function AdminSection({ section, role }) {
                                             children: "One threshold per line: minimum quantity | unit rate (INR)."
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 806,
+                                            lineNumber: 819,
                                             columnNumber: 320
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 806,
+                                    lineNumber: 819,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -10363,7 +10397,7 @@ function AdminSection({ section, role }) {
                                             children: "Product description"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 807,
+                                            lineNumber: 820,
                                             columnNumber: 44
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("textarea", {
@@ -10372,13 +10406,13 @@ function AdminSection({ section, role }) {
                                             placeholder: "What’s included?"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 807,
+                                            lineNumber: 820,
                                             columnNumber: 100
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 807,
+                                    lineNumber: 820,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -10389,7 +10423,7 @@ function AdminSection({ section, role }) {
                                             children: "Variants · one per line"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 808,
+                                            lineNumber: 821,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("textarea", {
@@ -10398,13 +10432,13 @@ function AdminSection({ section, role }) {
                                             placeholder: "Small | 0\nLarge | 75"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 808,
+                                            lineNumber: 821,
                                             columnNumber: 97
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 808,
+                                    lineNumber: 821,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -10415,7 +10449,7 @@ function AdminSection({ section, role }) {
                                             children: "Brands · one per line"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 809,
+                                            lineNumber: 822,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("textarea", {
@@ -10424,13 +10458,13 @@ function AdminSection({ section, role }) {
                                             placeholder: "Brand name | 0"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 809,
+                                            lineNumber: 822,
                                             columnNumber: 95
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 809,
+                                    lineNumber: 822,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -10441,7 +10475,7 @@ function AdminSection({ section, role }) {
                                             children: "Flavours · one per line"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 810,
+                                            lineNumber: 823,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("textarea", {
@@ -10450,13 +10484,13 @@ function AdminSection({ section, role }) {
                                             placeholder: "Vanilla | 0\nChocolate | 25"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 810,
+                                            lineNumber: 823,
                                             columnNumber: 97
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 810,
+                                    lineNumber: 823,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -10467,7 +10501,7 @@ function AdminSection({ section, role }) {
                                             children: "Ingredients · one per line"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 811,
+                                            lineNumber: 824,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("textarea", {
@@ -10476,13 +10510,13 @@ function AdminSection({ section, role }) {
                                             placeholder: "Mango | 35\nPomegranate | 25"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 811,
+                                            lineNumber: 824,
                                             columnNumber: 100
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 811,
+                                    lineNumber: 824,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -10493,7 +10527,7 @@ function AdminSection({ section, role }) {
                                             children: "Upload product image"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 812,
+                                            lineNumber: 825,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -10503,7 +10537,7 @@ function AdminSection({ section, role }) {
                                             accept: "image/jpeg,image/png,image/webp"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 812,
+                                            lineNumber: 825,
                                             columnNumber: 94
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -10511,13 +10545,13 @@ function AdminSection({ section, role }) {
                                             children: "JPEG, PNG or WebP · up to 5 MB"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 812,
+                                            lineNumber: 825,
                                             columnNumber: 191
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 812,
+                                    lineNumber: 825,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -10528,7 +10562,7 @@ function AdminSection({ section, role }) {
                                             children: "Or use an image URL"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 813,
+                                            lineNumber: 826,
                                             columnNumber: 37
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -10538,13 +10572,13 @@ function AdminSection({ section, role }) {
                                             placeholder: "https://…"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 813,
+                                            lineNumber: 826,
                                             columnNumber: 93
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 813,
+                                    lineNumber: 826,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -10561,14 +10595,14 @@ function AdminSection({ section, role }) {
                                             name: "allowCustomerCustomize"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 814,
+                                            lineNumber: 827,
                                             columnNumber: 104
                                         }, this),
                                         " Allow customer quantity changes"
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 814,
+                                    lineNumber: 827,
                                     columnNumber: 7
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -10586,25 +10620,25 @@ function AdminSection({ section, role }) {
                                             defaultChecked: true
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 815,
+                                            lineNumber: 828,
                                             columnNumber: 104
                                         }, this),
                                         " Allow complimentary (₹0) on quotations"
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 815,
+                                    lineNumber: 828,
                                     columnNumber: 7
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 796,
+                            lineNumber: 809,
                             columnNumber: 36
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 796,
+                        lineNumber: 809,
                         columnNumber: 8
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -10617,7 +10651,7 @@ function AdminSection({ section, role }) {
                                 children: "Cancel"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 816,
+                                lineNumber: 829,
                                 columnNumber: 47
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -10627,24 +10661,24 @@ function AdminSection({ section, role }) {
                                 children: busy ? "Saving…" : "Save product"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 816,
+                                lineNumber: 829,
                                 columnNumber: 151
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 816,
+                        lineNumber: 829,
                         columnNumber: 17
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/admin-section.tsx",
-                lineNumber: 772,
+                lineNumber: 785,
                 columnNumber: 183
             }, this)
         }, void 0, false, {
             fileName: "[project]/src/components/admin-section.tsx",
-            lineNumber: 772,
+            lineNumber: 785,
             columnNumber: 37
         }, this);
         if (modal === "quotation") return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(Modal, {
@@ -10667,12 +10701,12 @@ function AdminSection({ section, role }) {
                 saving: busy
             }, void 0, false, {
                 fileName: "[project]/src/components/admin-section.tsx",
-                lineNumber: 817,
+                lineNumber: 830,
                 columnNumber: 282
             }, this)
         }, void 0, false, {
             fileName: "[project]/src/components/admin-section.tsx",
-            lineNumber: 817,
+            lineNumber: 830,
             columnNumber: 39
         }, this);
         if (modal === "reviseQuotation" && quoteInitialDraft?.quotationId) return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(Modal, {
@@ -10696,12 +10730,12 @@ function AdminSection({ section, role }) {
                 saving: busy
             }, void 0, false, {
                 fileName: "[project]/src/components/admin-section.tsx",
-                lineNumber: 818,
+                lineNumber: 831,
                 columnNumber: 341
             }, this)
         }, void 0, false, {
             fileName: "[project]/src/components/admin-section.tsx",
-            lineNumber: 818,
+            lineNumber: 831,
             columnNumber: 79
         }, this);
         if (modal === "quotationRevisions" && revisionHistory) return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(Modal, {
@@ -10744,7 +10778,7 @@ function AdminSection({ section, role }) {
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 819,
+                                                lineNumber: 832,
                                                 columnNumber: 571
                                             }, this),
                                             " ",
@@ -10760,13 +10794,13 @@ function AdminSection({ section, role }) {
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                lineNumber: 819,
+                                                lineNumber: 832,
                                                 columnNumber: 661
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 819,
+                                        lineNumber: 832,
                                         columnNumber: 566
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
@@ -10780,13 +10814,13 @@ function AdminSection({ section, role }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 819,
+                                        lineNumber: 832,
                                         columnNumber: 801
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 819,
+                                lineNumber: 832,
                                 columnNumber: 469
                             }, this),
                             rev.revisionReason ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -10800,7 +10834,7 @@ function AdminSection({ section, role }) {
                                         children: "Reason:"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/admin-section.tsx",
-                                        lineNumber: 819,
+                                        lineNumber: 832,
                                         columnNumber: 1065
                                     }, this),
                                     " ",
@@ -10808,7 +10842,7 @@ function AdminSection({ section, role }) {
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 819,
+                                lineNumber: 832,
                                 columnNumber: 1000
                             }, this) : rev.changeSummary ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                 style: {
@@ -10819,7 +10853,7 @@ function AdminSection({ section, role }) {
                                 children: rev.changeSummary
                             }, void 0, false, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 819,
+                                lineNumber: 832,
                                 columnNumber: 1137
                             }, this) : null,
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -10843,7 +10877,7 @@ function AdminSection({ section, role }) {
                                             ]
                                         }, `a-${i}`, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 819,
+                                            lineNumber: 832,
                                             columnNumber: 1332
                                         }, this)),
                                     rev.diff.removed.map((r, i)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -10859,7 +10893,7 @@ function AdminSection({ section, role }) {
                                             ]
                                         }, `r-${i}`, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 819,
+                                            lineNumber: 832,
                                             columnNumber: 1520
                                         }, this)),
                                     rev.diff.changed.map((c, i)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -10877,29 +10911,29 @@ function AdminSection({ section, role }) {
                                             ]
                                         }, `c-${i}`, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 819,
+                                            lineNumber: 832,
                                             columnNumber: 1667
                                         }, this))
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 819,
+                                lineNumber: 832,
                                 columnNumber: 1233
                             }, this)
                         ]
                     }, rev.id, true, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 819,
+                        lineNumber: 832,
                         columnNumber: 358
                     }, this))
             }, void 0, false, {
                 fileName: "[project]/src/components/admin-section.tsx",
-                lineNumber: 819,
+                lineNumber: 832,
                 columnNumber: 253
             }, this)
         }, void 0, false, {
             fileName: "[project]/src/components/admin-section.tsx",
-            lineNumber: 819,
+            lineNumber: 832,
             columnNumber: 67
         }, this);
         if (modal === "payment") {
@@ -10936,7 +10970,7 @@ function AdminSection({ section, role }) {
                                                     children: "Invoice *"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 828,
+                                                    lineNumber: 841,
                                                     columnNumber: 46
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("select", {
@@ -10952,7 +10986,7 @@ function AdminSection({ section, role }) {
                                                             children: "Choose an invoice…"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 828,
+                                                            lineNumber: 841,
                                                             columnNumber: 238
                                                         }, this),
                                                         (data.invoices ?? []).filter((invoice)=>invoice.status !== "void").map((invoice)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -10966,19 +11000,19 @@ function AdminSection({ section, role }) {
                                                                 ]
                                                             }, invoice.id, true, {
                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                lineNumber: 828,
+                                                                lineNumber: 841,
                                                                 columnNumber: 378
                                                             }, this))
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 828,
+                                                    lineNumber: 841,
                                                     columnNumber: 92
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 828,
+                                            lineNumber: 841,
                                             columnNumber: 9
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -10989,7 +11023,7 @@ function AdminSection({ section, role }) {
                                                     children: "Transaction type"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 829,
+                                                    lineNumber: 842,
                                                     columnNumber: 39
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("select", {
@@ -11003,7 +11037,7 @@ function AdminSection({ section, role }) {
                                                             children: "Payment received"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 829,
+                                                            lineNumber: 842,
                                                             columnNumber: 250
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -11011,19 +11045,19 @@ function AdminSection({ section, role }) {
                                                             children: "Refund issued"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 829,
+                                                            lineNumber: 842,
                                                             columnNumber: 299
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 829,
+                                                    lineNumber: 842,
                                                     columnNumber: 92
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 829,
+                                            lineNumber: 842,
                                             columnNumber: 9
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -11034,7 +11068,7 @@ function AdminSection({ section, role }) {
                                                     children: "Amount (INR) *"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 830,
+                                                    lineNumber: 843,
                                                     columnNumber: 39
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -11046,13 +11080,13 @@ function AdminSection({ section, role }) {
                                                     required: true
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 830,
+                                                    lineNumber: 843,
                                                     columnNumber: 90
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 830,
+                                            lineNumber: 843,
                                             columnNumber: 9
                                         }, this),
                                         paymentType === "refund" ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -11063,7 +11097,7 @@ function AdminSection({ section, role }) {
                                                     children: "Original payment to refund *"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 831,
+                                                    lineNumber: 844,
                                                     columnNumber: 74
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("select", {
@@ -11078,7 +11112,7 @@ function AdminSection({ section, role }) {
                                                             children: paymentInvoiceId ? refundablePayments.length ? "Choose original payment…" : "No payments recorded for this invoice" : "Select an invoice first…"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 831,
+                                                            lineNumber: 844,
                                                             columnNumber: 220
                                                         }, this),
                                                         refundablePayments.map((payment)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -11093,19 +11127,19 @@ function AdminSection({ section, role }) {
                                                                 ]
                                                             }, payment.id, true, {
                                                                 fileName: "[project]/src/components/admin-section.tsx",
-                                                                lineNumber: 831,
+                                                                lineNumber: 844,
                                                                 columnNumber: 440
                                                             }, this))
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 831,
+                                                    lineNumber: 844,
                                                     columnNumber: 139
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 831,
+                                            lineNumber: 844,
                                             columnNumber: 37
                                         }, this) : null,
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -11116,7 +11150,7 @@ function AdminSection({ section, role }) {
                                                     children: "Payment date *"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 832,
+                                                    lineNumber: 845,
                                                     columnNumber: 39
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -11127,13 +11161,13 @@ function AdminSection({ section, role }) {
                                                     required: true
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 832,
+                                                    lineNumber: 845,
                                                     columnNumber: 90
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 832,
+                                            lineNumber: 845,
                                             columnNumber: 9
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -11144,7 +11178,7 @@ function AdminSection({ section, role }) {
                                                     children: "Method"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 833,
+                                                    lineNumber: 846,
                                                     columnNumber: 39
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("select", {
@@ -11157,7 +11191,7 @@ function AdminSection({ section, role }) {
                                                             children: "Cash"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 833,
+                                                            lineNumber: 846,
                                                             columnNumber: 149
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -11165,7 +11199,7 @@ function AdminSection({ section, role }) {
                                                             children: "Bank transfer"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 833,
+                                                            lineNumber: 846,
                                                             columnNumber: 183
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -11173,7 +11207,7 @@ function AdminSection({ section, role }) {
                                                             children: "Card"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 833,
+                                                            lineNumber: 846,
                                                             columnNumber: 235
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -11181,7 +11215,7 @@ function AdminSection({ section, role }) {
                                                             children: "Online"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 833,
+                                                            lineNumber: 846,
                                                             columnNumber: 269
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -11189,7 +11223,7 @@ function AdminSection({ section, role }) {
                                                             children: "Cheque"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 833,
+                                                            lineNumber: 846,
                                                             columnNumber: 307
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -11197,19 +11231,19 @@ function AdminSection({ section, role }) {
                                                             children: "Other"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/admin-section.tsx",
-                                                            lineNumber: 833,
+                                                            lineNumber: 846,
                                                             columnNumber: 345
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 833,
+                                                    lineNumber: 846,
                                                     columnNumber: 82
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 833,
+                                            lineNumber: 846,
                                             columnNumber: 9
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -11220,7 +11254,7 @@ function AdminSection({ section, role }) {
                                                     children: "Transaction reference"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 834,
+                                                    lineNumber: 847,
                                                     columnNumber: 46
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -11229,13 +11263,13 @@ function AdminSection({ section, role }) {
                                                     placeholder: "UPI / bank reference (optional)"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 834,
+                                                    lineNumber: 847,
                                                     columnNumber: 104
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 834,
+                                            lineNumber: 847,
                                             columnNumber: 9
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -11246,7 +11280,7 @@ function AdminSection({ section, role }) {
                                                     children: "Payment notes"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 835,
+                                                    lineNumber: 848,
                                                     columnNumber: 46
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("textarea", {
@@ -11255,19 +11289,19 @@ function AdminSection({ section, role }) {
                                                     placeholder: "Advance, final payment, refund reason…"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 835,
+                                                    lineNumber: 848,
                                                     columnNumber: 96
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 835,
+                                            lineNumber: 848,
                                             columnNumber: 9
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 827,
+                                    lineNumber: 840,
                                     columnNumber: 38
                                 }, this),
                                 (data.invoices ?? []).length === 0 ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -11278,13 +11312,13 @@ function AdminSection({ section, role }) {
                                     children: "Create an invoice before recording a payment."
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 836,
+                                    lineNumber: 849,
                                     columnNumber: 51
                                 }, this) : null
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 827,
+                            lineNumber: 840,
                             columnNumber: 10
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -11297,7 +11331,7 @@ function AdminSection({ section, role }) {
                                     children: "Cancel"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 836,
+                                    lineNumber: 849,
                                     columnNumber: 196
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -11307,24 +11341,24 @@ function AdminSection({ section, role }) {
                                     children: busy ? "Recording…" : "Save payment"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 836,
+                                    lineNumber: 849,
                                     columnNumber: 300
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 836,
+                            lineNumber: 849,
                             columnNumber: 166
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/admin-section.tsx",
-                    lineNumber: 822,
+                    lineNumber: 835,
                     columnNumber: 155
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/components/admin-section.tsx",
-                lineNumber: 822,
+                lineNumber: 835,
                 columnNumber: 14
             }, this);
         }
@@ -11352,7 +11386,7 @@ function AdminSection({ section, role }) {
                                             children: "Full name *"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 838,
+                                            lineNumber: 851,
                                             columnNumber: 446
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -11362,13 +11396,13 @@ function AdminSection({ section, role }) {
                                             minLength: 2
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 838,
+                                            lineNumber: 851,
                                             columnNumber: 494
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 838,
+                                    lineNumber: 851,
                                     columnNumber: 409
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -11379,7 +11413,7 @@ function AdminSection({ section, role }) {
                                             children: "Email address *"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 838,
+                                            lineNumber: 851,
                                             columnNumber: 601
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -11389,13 +11423,13 @@ function AdminSection({ section, role }) {
                                             required: true
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 838,
+                                            lineNumber: 851,
                                             columnNumber: 653
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 838,
+                                    lineNumber: 851,
                                     columnNumber: 564
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -11406,7 +11440,7 @@ function AdminSection({ section, role }) {
                                             children: "Temporary password *"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 838,
+                                            lineNumber: 851,
                                             columnNumber: 760
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -11418,7 +11452,7 @@ function AdminSection({ section, role }) {
                                             placeholder: "At least 12 characters"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 838,
+                                            lineNumber: 851,
                                             columnNumber: 817
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -11426,13 +11460,13 @@ function AdminSection({ section, role }) {
                                             children: "Share this securely with the team member."
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 838,
+                                            lineNumber: 851,
                                             columnNumber: 937
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 838,
+                                    lineNumber: 851,
                                     columnNumber: 723
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -11443,7 +11477,7 @@ function AdminSection({ section, role }) {
                                             children: "Role"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 838,
+                                            lineNumber: 851,
                                             columnNumber: 1059
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("select", {
@@ -11456,7 +11490,7 @@ function AdminSection({ section, role }) {
                                                     children: "Staff · customers, quotations, billing"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 838,
+                                                    lineNumber: 851,
                                                     columnNumber: 1166
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -11464,30 +11498,30 @@ function AdminSection({ section, role }) {
                                                     children: "Administrator · full access"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/admin-section.tsx",
-                                                    lineNumber: 838,
+                                                    lineNumber: 851,
                                                     columnNumber: 1235
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/admin-section.tsx",
-                                            lineNumber: 838,
+                                            lineNumber: 851,
                                             columnNumber: 1100
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/admin-section.tsx",
-                                    lineNumber: 838,
+                                    lineNumber: 851,
                                     columnNumber: 1022
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 838,
+                            lineNumber: 851,
                             columnNumber: 382
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 838,
+                        lineNumber: 851,
                         columnNumber: 354
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -11500,7 +11534,7 @@ function AdminSection({ section, role }) {
                                 children: "Cancel"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 838,
+                                lineNumber: 851,
                                 columnNumber: 1360
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -11510,24 +11544,24 @@ function AdminSection({ section, role }) {
                                 children: busy ? "Creating…" : "Create account"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/admin-section.tsx",
-                                lineNumber: 838,
+                                lineNumber: 851,
                                 columnNumber: 1464
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 838,
+                        lineNumber: 851,
                         columnNumber: 1330
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/admin-section.tsx",
-                lineNumber: 838,
+                lineNumber: 851,
                 columnNumber: 157
             }, this)
         }, void 0, false, {
             fileName: "[project]/src/components/admin-section.tsx",
-            lineNumber: 838,
+            lineNumber: 851,
             columnNumber: 34
         }, this);
         return null;
@@ -11575,7 +11609,7 @@ function AdminSection({ section, role }) {
                         subtitle: "Loading your Royal Treats workspace…"
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 857,
+                        lineNumber: 870,
                         columnNumber: 47
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -11585,18 +11619,18 @@ function AdminSection({ section, role }) {
                             children: "Connecting to your records…"
                         }, void 0, false, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 857,
+                            lineNumber: 870,
                             columnNumber: 175
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 857,
+                        lineNumber: 870,
                         columnNumber: 148
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/admin-section.tsx",
-                lineNumber: 857,
+                lineNumber: 870,
                 columnNumber: 45
             }, this) : content,
             loadError ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -11608,7 +11642,7 @@ function AdminSection({ section, role }) {
                         size: 15
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 858,
+                        lineNumber: 871,
                         columnNumber: 60
                     }, this),
                     loadError,
@@ -11621,18 +11655,18 @@ function AdminSection({ section, role }) {
                             size: 13
                         }, void 0, false, {
                             fileName: "[project]/src/components/admin-section.tsx",
-                            lineNumber: 858,
+                            lineNumber: 871,
                             columnNumber: 184
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 858,
+                        lineNumber: 871,
                         columnNumber: 102
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/admin-section.tsx",
-                lineNumber: 858,
+                lineNumber: 871,
                 columnNumber: 18
             }, this) : null,
             modal ? renderModal() : null,
@@ -11645,20 +11679,20 @@ function AdminSection({ section, role }) {
                         size: 14
                     }, void 0, false, {
                         fileName: "[project]/src/components/admin-section.tsx",
-                        lineNumber: 860,
+                        lineNumber: 873,
                         columnNumber: 90
                     }, this),
                     toast.message
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/admin-section.tsx",
-                lineNumber: 860,
+                lineNumber: 873,
                 columnNumber: 14
             }, this) : null
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/admin-section.tsx",
-        lineNumber: 856,
+        lineNumber: 869,
         columnNumber: 10
     }, this);
 }
