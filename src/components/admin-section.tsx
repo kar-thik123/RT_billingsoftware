@@ -78,6 +78,7 @@ type BusinessProfile = {
   phone: string;
   whatsapp: string;
   email: string;
+  website?: string;
   address: string;
   operatingCity?: string;
   operatingState?: string;
@@ -678,6 +679,7 @@ export function AdminSection({ section, role }: { section: AdminSectionKey; role
         <label className="form-field"><span className="field-label">Proprietor name</span><input className="field" name="proprietorName" defaultValue={profile?.proprietorName ?? "S. Ganesan"} /></label>
         <label className="form-field"><span className="field-label">Slogan / tagline</span><input className="field" name="slogan" defaultValue={profile?.slogan ?? "Treats for Every Celebration"} /></label>
         <label className="form-field"><span className="field-label">Business email (optional)</span><input className="field" type="email" name="email" defaultValue={profile?.email ?? ""} placeholder="royaltreats.booking@gmail.com" /></label>
+        <label className="form-field"><span className="field-label">Website</span><input className="field" type="url" name="website" defaultValue={profile?.website ?? "https://royaltreats.in.net/"} placeholder="https://royaltreats.in.net/" /></label>
         <label className="form-field"><span className="field-label">Phone numbers</span><input className="field" name="phone" defaultValue={profile?.phone ?? ""} placeholder="9486384911, 9080220839, 7904100277" /></label>
         <label className="form-field"><span className="field-label">WhatsApp number</span><input className="field" name="whatsapp" defaultValue={profile?.whatsapp ?? ""} placeholder="9486384911" /></label>
         <label className="form-field"><span className="field-label">Operating base city</span><input className="field" name="operatingCity" defaultValue={profile?.operatingCity ?? "Coimbatore"} /></label>

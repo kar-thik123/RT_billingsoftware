@@ -15,6 +15,7 @@ const allowedKeys = [
   "phone",
   "whatsapp",
   "email",
+  "website",
   "address",
   "operatingCity",
   "operatingState",

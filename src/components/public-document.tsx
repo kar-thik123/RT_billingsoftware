@@ -96,6 +96,7 @@ type BusinessProfile = {
   proprietorName?: string;
   phone?: string;
   email?: string;
+  website?: string;
   address?: string;
   upiId?: string;
   bankDetails?: string;
@@ -350,6 +351,12 @@ export function PublicDocument({ kind, token }: { kind: "quotation" | "invoice" 
             </button>
           </div>
         </article>
+        <p className="rt-portal-footer">
+          Royal Treats · Treats for Every Celebration ·{" "}
+          <a href="https://royaltreats.in.net/" target="_blank" rel="noreferrer">
+            https://royaltreats.in.net/
+          </a>
+        </p>
       </main>
     );
   }
@@ -389,6 +396,11 @@ export function PublicDocument({ kind, token }: { kind: "quotation" | "invoice" 
           <div>
             {business.phone || "9486384911, 9080220839, 7904100277"} ·{" "}
             {business.email || "royaltreats.booking@gmail.com"}
+          </div>
+          <div>
+            <a href={business.website || "https://royaltreats.in.net/"} target="_blank" rel="noreferrer">
+              {business.website || "https://royaltreats.in.net/"}
+            </a>
           </div>
         </div>
       </div>
@@ -670,7 +682,10 @@ export function PublicDocument({ kind, token }: { kind: "quotation" | "invoice" 
       </article>
       <p className="rt-portal-footer">
         {business.name || "Royal Treats"} · {business.slogan || "Treats for Every Celebration"} ·{" "}
-        {business.address || "Kanuvai, Coimbatore - 641108"}
+        {business.address || "Kanuvai, Coimbatore - 641108"} ·{" "}
+        <a href={business.website || "https://royaltreats.in.net/"} target="_blank" rel="noreferrer">
+          {business.website || "https://royaltreats.in.net/"}
+        </a>
       </p>
     </main>
   );

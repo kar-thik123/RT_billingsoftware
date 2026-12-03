@@ -19,6 +19,7 @@ export const DEFAULT_BUSINESS_SETTINGS = {
   phone: "9486384911, 9080220839, 7904100277",
   whatsapp: "9486384911",
   email: "royaltreats.booking@gmail.com",
+  website: "https://royaltreats.in.net/",
   address: "Kanuvai, Coimbatore - 641108",
   operatingCity: "Coimbatore",
   operatingState: "Tamil Nadu",

@@ -61,7 +61,7 @@ export function renderReceiptPdf(data: ReceiptPdfData): Promise<Buffer> {
     doc.fillColor("#7a6b5c").font("Helvetica-Bold").fontSize(7).text(data.type === "refund" ? "REFUNDED AMOUNT" : "AMOUNT RECEIVED", 48, y + 10, { characterSpacing: .8 });
     doc.fillColor("#55222e").font("Times-Roman").fontSize(20).text(formatReceiptMoney(data.amount), 48, y + 22);
     if (data.notes) doc.fillColor("#80756c").font("Helvetica").fontSize(8).text(data.notes, 35, y + 59, { width: right - 35 });
-    doc.fillColor("#9b8e81").font("Times-Italic").fontSize(9).text("Thank you for celebrating with Royal Treats.", 35, doc.page.height - 45, { width: right - 35, align: "center" });
+    doc.fillColor("#9b8e81").font("Times-Italic").fontSize(9).text("Thank you for celebrating with Royal Treats · https://royaltreats.in.net/", 35, doc.page.height - 45, { width: right - 35, align: "center" });
     doc.end();
   });
 }

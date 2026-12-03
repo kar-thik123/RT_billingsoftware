@@ -154,6 +154,7 @@ export function renderInvoicePdf(data: InvoicePdfData): Promise<Buffer> {
     const bizProprietor = asStr(biz.proprietorName) || "S. Ganesan";
     const bizPhones = asStr(biz.phone) || "9486384911, 9080220839, 7904100277";
     const bizEmail = asStr(biz.email) || "royaltreats.booking@gmail.com";
+    const bizWebsite = asStr(biz.website) || "https://royaltreats.in.net/";
     const bizAddress = asStr(biz.address) || "Kanuvai, Coimbatore - 641108";
     const bizUpi = asStr(biz.upiId);
     const bizBank = asStr(biz.bankDetails);
@@ -197,7 +198,7 @@ export function renderInvoicePdf(data: InvoicePdfData): Promise<Buffer> {
       .font("Helvetica")
       .fontSize(8)
       .text(`${bizAddress}  |  ${bizEmail}`, left + 14, headerTop + 70, { width: width - panelW - 26 })
-      .text(`Ph: ${bizPhones}`, left + 14, headerTop + 81, { width: width - panelW - 26 });
+      .text(`Ph: ${bizPhones}  |  ${bizWebsite}`, left + 14, headerTop + 81, { width: width - panelW - 26 });
 
     // Right panel: Document title + number + proprietor + status
     pdf
@@ -634,7 +635,7 @@ export function renderInvoicePdf(data: InvoicePdfData): Promise<Buffer> {
         .font("Helvetica")
         .fontSize(7.5)
         .text(
-          `${bizName} · ${bizSlogan} · ${bizAddress} · Ph: ${bizPhones}`,
+          `${bizName} · ${bizSlogan} · ${bizWebsite} · Ph: ${bizPhones}`,
           left,
           fy,
           { width: width - 60 },
