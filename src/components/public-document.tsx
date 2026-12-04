@@ -13,6 +13,7 @@ import {
   parseTaxRateMilliPercent,
 } from "@/lib/money";
 import { calculateQuotationTotalsPaise } from "@/lib/pricing";
+import { copyTextToClipboard, downloadPdfFromUrl, shareDocumentLink, sharePdfFile } from "@/lib/share";
 import { TRANSPORT_CATEGORY_LABELS, TRANSPORT_EXPENSE_FIELDS, type TransportCategory } from "@/lib/transport";
 
 type PublicLine = {
@@ -343,13 +344,72 @@ export function PublicDocument({ kind, token }: { kind: "quotation" | "invoice" 
             <p className="portal-message">Reference: {receipt.transactionReference}</p>
           ) : null}
           <div className="portal-actions">
-            <a className="button button-primary" href={`/api/receipts/${token}/pdf`} target="_blank" rel="noreferrer">
+            <button
+              type="button"
+              className="button button-primary"
+              disabled={busy}
+              onClick={async () => {
+                setBusy(true);
+                const res = await downloadPdfFromUrl(
+                  `/api/receipts/${token}/pdf?download=1`,
+                  `Royal-Treats-Receipt-${receipt.receiptNumber}.pdf`,
+                );
+                setBusy(false);
+                if (!res.ok) setError(res.error || "Unable to download PDF");
+              }}
+            >
               <Icon name="download" size={14} /> Download PDF
-            </a>
-            <button className="button button-quiet" onClick={() => window.print()}>
+            </button>
+            <button
+              type="button"
+              className="button button-secondary"
+              disabled={busy}
+              onClick={async () => {
+                setBusy(true);
+                const res = await sharePdfFile({
+                  pdfUrl: `/api/receipts/${token}/pdf?download=1`,
+                  filename: `Royal-Treats-Receipt-${receipt.receiptNumber}.pdf`,
+                  title: `Royal Treats Receipt ${receipt.receiptNumber}`,
+                  text: `Payment receipt ${receipt.receiptNumber} for ${receipt.invoiceNumber}.`,
+                });
+                setBusy(false);
+                if (res.status === "shared") setNotice("Receipt PDF shared.");
+                else if (res.status === "downloaded") setNotice("Receipt PDF downloaded.");
+                else if (res.status === "error") setError(res.message);
+              }}
+            >
+              <Icon name="send" size={14} /> Share PDF
+            </button>
+            <button
+              type="button"
+              className="button button-secondary"
+              onClick={async () => {
+                const res = await shareDocumentLink({
+                  url: window.location.href,
+                  title: `Royal Treats Receipt ${receipt.receiptNumber}`,
+                  text: `View your Royal Treats payment receipt ${receipt.receiptNumber}:`,
+                });
+                if (res.status === "shared") setNotice("Receipt link shared.");
+                else if (res.status === "copied") setNotice("Receipt link copied to clipboard.");
+                else if (res.status === "error") setError(res.message);
+              }}
+            >
+              <Icon name="copy" size={14} /> Share / Copy Link
+            </button>
+            <button type="button" className="button button-quiet" onClick={() => window.print()}>
               <Icon name="printer" size={14} /> Print
             </button>
           </div>
+          {notice ? (
+            <div className="portal-notice" role="status" style={{ marginTop: 12 }}>
+              {notice}
+            </div>
+          ) : null}
+          {error ? (
+            <div className="login-error" role="alert" style={{ marginTop: 12 }}>
+              {error}
+            </div>
+          ) : null}
         </article>
         <p className="rt-portal-footer">
           Royal Treats · Treats for Every Celebration ·{" "}
@@ -672,9 +732,72 @@ export function PublicDocument({ kind, token }: { kind: "quotation" | "invoice" 
               <Icon name="mail" size={14} /> Contact for payment
             </a>
           ) : null}
-          <a className="button button-secondary" href={pdfUrl} target="_blank" rel="noreferrer">
+          <button
+            type="button"
+            className="button button-secondary"
+            disabled={busy}
+            onClick={async () => {
+              const filename = isQuote
+                ? `Royal-Treats-Quotation-${documentNumber}.pdf`
+                : `Royal-Treats-Invoice-${documentNumber}.pdf`;
+              setBusy(true);
+              const res = await downloadPdfFromUrl(`${pdfUrl}?download=1`, filename);
+              setBusy(false);
+              if (!res.ok) setError(res.error || "Unable to download PDF");
+            }}
+          >
             <Icon name="download" size={14} /> Download PDF
-          </a>
+          </button>
+          <button
+            type="button"
+            className="button button-secondary"
+            disabled={busy}
+            onClick={async () => {
+              const filename = isQuote
+                ? `Royal-Treats-Quotation-${documentNumber}.pdf`
+                : `Royal-Treats-Invoice-${documentNumber}.pdf`;
+              setBusy(true);
+              const res = await sharePdfFile({
+                pdfUrl: `${pdfUrl}?download=1`,
+                filename,
+                title: `Royal Treats ${isQuote ? "Quotation" : "Invoice"} ${documentNumber}`,
+                text: `Please find attached Royal Treats ${isQuote ? "Quotation" : "Invoice"} ${documentNumber}.`,
+              });
+              setBusy(false);
+              if (res.status === "shared") setNotice("PDF shared.");
+              else if (res.status === "downloaded") setNotice("PDF downloaded.");
+              else if (res.status === "error") setError(res.message);
+            }}
+          >
+            <Icon name="send" size={14} /> Share PDF
+          </button>
+          <button
+            type="button"
+            className="button button-quiet"
+            onClick={async () => {
+              const res = await shareDocumentLink({
+                url: window.location.href,
+                title: `Royal Treats ${isQuote ? "Quotation" : "Invoice"} ${documentNumber}`,
+                text: `View Royal Treats ${isQuote ? "Quotation" : "Invoice"} ${documentNumber}:`,
+              });
+              if (res.status === "shared") setNotice("Link shared.");
+              else if (res.status === "copied") setNotice("Link copied to clipboard.");
+              else if (res.status === "error") setError(res.message);
+            }}
+          >
+            <Icon name="copy" size={14} /> Share Link
+          </button>
+          <button
+            type="button"
+            className="button button-quiet"
+            onClick={async () => {
+              const ok = await copyTextToClipboard(window.location.href);
+              if (ok) setNotice("Link copied to clipboard.");
+              else setError("Unable to copy link.");
+            }}
+          >
+            <Icon name="copy" size={14} /> Copy Link
+          </button>
           <button className="button button-quiet" onClick={() => window.print()}>
             <Icon name="printer" size={14} /> Print
           </button>

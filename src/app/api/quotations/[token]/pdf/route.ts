@@ -2,6 +2,7 @@ import { and, asc, eq, gt, inArray, isNull, or } from "drizzle-orm";
 import { NextResponse } from "next/server";
 import { db } from "@/db";
 import { businessSettings, publicAccessLogs, quotationItems, quotations } from "@/db/schema";
+import { buildPdfResponse } from "@/lib/document-data";
 import { renderInvoicePdf } from "@/lib/pdf";
 import { hashToken } from "@/lib/security";
 
@@ -9,7 +10,8 @@ export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 type RouteContext = { params: Promise<{ token: string }> };
 
-export async function GET(_request: Request, { params }: RouteContext) {
+export async function GET(request: Request, { params }: RouteContext) {
+  const download = new URL(request.url).searchParams.get("download") === "1";
   const { token } = await params;
   const tokenHash = hashToken(token);
   const [quotation] = await db.select({
@@ -120,7 +122,7 @@ export async function GET(_request: Request, { params }: RouteContext) {
       isQuotation: true,
     });
     await db.insert(publicAccessLogs).values({ resourceType: "quotation", tokenHash, action: "pdf" });
-    return new Response(new Uint8Array(buffer), { headers: { "Content-Type": "application/pdf", "Content-Disposition": `inline; filename="${quotation.quotationNumber}.pdf"`, "Cache-Control": "private, no-store" } });
+    return buildPdfResponse(buffer, `Royal-Treats-Quotation-${quotation.quotationNumber}.pdf`, download);
   } catch {
     return NextResponse.json({ error: "Unable to render quotation PDF" }, { status: 500 });
   }

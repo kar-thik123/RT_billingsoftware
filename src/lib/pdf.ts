@@ -529,13 +529,31 @@ export function renderInvoicePdf(data: InvoicePdfData): Promise<Buffer> {
       summaryRows.push({ label: `GST (${data.taxRate}%)`, value: money(data.taxAmount) });
     }
 
-    const totalH =
-      summaryRows.length * 16 + 34 + (data.isQuotation ? 0 : 34);
-    ensurePageSpace(Math.max(totalH, 95));
-
     const sumW = 228;
     const sumX = right - sumW;
     const notesW = width - sumW - 14;
+
+    let leftColHeight = 0;
+    if (bizUpi || bizBank) {
+      leftColHeight += 12;
+      if (bizUpi) leftColHeight += 12;
+      if (bizBank) {
+        pdf.font("Helvetica").fontSize(8);
+        leftColHeight += pdf.heightOfString(bizBank, { width: notesW }) + 6;
+      }
+    }
+    if (data.notes) {
+      pdf.font("Helvetica").fontSize(8);
+      leftColHeight += 11 + pdf.heightOfString(data.notes, { width: notesW }) + 8;
+    }
+    if (data.terms) {
+      pdf.font("Helvetica").fontSize(7.8);
+      leftColHeight += 11 + pdf.heightOfString(data.terms, { width: notesW }) + 8;
+    }
+
+    const totalH =
+      summaryRows.length * 16 + 34 + (data.isQuotation ? 0 : 34);
+    ensurePageSpace(Math.max(totalH, leftColHeight, 95));
 
     // Left column: Payment info / Notes / Terms
     let ny = y;

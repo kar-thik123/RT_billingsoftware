@@ -5,6 +5,7 @@ import { db } from "@/db";
 import { activityLogs, customers, documentCounters, invoices, paymentReceipts, payments } from "@/db/schema";
 import { getCurrentUser } from "@/lib/auth";
 import { createPublicToken, hashToken } from "@/lib/security";
+import { buildPublicDocumentUrl } from "@/lib/url";
 import { parsePaise, formatPaiseToDecimal } from "@/lib/money";
 
 export const dynamic = "force-dynamic";
@@ -43,6 +44,7 @@ export async function GET() {
     invoiceId: payments.invoiceId,
     invoiceNumber: invoices.invoiceNumber,
     customerName: invoices.customerName,
+    receiptNumber: paymentReceipts.receiptNumber,
     type: payments.type,
     amount: payments.amount,
     method: payments.method,
@@ -51,7 +53,9 @@ export async function GET() {
     notes: payments.notes,
     parentPaymentId: payments.parentPaymentId,
     createdAt: payments.createdAt,
-  }).from(payments).innerJoin(invoices, eq(payments.invoiceId, invoices.id))
+  }).from(payments)
+    .innerJoin(invoices, eq(payments.invoiceId, invoices.id))
+    .leftJoin(paymentReceipts, eq(paymentReceipts.paymentId, payments.id))
     .orderBy(desc(payments.paymentDate), desc(payments.createdAt)).limit(300);
   return NextResponse.json({ payments: rows });
 }
@@ -278,8 +282,7 @@ export async function POST(request: Request) {
       }, { status: 200 });
     }
 
-    const origin = process.env.APP_URL || new URL(request.url).origin;
-    const receiptUrl = result.publicToken ? `${origin}/receipt/${result.publicToken}` : null;
+    const receiptUrl = result.publicToken ? buildPublicDocumentUrl("receipt", result.publicToken, request) : null;
     return NextResponse.json({
       payment: result.payment,
       receiptNumber: result.receiptNumber,

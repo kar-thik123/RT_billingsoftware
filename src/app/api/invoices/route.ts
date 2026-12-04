@@ -5,6 +5,7 @@ import { activityLogs, customers, documentCounters, events, invoiceItems, invoic
 import { getCurrentUser } from "@/lib/auth";
 import { MAX_NUMERIC_12_2_PAISE, formatPaiseToDecimal, parsePaise, toSafeRupeeNumber } from "@/lib/money";
 import { createPublicToken, hashToken } from "@/lib/security";
+import { buildPublicDocumentUrl } from "@/lib/url";
 
 export const dynamic = "force-dynamic";
 
@@ -161,8 +162,8 @@ export async function POST(request: Request) {
       await tx.insert(activityLogs).values({ actorId: user.id, action: "invoice.created", entityType: "invoice", entityId: invoice.id, details: { invoiceNumber, quotationNumber: quotation.quotationNumber, totalAmount: formatPaiseToDecimal(totalPaise) } });
       return { invoice, publicToken };
     });
-    const origin = process.env.APP_URL || new URL(request.url).origin;
-    return NextResponse.json({ invoice: result.invoice, publicUrl: `${origin}/invoice/${result.publicToken}` }, { status: 201 });
+    const publicUrl = buildPublicDocumentUrl("invoice", result.publicToken, request);
+    return NextResponse.json({ invoice: result.invoice, publicUrl }, { status: 201 });
   } catch (error) {
     const message = error instanceof Error ? error.message : "Unable to create invoice";
     return NextResponse.json({ error: message }, { status: message.includes("already has an invoice") ? 409 : 400 });

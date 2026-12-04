@@ -573,8 +573,8 @@ export function QuoteBuilder({
 
             return (
               <div key={item.key} style={{ padding: 13, border: "1px solid #eee8de", borderRadius: 8, background: item.isComplimentary ? "#faf8f1" : "#fffefa" }}>
-                <div style={{ display: "grid", gridTemplateColumns: "minmax(0,1fr) 105px 34px", gap: 8, alignItems: "end" }}>
-                  <div>
+                <div className="rt-item-row-top">
+                  <div className="rt-item-row-picker">
                     <span className="field-label">Counter &amp; product {index + 1}</span>
                     <CounterProductPicker
                       products={products as PickerProduct[]}

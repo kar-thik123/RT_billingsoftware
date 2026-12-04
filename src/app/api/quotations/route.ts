@@ -38,6 +38,7 @@ import {
   parseTaxRateMilliPercent,
 } from "@/lib/money";
 import { createPublicToken, hashToken } from "@/lib/security";
+import { buildPublicDocumentUrl } from "@/lib/url";
 
 export const dynamic = "force-dynamic";
 
@@ -490,8 +491,8 @@ export async function POST(request: Request) {
       await tx.insert(activityLogs).values({ actorId: user.id, action: "quotation.created", entityType: "quotation", entityId: quotation.id, details: { quotationNumber, customerName: customer.name, totalAmount: formatPaiseToDecimal(totalAmountPaise) } });
       return { quotation, publicToken };
     });
-    const origin = process.env.APP_URL || new URL(request.url).origin;
-    return NextResponse.json({ quotation: result.quotation, publicUrl: `${origin}/quotation/${result.publicToken}` }, { status: 201 });
+    const publicUrl = buildPublicDocumentUrl("quotation", result.publicToken, request);
+    return NextResponse.json({ quotation: result.quotation, publicUrl }, { status: 201 });
   } catch (error) {
     return NextResponse.json({ error: error instanceof Error ? error.message : "Unable to create quotation" }, { status: 400 });
   }

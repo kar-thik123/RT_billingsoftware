@@ -2,6 +2,7 @@ import { and, asc, eq, gt, inArray, isNull, or } from "drizzle-orm";
 import { NextResponse } from "next/server";
 import { db } from "@/db";
 import { businessSettings, customers, invoiceItems, invoices } from "@/db/schema";
+import { buildPdfResponse } from "@/lib/document-data";
 import { renderInvoicePdf } from "@/lib/pdf";
 import { hashToken } from "@/lib/security";
 
@@ -9,7 +10,8 @@ export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 type RouteContext = { params: Promise<{ token: string }> };
 
-export async function GET(_request: Request, { params }: RouteContext) {
+export async function GET(request: Request, { params }: RouteContext) {
+  const download = new URL(request.url).searchParams.get("download") === "1";
   const { token } = await params;
   const tokenHash = hashToken(token);
   const [invoice] = await db.select({
@@ -49,9 +51,7 @@ export async function GET(_request: Request, { params }: RouteContext) {
   try {
     const business = settings[0]?.value && typeof settings[0].value === "object" ? settings[0].value as Record<string, unknown> : undefined;
     const buffer = await renderInvoicePdf({ ...invoice, issueDate: invoice.createdAt, business, items });
-    return new Response(new Uint8Array(buffer), {
-      headers: { "Content-Type": "application/pdf", "Content-Disposition": `inline; filename="${invoice.invoiceNumber}.pdf"`, "Cache-Control": "private, no-store" },
-    });
+    return buildPdfResponse(buffer, `Royal-Treats-Invoice-${invoice.invoiceNumber}.pdf`, download);
   } catch {
     return NextResponse.json({ error: "Unable to render invoice PDF" }, { status: 500 });
   }

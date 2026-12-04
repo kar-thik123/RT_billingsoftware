@@ -2,10 +2,12 @@
 
 import { useCallback, useEffect, useMemo, useState, type FormEvent, type ReactNode } from "react";
 import { useRouter } from "next/navigation";
+import { DocumentPreviewModal, type PreviewTarget } from "@/components/document-preview-modal";
 import { Icon, type IconName } from "@/components/icons";
 import { QuoteBuilder, type QuoteCustomer, type QuoteEvent, type QuoteInitialDraft, type QuoteProduct } from "@/components/quote-builder";
 import { formatCurrency, formatDate, initials } from "@/lib/format";
 import { MAX_NUMERIC_12_2_PAISE, formatInrFromPaise, parsePaise } from "@/lib/money";
+import { buildWhatsAppShareUrl, copyTextToClipboard, downloadPdfFromUrl, shareDocumentLink, sharePdfFile } from "@/lib/share";
 
 export type AdminSectionKey = "dashboard" | "quotations" | "customers" | "events" | "catalog" | "invoices" | "payments" | "reports" | "team" | "settings";
 type UserRole = "administrator" | "staff";
@@ -54,7 +56,7 @@ type InvoiceRow = {
   customerName: string; customerEmail: string | null; customerWhatsapp: string | null; status: string; eventType: string | null;
   eventDate: string | null; totalAmount: string; amountPaid: number | string; balanceAmount: string; createdAt: string; linkActive: boolean;
 };
-type PaymentRow = { id: string; invoiceId: string; invoiceNumber: string; customerName: string; type: string; amount: string; method: string; paymentDate: string; transactionReference: string | null; notes: string | null; parentPaymentId?: string | null; createdAt: string };
+type PaymentRow = { id: string; invoiceId: string; invoiceNumber: string; customerName: string; receiptNumber?: string | null; type: string; amount: string; method: string; paymentDate: string; transactionReference: string | null; notes: string | null; parentPaymentId?: string | null; createdAt: string };
 type TeamRow = { id: string; name: string; email: string; role: string; isActive: boolean; lastLoginAt: string | null; createdAt: string };
 type ActivityRow = { id: string; action: string; entityType: string; details: Record<string, unknown>; actorName: string | null; createdAt: string };
 type DashboardData = {
@@ -245,7 +247,38 @@ export function AdminSection({ section, role }: { section: AdminSectionKey; role
   const [paymentIdempotencyKey, setPaymentIdempotencyKey] = useState("");
   const [paymentInvoiceId, setPaymentInvoiceId] = useState("");
   const [paymentType, setPaymentType] = useState<"payment" | "refund">("payment");
+  const [previewTarget, setPreviewTarget] = useState<PreviewTarget | null>(null);
+  const [rotatePrompt, setRotatePrompt] = useState<{
+    kind: "quotation" | "invoice" | "receipt";
+    id: string;
+    number: string;
+    channel: "copy" | "share" | "whatsapp" | "email";
+    subject: string;
+    customerEmail?: string | null;
+    customerWhatsapp?: string | null;
+  } | null>(null);
+  const [shareUrlCache, setShareUrlCache] = useState<Record<string, string>>(() => {
+    if (typeof window === "undefined") return {};
+    try {
+      const raw = window.sessionStorage.getItem("rt_share_urls_v1");
+      return raw ? (JSON.parse(raw) as Record<string, string>) : {};
+    } catch {
+      return {};
+    }
+  });
   const isAdmin = role === "administrator";
+
+  function cacheShareUrl(key: string, url: string) {
+    setShareUrlCache((prev) => {
+      const next = { ...prev, [key]: url };
+      try {
+        window.sessionStorage.setItem("rt_share_urls_v1", JSON.stringify(next));
+      } catch {
+        // ignore storage quota errors
+      }
+      return next;
+    });
+  }
 
   function openPaymentModal() {
     setPaymentIdempotencyKey(typeof crypto !== "undefined" && typeof crypto.randomUUID === "function" ? crypto.randomUUID() : `${Date.now()}-${Math.random().toString(36).slice(2)}`);
@@ -369,54 +402,161 @@ export function AdminSection({ section, role }: { section: AdminSectionKey; role
     } finally { setBusy(false); }
   }
 
-  async function shareLink(url: string, channel: "copy" | "whatsapp" | "email", subject: string, email?: string | null, whatsapp?: string | null) {
+  async function deliverShareUrl(url: string, channel: "copy" | "share" | "whatsapp" | "email", subject: string, email?: string | null, whatsapp?: string | null) {
     if (channel === "whatsapp") {
       const message = `${subject}\n${url}`;
-      const phone = (whatsapp ?? "").replace(/\D/g, "");
-      window.open(`https://wa.me/${phone}?text=${encodeURIComponent(message)}`, "_blank", "noopener,noreferrer");
+      window.open(buildWhatsAppShareUrl(whatsapp, message), "_blank", "noopener,noreferrer");
       return;
     }
     if (channel === "email") {
       window.location.assign(`mailto:${email ?? ""}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(url)}`);
       return;
     }
-    try {
-      await navigator.clipboard.writeText(url);
-      setToast({ message: "Secure link copied to clipboard" });
-    } catch {
-      window.prompt("Copy this secure link", url);
+    if (channel === "share") {
+      const res = await shareDocumentLink({ url, title: subject, text: subject });
+      if (res.status === "shared") setToast({ message: "Secure link shared" });
+      else if (res.status === "copied") setToast({ message: "Secure link copied to clipboard" });
+      else if (res.status === "error") setToast({ message: res.message, error: true });
+      return;
     }
+    const ok = await copyTextToClipboard(url);
+    if (ok) setToast({ message: "Secure link copied to clipboard" });
+    else window.prompt("Copy this secure link", url);
+  }
+
+  async function resolveAndShareDocument(params: {
+    kind: "quotation" | "invoice" | "receipt";
+    id: string;
+    number: string;
+    channel: "copy" | "share" | "whatsapp" | "email";
+    subject: string;
+    customerEmail?: string | null;
+    customerWhatsapp?: string | null;
+    rotate?: boolean;
+  }) {
+    const cacheKey = `${params.kind}:${params.id}`;
+    const cachedUrl = !params.rotate ? shareUrlCache[cacheKey] : undefined;
+    if (cachedUrl) {
+      await deliverShareUrl(cachedUrl, params.channel, params.subject, params.customerEmail, params.customerWhatsapp);
+      return;
+    }
+
+    const endpoint =
+      params.kind === "quotation"
+        ? `/api/quotations/${params.id}/share`
+        : params.kind === "invoice"
+          ? `/api/invoices/${params.id}/share`
+          : `/api/payments/id/${params.id}/share`;
+    const bodyPayload =
+      params.kind === "quotation"
+        ? { expiryDays: 14, rotate: Boolean(params.rotate) }
+        : params.kind === "invoice"
+          ? { expiryDays: 90, rotate: Boolean(params.rotate) }
+          : { rotate: Boolean(params.rotate) };
+
+    const result = await mutate<{ publicUrl?: string; requiresRotate?: boolean }>(endpoint, "POST", bodyPayload);
+    if (!result) return;
+
+    if (result.requiresRotate && !result.publicUrl) {
+      setRotatePrompt({
+        kind: params.kind,
+        id: params.id,
+        number: params.number,
+        channel: params.channel,
+        subject: params.subject,
+        customerEmail: params.customerEmail,
+        customerWhatsapp: params.customerWhatsapp,
+      });
+      return;
+    }
+
+    if (result.publicUrl) {
+      cacheShareUrl(cacheKey, result.publicUrl);
+      await deliverShareUrl(result.publicUrl, params.channel, params.subject, params.customerEmail, params.customerWhatsapp);
+    }
+  }
+
+  async function downloadDocumentPdf(kind: "quotation" | "invoice" | "receipt", id: string, number: string) {
+    const url =
+      kind === "quotation"
+        ? `/api/quotations/id/${encodeURIComponent(id)}/pdf?download=1`
+        : kind === "invoice"
+          ? `/api/invoices/id/${encodeURIComponent(id)}/pdf?download=1`
+          : `/api/payments/id/${encodeURIComponent(id)}/pdf?download=1`;
+    const filename =
+      kind === "quotation"
+        ? `Royal-Treats-Quotation-${number}.pdf`
+        : kind === "invoice"
+          ? `Royal-Treats-Invoice-${number}.pdf`
+          : `Royal-Treats-Receipt-${number}.pdf`;
+    const res = await downloadPdfFromUrl(url, filename);
+    if (!res.ok) setToast({ message: res.error || "Unable to download PDF", error: true });
+    else setToast({ message: "PDF downloaded" });
+  }
+
+  async function shareDocumentPdf(kind: "quotation" | "invoice" | "receipt", id: string, number: string) {
+    const url =
+      kind === "quotation"
+        ? `/api/quotations/id/${encodeURIComponent(id)}/pdf?download=1`
+        : kind === "invoice"
+          ? `/api/invoices/id/${encodeURIComponent(id)}/pdf?download=1`
+          : `/api/payments/id/${encodeURIComponent(id)}/pdf?download=1`;
+    const filename =
+      kind === "quotation"
+        ? `Royal-Treats-Quotation-${number}.pdf`
+        : kind === "invoice"
+          ? `Royal-Treats-Invoice-${number}.pdf`
+          : `Royal-Treats-Receipt-${number}.pdf`;
+    const res = await sharePdfFile({
+      pdfUrl: url,
+      filename,
+      title: `Royal Treats ${kind} ${number}`,
+      text: `Please find attached Royal Treats ${kind} ${number}.`,
+    });
+    if (res.status === "shared") setToast({ message: "PDF shared" });
+    else if (res.status === "downloaded") setToast({ message: "PDF downloaded — share the file from your device" });
+    else if (res.status === "error") setToast({ message: res.message, error: true });
   }
 
   async function createQuote(payload: Record<string, unknown>) {
     const result = await mutate<{ publicUrl?: string; quotation?: QuoteRow }>("/api/quotations", "POST", payload, "Quotation created and ready to share");
     if (result?.publicUrl) {
+      if (result.quotation?.id) cacheShareUrl(`quotation:${result.quotation.id}`, result.publicUrl);
       setModal(null);
-      await shareLink(result.publicUrl, "copy", "Royal Treats quotation");
+      await deliverShareUrl(result.publicUrl, "copy", "Royal Treats quotation");
     }
   }
 
-  async function shareQuotation(row: QuoteRow, channel: "copy" | "whatsapp" | "email" = "copy") {
-    const result = await mutate<{ publicUrl?: string }>(`/api/quotations/${row.id}/share`, "POST", { expiryDays: 14 });
-    if (result?.publicUrl) await shareLink(result.publicUrl, channel, `Royal Treats quotation ${row.quotationNumber}`, row.customerEmail, row.customerWhatsapp);
+  async function shareQuotation(row: QuoteRow, channel: "copy" | "share" | "whatsapp" | "email" = "copy") {
+    await resolveAndShareDocument({
+      kind: "quotation",
+      id: row.id,
+      number: row.quotationNumber,
+      channel,
+      subject: `Royal Treats quotation ${row.quotationNumber}`,
+      customerEmail: row.customerEmail,
+      customerWhatsapp: row.customerWhatsapp,
+    });
   }
 
   async function createInvoice(quotation: QuoteRow) {
-    const result = await mutate<{ publicUrl?: string }>("/api/invoices", "POST", { quotationId: quotation.id }, `Invoice created for ${quotation.quotationNumber}`);
+    const result = await mutate<{ publicUrl?: string; invoice?: { id: string } }>("/api/invoices", "POST", { quotationId: quotation.id }, `Invoice created for ${quotation.quotationNumber}`);
     if (result?.publicUrl) {
+      if (result.invoice?.id) cacheShareUrl(`invoice:${result.invoice.id}`, result.publicUrl);
       setToast({ message: "Invoice created. Your secure customer link is ready." });
-      const token = result.publicUrl.split("/").at(-1);
-      if (token) window.open(`/api/invoices/${encodeURIComponent(token)}/pdf`, "_blank", "noopener,noreferrer");
     }
   }
 
-  async function shareInvoice(invoice: InvoiceRow, channel: "copy" | "whatsapp" | "email" = "copy", pdf = false) {
-    const result = await mutate<{ publicUrl?: string }>(`/api/invoices/${invoice.id}/share`, "POST", { expiryDays: 90 });
-    if (!result?.publicUrl) return;
-    if (pdf) {
-      const token = result.publicUrl.split("/").at(-1);
-      if (token) window.open(`/api/invoices/${encodeURIComponent(token)}/pdf`, "_blank", "noopener,noreferrer");
-    } else await shareLink(result.publicUrl, channel, `Royal Treats invoice ${invoice.invoiceNumber}`, invoice.customerEmail, invoice.customerWhatsapp);
+  async function shareInvoice(invoice: InvoiceRow, channel: "copy" | "share" | "whatsapp" | "email" = "copy") {
+    await resolveAndShareDocument({
+      kind: "invoice",
+      id: invoice.id,
+      number: invoice.invoiceNumber,
+      channel,
+      subject: `Royal Treats invoice ${invoice.invoiceNumber}`,
+      customerEmail: invoice.customerEmail,
+      customerWhatsapp: invoice.customerWhatsapp,
+    });
   }
 
   const meta = sectionMeta[section];
@@ -606,7 +746,13 @@ export function AdminSection({ section, role }: { section: AdminSectionKey; role
         {(quote.status === "approved" || quote.status === "rejected") ? <button className="button button-secondary button-small" disabled={busy} onClick={() => void reopenQuotation(quote)}>Re-open</button> : null}
         {quote.status === "converted" ? <button className="button button-secondary button-small" disabled={busy} onClick={() => openQuotationModal(quote.customerId, quote.eventId ?? "", { customerId: quote.customerId, eventId: quote.eventId, parentQuotationId: quote.id })}>+ Addendum</button> : null}
         <button className="button button-quiet button-small" disabled={busy} onClick={() => void openRevisionsModal(quote)}>Revisions</button>
-        <button className="icon-button" title="Copy secure link" aria-label="Copy secure link" onClick={() => void shareQuotation(quote, "copy")}><Icon name="copy" size={13} /></button><button className="icon-button" title="Share on WhatsApp" aria-label="Share on WhatsApp" onClick={() => void shareQuotation(quote, "whatsapp")}><Icon name="phone" size={13} /></button>{quote.customerEmail ? <button className="icon-button" title="Share by email" aria-label="Share by email" onClick={() => void shareQuotation(quote, "email")}><Icon name="mail" size={13} /></button> : null}{quote.linkActive ? <button className="icon-button" title="Revoke public link" aria-label="Revoke public link" onClick={() => void mutate(`/api/quotations/${quote.id}/share`, "DELETE", undefined, "Quotation link revoked")}><Icon name="close" size={13} /></button> : null}</div></td></tr>)}</tbody></table></div> : <EmptyState title={query ? "No quotations match" : "No quotations yet"} copy={query ? "Try a different reference or customer name." : "Build a multi-counter quotation and share a secure customer link."} icon="quote" action={<button className="button button-primary button-small" onClick={() => openQuotationModal()}>Create quotation</button>} />}</section>
+        <button className="button button-secondary button-small" onClick={() => setPreviewTarget({ kind: "quotation", id: quote.id, number: quote.quotationNumber, customerEmail: quote.customerEmail, customerWhatsapp: quote.customerWhatsapp })}>Preview</button>
+        <button className="icon-button" title="Download PDF" aria-label="Download PDF" onClick={() => void downloadDocumentPdf("quotation", quote.id, quote.quotationNumber)}><Icon name="download" size={13} /></button>
+        <button className="icon-button" title="Share PDF" aria-label="Share PDF" onClick={() => void shareDocumentPdf("quotation", quote.id, quote.quotationNumber)}><Icon name="send" size={13} /></button>
+        <button className="icon-button" title="Copy secure link" aria-label="Copy secure link" onClick={() => void shareQuotation(quote, "copy")}><Icon name="copy" size={13} /></button>
+        <button className="icon-button" title="Share on WhatsApp" aria-label="Share on WhatsApp" onClick={() => void shareQuotation(quote, "whatsapp")}><Icon name="phone" size={13} /></button>
+        {quote.customerEmail ? <button className="icon-button" title="Share by email" aria-label="Share by email" onClick={() => void shareQuotation(quote, "email")}><Icon name="mail" size={13} /></button> : null}
+        {quote.linkActive ? <button className="icon-button" title="Revoke public link" aria-label="Revoke public link" onClick={() => void mutate(`/api/quotations/${quote.id}/share`, "DELETE", undefined, "Quotation link revoked")}><Icon name="close" size={13} /></button> : null}</div></td></tr>)}</tbody></table></div> : <EmptyState title={query ? "No quotations match" : "No quotations yet"} copy={query ? "Try a different reference or customer name." : "Build a multi-counter quotation and share a secure customer link."} icon="quote" action={<button className="button button-primary button-small" onClick={() => openQuotationModal()}>Create quotation</button>} />}</section>
     </>;
   }
 
@@ -618,7 +764,15 @@ export function AdminSection({ section, role }: { section: AdminSectionKey; role
       <div className="metric-grid" style={{ gridTemplateColumns: "repeat(3,minmax(0,1fr))" }}><Metric label="Invoices issued" value={String(invoices.length)} caption="All invoice records" icon="receipt" /><Metric label="Outstanding balance" value={formatCurrency(due)} caption="Amount not yet collected" icon="wallet" tone="gold" /><Metric label="Ready to invoice" value={String(approved.length)} caption="Approved quotations" icon="check" tone="green" /></div>
       {approved.length ? <section className="panel" style={{ marginBottom: 16 }}><header className="panel-header"><div><h2 className="panel-title">Approved &amp; ready to bill</h2><p className="panel-subtitle">Create a final invoice from an approved quotation</p></div></header><div className="table-wrap"><table className="data-table"><thead><tr><th>Quotation</th><th>Customer</th><th>Event date</th><th>Total</th><th /></tr></thead><tbody>{approved.map((quote) => <tr key={quote.id}><td className="primary-cell">{quote.quotationNumber}</td><td>{quote.customerName}</td><td>{formatDate(quote.eventDate)}</td><td className="primary-cell">{formatCurrency(quote.totalAmount)}</td><td><button className="button button-primary button-small" disabled={busy} onClick={() => void createInvoice(quote)}>Create invoice <Icon name="arrow" size={12} /></button></td></tr>)}</tbody></table></div></section> : null}
       <div className="toolbar"><div className="toolbar-left"><SearchBox value={query} onChange={setQuery} placeholder="Search invoice or customer" /></div></div>
-      <section className="panel">{filteredInvoices.length ? <div className="table-wrap"><table className="data-table"><thead><tr><th>Invoice</th><th>Customer</th><th>Event</th><th>Total</th><th>Paid</th><th>Balance</th><th>Status</th><th>Documents</th></tr></thead><tbody>{filteredInvoices.map((invoice) => <tr key={invoice.id}><td className="primary-cell">{invoice.invoiceNumber}<br /><span className="muted-cell">{invoice.quotationNumber || "Direct invoice"}</span></td><td>{invoice.customerName}</td><td>{invoice.eventType || "Celebration"}<br /><span className="muted-cell">{formatDate(invoice.eventDate)}</span></td><td>{formatCurrency(invoice.totalAmount)}</td><td>{formatCurrency(invoice.amountPaid)}</td><td className="primary-cell">{formatCurrency(invoice.balanceAmount)}</td><td><StatusPill status={Number(invoice.balanceAmount) <= 0.005 ? "paid" : Number(invoice.amountPaid) > 0 ? "partially-paid" : "unpaid"} /></td><td><div style={{ display: "flex", gap: 3 }}><button className="icon-button" title="Share invoice" aria-label="Share invoice" onClick={() => void shareInvoice(invoice)}><Icon name="send" size={13} /></button><button className="icon-button" title="Open PDF" aria-label="Open PDF" onClick={() => void shareInvoice(invoice, "copy", true)}><Icon name="download" size={13} /></button>{invoice.linkActive ? <button className="icon-button" title="Revoke public link" aria-label="Revoke public link" onClick={() => void mutate(`/api/invoices/${invoice.id}/share`, "DELETE", undefined, "Invoice link revoked")}><Icon name="close" size={13} /></button> : null}</div></td></tr>)}</tbody></table></div> : <EmptyState title="No invoices to show" copy="Approved quotations will appear above. You can create and share an invoice from there." icon="receipt" />}</section>
+      <section className="panel">{filteredInvoices.length ? <div className="table-wrap"><table className="data-table"><thead><tr><th>Invoice</th><th>Customer</th><th>Event</th><th>Total</th><th>Paid</th><th>Balance</th><th>Status</th><th>Documents</th></tr></thead><tbody>{filteredInvoices.map((invoice) => <tr key={invoice.id}><td className="primary-cell">{invoice.invoiceNumber}<br /><span className="muted-cell">{invoice.quotationNumber || "Direct invoice"}</span></td><td>{invoice.customerName}</td><td>{invoice.eventType || "Celebration"}<br /><span className="muted-cell">{formatDate(invoice.eventDate)}</span></td><td>{formatCurrency(invoice.totalAmount)}</td><td>{formatCurrency(invoice.amountPaid)}</td><td className="primary-cell">{formatCurrency(invoice.balanceAmount)}</td><td><StatusPill status={Number(invoice.balanceAmount) <= 0.005 ? "paid" : Number(invoice.amountPaid) > 0 ? "partially-paid" : "unpaid"} /></td><td><div className="rt-doc-actions">
+        <button className="button button-secondary button-small" onClick={() => setPreviewTarget({ kind: "invoice", id: invoice.id, number: invoice.invoiceNumber, customerEmail: invoice.customerEmail, customerWhatsapp: invoice.customerWhatsapp })}>Preview</button>
+        <button className="icon-button" title="Download PDF" aria-label="Download PDF" onClick={() => void downloadDocumentPdf("invoice", invoice.id, invoice.invoiceNumber)}><Icon name="download" size={13} /></button>
+        <button className="icon-button" title="Share PDF" aria-label="Share PDF" onClick={() => void shareDocumentPdf("invoice", invoice.id, invoice.invoiceNumber)}><Icon name="send" size={13} /></button>
+        <button className="icon-button" title="Copy secure link" aria-label="Copy secure link" onClick={() => void shareInvoice(invoice, "copy")}><Icon name="copy" size={13} /></button>
+        <button className="icon-button" title="Share on WhatsApp" aria-label="Share on WhatsApp" onClick={() => void shareInvoice(invoice, "whatsapp")}><Icon name="phone" size={13} /></button>
+        {invoice.customerEmail ? <button className="icon-button" title="Share by email" aria-label="Share by email" onClick={() => void shareInvoice(invoice, "email")}><Icon name="mail" size={13} /></button> : null}
+        {invoice.linkActive ? <button className="icon-button" title="Revoke public link" aria-label="Revoke public link" onClick={() => void mutate(`/api/invoices/${invoice.id}/share`, "DELETE", undefined, "Invoice link revoked")}><Icon name="close" size={13} /></button> : null}
+      </div></td></tr>)}</tbody></table></div> : <EmptyState title="No invoices to show" copy="Approved quotations will appear above. You can create and share an invoice from there." icon="receipt" />}</section>
     </>;
   }
 
@@ -642,7 +796,12 @@ export function AdminSection({ section, role }: { section: AdminSectionKey; role
     return <><Heading eyebrow={meta.eyebrow} title={meta.title} subtitle={meta.subtitle} actions={titleActions()} />
       <div className="metric-grid" style={{ gridTemplateColumns: "repeat(3,minmax(0,1fr))" }}><Metric label="Payments recorded" value={String(payments.filter((payment) => payment.type === "payment").length)} caption="Advances, partial and final payments" icon="wallet" /><Metric label="Net received" value={formatInrFromPaise(netReceivedPaise)} caption="Refunds are deducted" icon="money" tone="green" /><Metric label="Still outstanding" value={formatInrFromPaise(outstandingPaise)} caption="Across issued invoices" icon="clock" tone="gold" /></div>
       <div className="toolbar"><div className="toolbar-left"><SearchBox value={query} onChange={setQuery} placeholder="Search invoice, customer or reference" /></div></div>
-      <section className="panel">{filteredPayments.length ? <div className="table-wrap"><table className="data-table"><thead><tr><th>Receipt entry</th><th>Customer</th><th>Invoice</th><th>Date</th><th>Method</th><th>Reference</th><th>Amount</th><th>Type</th></tr></thead><tbody>{filteredPayments.map((payment) => <tr key={payment.id}><td className="primary-cell">{payment.type === "refund" ? "Refund" : "Payment"}<br /><span className="muted-cell">{payment.notes || "Recorded"}</span></td><td>{payment.customerName}</td><td className="primary-cell">{payment.invoiceNumber}</td><td>{formatDate(payment.paymentDate)}</td><td style={{ textTransform: "capitalize" }}>{payment.method.replaceAll("_", " ")}</td><td className="muted-cell">{payment.transactionReference || "—"}</td><td className="primary-cell" style={{ color: payment.type === "refund" ? "#a65351" : undefined }}>{payment.type === "refund" ? "− " : ""}{formatCurrency(payment.amount)}</td><td><StatusPill status={payment.type === "refund" ? "refunded" : "paid"} /></td></tr>)}</tbody></table></div> : <EmptyState title="No payments recorded" copy="Record an advance or payment against an invoice. A secure receipt link will be created automatically." icon="wallet" action={<button className="button button-primary button-small" onClick={openPaymentModal}>Record a payment</button>} />}</section>
+      <section className="panel">{filteredPayments.length ? <div className="table-wrap"><table className="data-table"><thead><tr><th>Receipt entry</th><th>Customer</th><th>Invoice</th><th>Date</th><th>Method</th><th>Reference</th><th>Amount</th><th>Type</th><th>Receipt</th></tr></thead><tbody>{filteredPayments.map((payment) => <tr key={payment.id}><td className="primary-cell">{payment.receiptNumber || (payment.type === "refund" ? "Refund" : "Payment")}<br /><span className="muted-cell">{payment.notes || "Recorded"}</span></td><td>{payment.customerName}</td><td className="primary-cell">{payment.invoiceNumber}</td><td>{formatDate(payment.paymentDate)}</td><td style={{ textTransform: "capitalize" }}>{payment.method.replaceAll("_", " ")}</td><td className="muted-cell">{payment.transactionReference || "—"}</td><td className="primary-cell" style={{ color: payment.type === "refund" ? "#a65351" : undefined }}>{payment.type === "refund" ? "− " : ""}{formatCurrency(payment.amount)}</td><td><StatusPill status={payment.type === "refund" ? "refunded" : "paid"} /></td><td>{payment.receiptNumber ? <div className="rt-doc-actions">
+        <button className="button button-secondary button-small" onClick={() => setPreviewTarget({ kind: "receipt", id: payment.id, number: payment.receiptNumber! })}>Preview</button>
+        <button className="icon-button" title="Download Receipt PDF" aria-label="Download Receipt PDF" onClick={() => void downloadDocumentPdf("receipt", payment.id, payment.receiptNumber!)}><Icon name="download" size={13} /></button>
+        <button className="icon-button" title="Share Receipt PDF" aria-label="Share Receipt PDF" onClick={() => void shareDocumentPdf("receipt", payment.id, payment.receiptNumber!)}><Icon name="send" size={13} /></button>
+        <button className="icon-button" title="Copy Receipt Link" aria-label="Copy Receipt Link" onClick={() => void resolveAndShareDocument({ kind: "receipt", id: payment.id, number: payment.receiptNumber!, channel: "copy", subject: `Royal Treats receipt ${payment.receiptNumber}` })}><Icon name="copy" size={13} /></button>
+      </div> : <span className="muted-cell">—</span>}</td></tr>)}</tbody></table></div> : <EmptyState title="No payments recorded" copy="Record an advance or payment against an invoice. A secure receipt link will be created automatically." icon="wallet" action={<button className="button button-primary button-small" onClick={openPaymentModal}>Record a payment</button>} />}</section>
     </>;
   }
 
@@ -835,8 +994,12 @@ export function AdminSection({ section, role }: { section: AdminSectionKey; role
       return <Modal title="Record a payment" subtitle="A shareable receipt will be created once the transaction is saved." onClose={() => setModal(null)}><form onSubmit={async (event) => {
         event.preventDefault();
         const payload = { ...getFormValues(event.currentTarget), idempotencyKey: paymentIdempotencyKey };
-        const result = await mutate<{ receiptUrl?: string }>("/api/payments", "POST", payload, "Payment recorded and receipt generated");
-        if (result) { setModal(null); if (result.receiptUrl) window.open(result.receiptUrl, "_blank", "noopener,noreferrer"); }
+        const result = await mutate<{ receiptUrl?: string; payment?: { id: string } }>("/api/payments", "POST", payload, "Payment recorded and receipt generated");
+        if (result) {
+          if (result.receiptUrl && result.payment?.id) cacheShareUrl(`receipt:${result.payment.id}`, result.receiptUrl);
+          setModal(null);
+          if (result.receiptUrl) window.open(result.receiptUrl, "_blank", "noopener,noreferrer");
+        }
       }}><div className="modal-body"><div className="form-grid">
         <label className="form-field span-2"><span className="field-label">Invoice *</span><select className="select-field" name="invoiceId" required value={paymentInvoiceId} onChange={(event) => setPaymentInvoiceId(event.target.value)}><option value="" disabled>Choose an invoice…</option>{(data.invoices ?? []).filter((invoice) => invoice.status !== "void").map((invoice) => <option key={invoice.id} value={invoice.id}>{invoice.invoiceNumber} · {invoice.customerName} · balance {formatCurrency(invoice.balanceAmount)}</option>)}</select></label>
         <label className="form-field"><span className="field-label">Transaction type</span><select className="select-field" name="type" value={paymentType} onChange={(event) => setPaymentType(event.target.value === "refund" ? "refund" : "payment")}><option value="payment">Payment received</option><option value="refund">Refund issued</option></select></label>
@@ -870,6 +1033,75 @@ export function AdminSection({ section, role }: { section: AdminSectionKey; role
     {loading && !Object.keys(data).length ? <><Heading eyebrow={meta.eyebrow} title={meta.title} subtitle="Loading your Royal Treats workspace…" /><section className="panel"><div className="empty-inline">Connecting to your records…</div></section></> : content}
     {loadError ? <div className="toast error" role="alert"><Icon name="alert" size={15} />{loadError}<button className="icon-button" onClick={() => void refresh()} aria-label="Retry"><Icon name="refresh" size={13} /></button></div> : null}
     {modal ? renderModal() : null}
+    {previewTarget ? (
+      <DocumentPreviewModal
+        target={previewTarget}
+        onClose={() => setPreviewTarget(null)}
+        onShareLink={() =>
+          void resolveAndShareDocument({
+            kind: previewTarget.kind,
+            id: previewTarget.id,
+            number: previewTarget.number,
+            channel: "share",
+            subject: `Royal Treats ${previewTarget.kind} ${previewTarget.number}`,
+            customerEmail: previewTarget.customerEmail,
+            customerWhatsapp: previewTarget.customerWhatsapp,
+          })
+        }
+        onCopyLink={() =>
+          void resolveAndShareDocument({
+            kind: previewTarget.kind,
+            id: previewTarget.id,
+            number: previewTarget.number,
+            channel: "copy",
+            subject: `Royal Treats ${previewTarget.kind} ${previewTarget.number}`,
+            customerEmail: previewTarget.customerEmail,
+            customerWhatsapp: previewTarget.customerWhatsapp,
+          })
+        }
+        onToast={(message, isErr) => setToast({ message, error: isErr })}
+      />
+    ) : null}
+    {rotatePrompt ? (
+      <Modal
+        title="Active customer link already exists"
+        subtitle={`A secure link for ${rotatePrompt.number} is already active. Only its SHA-256 hash is stored, so the previous URL cannot be recovered from the server.`}
+        onClose={() => setRotatePrompt(null)}
+      >
+        <div className="modal-body">
+          <p style={{ fontSize: 13, color: "var(--ink)", lineHeight: 1.6, margin: 0 }}>
+            To protect your customer&apos;s existing link, it was <strong>not</strong> replaced automatically. You can share the PDF file directly without changing the link, or explicitly generate a new link (which will invalidate the previous link).
+          </p>
+        </div>
+        <div className="modal-footer">
+          <button className="button button-secondary" type="button" onClick={() => setRotatePrompt(null)}>
+            Cancel
+          </button>
+          <button
+            className="button button-secondary"
+            type="button"
+            onClick={() => {
+              const target = rotatePrompt;
+              setRotatePrompt(null);
+              void shareDocumentPdf(target.kind, target.id, target.number);
+            }}
+          >
+            <Icon name="send" size={13} /> Share PDF instead
+          </button>
+          <button
+            className="button button-primary"
+            type="button"
+            onClick={() => {
+              const target = rotatePrompt;
+              setRotatePrompt(null);
+              void resolveAndShareDocument({ ...target, rotate: true });
+            }}
+          >
+            Generate new link
+          </button>
+        </div>
+      </Modal>
+    ) : null}
     {toast ? <div className={`toast ${toast.error ? "error" : "success"}`} role="status"><Icon name={toast.error ? "alert" : "check"} size={14} />{toast.message}</div> : null}
   </>;
 }
