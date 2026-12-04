@@ -152,7 +152,11 @@ export function PublicDocument({ kind, token }: { kind: "quotation" | "invoice" 
   const [busy, setBusy] = useState(false);
   const [notice, setNotice] = useState<string | null>(null);
   const [quantities, setQuantities] = useState<Record<string, string>>({});
+  const [initialQuantities, setInitialQuantities] = useState<Record<string, string>>({});
   const [requirements, setRequirements] = useState("");
+  const [decisionModal, setDecisionModal] = useState<"approve" | "reject" | "discuss" | null>(null);
+  const [declineReason, setDeclineReason] = useState("");
+  const [staleRevision, setStaleRevision] = useState(false);
 
   useEffect(() => {
     let active = true;
@@ -171,6 +175,7 @@ export function PublicDocument({ kind, token }: { kind: "quotation" | "invoice" 
           if (item.id) nextQty[item.id] = String(item.quantity);
         }
         setQuantities(nextQty);
+        setInitialQuantities(nextQty);
       })
       .catch((err) => active && setError(err instanceof Error ? err.message : "Unable to load document"))
       .finally(() => active && setLoading(false));
@@ -236,38 +241,94 @@ export function PublicDocument({ kind, token }: { kind: "quotation" | "invoice" 
     }
   }
 
-  async function decide(decision: "approve" | "reject" | "customize") {
+  async function decide(decision: "approve" | "reject" | "customize", messageOverride?: string) {
     setBusy(true);
     setError(null);
     setNotice(null);
+    setStaleRevision(false);
     try {
-      const response = await fetch(`/api/quotations/${token}/decision`, {
+      const changedItems =
+        decision === "customize" && quote?.allowCustomerEdits
+          ? Object.entries(quantities)
+              .filter(([id, qty]) => initialQuantities[id] !== qty)
+              .map(([id, quantity]) => ({ id, quantity }))
+          : [];
+
+      const payload: Record<string, unknown> = {
+        decision,
+        expectedRevisionNumber: quote?.revisionNumber,
+      };
+      if (decision === "reject") {
+        const reasonText = (messageOverride ?? "").trim();
+        if (reasonText) payload.requirements = reasonText;
+      } else if (decision === "customize") {
+        payload.requirements = (messageOverride ?? requirements).trim();
+        if (changedItems.length > 0) payload.items = changedItems;
+      }
+
+      const response = await fetch(`/api/${kind}s/${token}/decision`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          decision,
-          expectedRevisionNumber: quote?.revisionNumber,
-          customerRequirements: requirements,
-          items: Object.entries(quantities).map(([itemId, quantity]) => ({ itemId, quantity })),
-        }),
+        body: JSON.stringify(payload),
       });
-      const json = await response.json();
-      if (!response.ok) throw new Error(json.error || "Unable to update quotation");
-      setData((current) =>
-        current
+      const json = (await response.json().catch(() => ({}))) as {
+        ok?: boolean;
+        error?: string;
+        code?: string;
+        status?: string;
+        subtotal?: string;
+        taxAmount?: string;
+        totalAmount?: string;
+        revisionNumber?: number;
+        customerRequirements?: string | null;
+        items?: PublicLine[];
+        message?: string;
+      };
+      if (!response.ok) {
+        if (json.code === "STALE_REVISION") setStaleRevision(true);
+        throw new Error(json.error || "Unable to update quotation");
+      }
+
+      setData((current) => {
+        if (!current) return current;
+        const nextQuote = current.quotation
           ? {
-              ...current,
-              quotation: json.quotation ?? current.quotation,
-              items: json.items ?? current.items,
+              ...current.quotation,
+              status: json.status ?? current.quotation.status,
+              subtotal: json.subtotal ?? current.quotation.subtotal,
+              taxAmount: json.taxAmount ?? current.quotation.taxAmount,
+              totalAmount: json.totalAmount ?? current.quotation.totalAmount,
+              revisionNumber: json.revisionNumber ?? current.quotation.revisionNumber,
+              customerRequirements:
+                json.customerRequirements !== undefined
+                  ? json.customerRequirements
+                  : current.quotation.customerRequirements,
             }
-          : current,
-      );
+          : current.quotation;
+        return {
+          ...current,
+          quotation: nextQuote,
+          items: json.items ?? current.items,
+        };
+      });
+
+      if (json.items) {
+        const syncedQty: Record<string, string> = {};
+        for (const item of json.items) {
+          if (item.id) syncedQty[item.id] = String(item.quantity);
+        }
+        setQuantities(syncedQty);
+        setInitialQuantities(syncedQty);
+      }
+
+      setDecisionModal(null);
       setNotice(
-        decision === "approve"
-          ? "Thank you. Your quotation is approved."
-          : decision === "reject"
-            ? "Your response has been recorded."
-            : "Your requested adjustments have been saved and shared.",
+        json.message ||
+          (decision === "approve"
+            ? "Thank you. Your quotation is approved."
+            : decision === "reject"
+              ? "Your response has been recorded."
+              : "Your change request / message has been sent to Royal Treats."),
       );
     } catch (err) {
       setError(err instanceof Error ? err.message : "Unable to update quotation");
@@ -679,19 +740,9 @@ export function PublicDocument({ kind, token }: { kind: "quotation" | "invoice" 
           </section>
         ) : null}
 
-        {quote?.allowCustomerEdits && canRespond ? (
-          <label className="form-field" style={{ display: "block", marginTop: 20 }}>
-            <span className="field-label">Additional requirements or notes</span>
-            <textarea
-              className="textarea-field"
-              value={requirements}
-              onChange={(event) => setRequirements(event.target.value)}
-              placeholder="Tell us about any changes or special details…"
-            />
-          </label>
-        ) : quote?.customerRequirements ? (
+        {quote?.customerRequirements ? (
           <p className="portal-message">
-            <strong>Requirements received:</strong> {quote.customerRequirements}
+            <strong>Customer note / request:</strong> {quote.customerRequirements}
           </p>
         ) : null}
 
@@ -702,24 +753,39 @@ export function PublicDocument({ kind, token }: { kind: "quotation" | "invoice" 
         ) : null}
         {error ? (
           <div className="login-error" role="alert" style={{ marginTop: 12 }}>
-            {error}
+            <div>{error}</div>
+            {staleRevision ? (
+              <button
+                type="button"
+                className="button button-secondary button-small"
+                style={{ marginTop: 8 }}
+                onClick={() => window.location.reload()}
+              >
+                Refresh quotation
+              </button>
+            ) : null}
           </div>
         ) : null}
 
         <div className="portal-actions">
-          {isQuote && quote?.allowCustomerEdits && canRespond ? (
-            <button className="button button-secondary" onClick={() => decide("customize")} disabled={busy}>
-              {busy ? "Sending…" : "Send requested changes"}
-            </button>
-          ) : null}
           {canRespond ? (
-            <button className="button button-secondary" onClick={() => decide("reject")} disabled={busy}>
-              Decline
-            </button>
-          ) : null}
-          {canRespond ? (
-            <button className="button button-primary" onClick={() => decide("approve")} disabled={busy}>
+            <button type="button" className="button button-primary" onClick={() => setDecisionModal("approve")} disabled={busy}>
               <Icon name="check" size={14} /> Approve quotation
+            </button>
+          ) : null}
+          {canRespond ? (
+            <button type="button" className="button button-secondary" onClick={() => setDecisionModal("discuss")} disabled={busy}>
+              <Icon name="mail" size={14} /> Request a Change / Discuss
+            </button>
+          ) : null}
+          {isQuote && quote?.allowCustomerEdits && canRespond && Object.entries(quantities).some(([id, qty]) => initialQuantities[id] !== qty) ? (
+            <button type="button" className="button button-secondary" onClick={() => void decide("customize")} disabled={busy}>
+              {busy ? "Sending…" : "Save quantity updates"}
+            </button>
+          ) : null}
+          {canRespond ? (
+            <button type="button" className="button button-secondary" onClick={() => setDecisionModal("reject")} disabled={busy}>
+              Decline
             </button>
           ) : null}
           {payable ? (
@@ -810,6 +876,115 @@ export function PublicDocument({ kind, token }: { kind: "quotation" | "invoice" 
           {business.website || "https://royaltreats.in.net/"}
         </a>
       </p>
+
+      {decisionModal === "approve" && quote ? (
+        <div className="modal-backdrop" role="dialog" aria-modal="true" aria-label="Confirm quotation approval" onClick={(ev) => { if (ev.target === ev.currentTarget && !busy) setDecisionModal(null); }}>
+          <div className="modal-panel" style={{ maxWidth: 460 }}>
+            <div className="modal-header">
+              <div>
+                <h2 className="modal-title">Approve Quotation {quote.quotationNumber}?</h2>
+                <p className="modal-subtitle">Confirm approval of Revision #{quote.revisionNumber ?? 1}</p>
+              </div>
+              <button type="button" className="icon-button" aria-label="Close" disabled={busy} onClick={() => setDecisionModal(null)}>
+                <Icon name="close" size={15} />
+              </button>
+            </div>
+            <div className="modal-body">
+              <p style={{ fontSize: 13, color: "var(--ink)", lineHeight: 1.6, margin: 0 }}>
+                You are approving quotation <strong>{quote.quotationNumber}</strong> for a total of{" "}
+                <strong>{formatCurrency(quote.totalAmount)}</strong> as presented. Royal Treats will proceed with confirming your booking.
+              </p>
+            </div>
+            <div className="modal-footer">
+              <button type="button" className="button button-secondary" disabled={busy} onClick={() => setDecisionModal(null)}>
+                Cancel
+              </button>
+              <button type="button" className="button button-primary" disabled={busy} onClick={() => void decide("approve")}>
+                <Icon name="check" size={14} /> {busy ? "Approving…" : "Confirm approval"}
+              </button>
+            </div>
+          </div>
+        </div>
+      ) : null}
+
+      {decisionModal === "discuss" && quote ? (
+        <div className="modal-backdrop" role="dialog" aria-modal="true" aria-label="Request a change or discuss quotation" onClick={(ev) => { if (ev.target === ev.currentTarget && !busy) setDecisionModal(null); }}>
+          <div className="modal-panel" style={{ maxWidth: 500 }}>
+            <div className="modal-header">
+              <div>
+                <h2 className="modal-title">Request a Change / Discuss</h2>
+                <p className="modal-subtitle">Send a note to Royal Treats about {quote.quotationNumber}</p>
+              </div>
+              <button type="button" className="icon-button" aria-label="Close" disabled={busy} onClick={() => setDecisionModal(null)}>
+                <Icon name="close" size={15} />
+              </button>
+            </div>
+            <div className="modal-body">
+              <label className="form-field">
+                <span className="field-label">Your message or requested change *</span>
+                <textarea
+                  className="textarea-field"
+                  value={requirements}
+                  onChange={(e) => setRequirements(e.target.value)}
+                  placeholder="Mention a counter, flavour, guest count adjustment, or question…"
+                  style={{ minHeight: 100 }}
+                />
+              </label>
+              <p className="field-help" style={{ marginTop: 6 }}>
+                This sends your message to Royal Treats without changing the current quotation prices. Our team can revise and resend if needed.
+              </p>
+            </div>
+            <div className="modal-footer">
+              <button type="button" className="button button-secondary" disabled={busy} onClick={() => setDecisionModal(null)}>
+                Cancel
+              </button>
+              <button
+                type="button"
+                className="button button-primary"
+                disabled={busy || !requirements.trim()}
+                onClick={() => void decide("customize", requirements)}
+              >
+                {busy ? "Sending…" : "Send message"}
+              </button>
+            </div>
+          </div>
+        </div>
+      ) : null}
+
+      {decisionModal === "reject" && quote ? (
+        <div className="modal-backdrop" role="dialog" aria-modal="true" aria-label="Decline quotation" onClick={(ev) => { if (ev.target === ev.currentTarget && !busy) setDecisionModal(null); }}>
+          <div className="modal-panel" style={{ maxWidth: 460 }}>
+            <div className="modal-header">
+              <div>
+                <h2 className="modal-title">Decline Quotation {quote.quotationNumber}?</h2>
+                <p className="modal-subtitle">Let us know if you&apos;d like to share a reason (optional)</p>
+              </div>
+              <button type="button" className="icon-button" aria-label="Close" disabled={busy} onClick={() => setDecisionModal(null)}>
+                <Icon name="close" size={15} />
+              </button>
+            </div>
+            <div className="modal-body">
+              <label className="form-field">
+                <span className="field-label">Reason (optional)</span>
+                <textarea
+                  className="textarea-field"
+                  value={declineReason}
+                  onChange={(e) => setDeclineReason(e.target.value)}
+                  placeholder="Optional feedback for Royal Treats…"
+                />
+              </label>
+            </div>
+            <div className="modal-footer">
+              <button type="button" className="button button-secondary" disabled={busy} onClick={() => setDecisionModal(null)}>
+                Cancel
+              </button>
+              <button type="button" className="button button-danger" disabled={busy} onClick={() => void decide("reject", declineReason)}>
+                {busy ? "Submitting…" : "Confirm decline"}
+              </button>
+            </div>
+          </div>
+        </div>
+      ) : null}
     </main>
   );
 }

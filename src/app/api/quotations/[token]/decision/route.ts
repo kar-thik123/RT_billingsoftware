@@ -25,7 +25,12 @@ export async function POST(request: Request, { params }: RouteContext) {
     return NextResponse.json({ error: "Choose approve, reject, or request an update" }, { status: 400 });
   }
   const tokenHash = hashToken(token);
-  const requirements = typeof body?.requirements === "string" ? body.requirements.trim().slice(0, 4000) : "";
+  const rawRequirements = typeof body?.requirements === "string"
+    ? body.requirements
+    : typeof body?.customerRequirements === "string"
+      ? body.customerRequirements
+      : "";
+  const requirements = rawRequirements.trim().slice(0, 4000);
   const requestedItems = Array.isArray(body?.items) ? body.items as Array<Record<string, unknown>> : [];
 
   // "approve" cannot be combined with item modifications — customer must submit "customize" first
@@ -34,6 +39,12 @@ export async function POST(request: Request, { params }: RouteContext) {
       error: "Please submit your requested item changes first before approving the quotation.",
       code: "CUSTOMIZE_REQUIRED",
     }, { status: 409 });
+  }
+
+  if (decision === "customize" && requestedItems.length === 0 && requirements.length === 0) {
+    return NextResponse.json({
+      error: "Please enter a message or requested change before submitting.",
+    }, { status: 400 });
   }
 
   // For "approve": require expectedRevisionNumber to guard against stale approvals
@@ -114,9 +125,10 @@ export async function POST(request: Request, { params }: RouteContext) {
         taxRateMilliPercent,
       });
 
+      const hasItemChanges = decision === "customize" && requestedItems.length > 0;
       const nextRevisionNumber = quotation.revisionNumber + 1;
       const nextStatus = decision === "approve" ? "approved" : decision === "reject" ? "rejected" : "sent";
-      const updatedRevisionNumber = decision === "customize" ? nextRevisionNumber : quotation.revisionNumber;
+      const updatedRevisionNumber = hasItemChanges ? nextRevisionNumber : quotation.revisionNumber;
 
       const [updated] = await tx.update(quotations).set({
         status: nextStatus,
@@ -128,10 +140,9 @@ export async function POST(request: Request, { params }: RouteContext) {
         updatedAt: new Date(),
       }).where(eq(quotations.id, quotation.id)).returning();
 
-      // Only insert a new quotation_revisions row when customization creates a new revision.
-      // Approve/reject record the decision on the current revision via quotations.status,
-      // public_access_logs, and activity_logs without colliding on (quotation_id, revision_number).
-      if (decision === "customize") {
+      // Only insert a new quotation_revisions row when item-level customization creates a new revision.
+      // Discussion/change-request messages without item edits keep items, prices, totals, and revisionNumber intact.
+      if (hasItemChanges) {
         await tx.insert(quotationRevisions).values({
           quotationId: quotation.id,
           revisionNumber: nextRevisionNumber,
@@ -162,7 +173,7 @@ export async function POST(request: Request, { params }: RouteContext) {
           ...(requirements ? { requirements } : {}),
         },
       });
-      return { updated, stale: false };
+      return { updated, items: hasItemChanges ? items : undefined, stale: false };
     });
 
     if (result.stale) {
@@ -177,13 +188,17 @@ export async function POST(request: Request, { params }: RouteContext) {
     return NextResponse.json({
       ok: true,
       status: updated.status,
+      subtotal: updated.subtotal,
+      taxAmount: updated.taxAmount,
       totalAmount: updated.totalAmount,
       revisionNumber: updated.revisionNumber,
+      customerRequirements: updated.customerRequirements,
+      ...(result.items ? { items: result.items } : {}),
       message: decision === "approve"
         ? "Your quotation is approved. Thank you!"
         : decision === "reject"
         ? "Your response has been recorded."
-        : "Your requirements have been sent to Royal Treats.",
+        : "Your change request / message has been sent to Royal Treats.",
     });
   } catch (error) {
     return NextResponse.json({ error: error instanceof Error ? error.message : "Unable to record your response" }, { status: 400 });

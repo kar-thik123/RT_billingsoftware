@@ -1,6 +1,7 @@
 "use client";
 
 import { formatCurrency } from "@/lib/format";
+import { formatCustomerItemTitle } from "@/lib/quotation-display";
 
 export type DocumentItemRow = {
   id?: string;
@@ -18,12 +19,6 @@ export type DocumentItemRow = {
 
 function optionSummary(config: Record<string, unknown>) {
   const parts: string[] = [];
-  for (const key of ["variant", "brand", "flavour"]) {
-    const val = config[key];
-    if (val && typeof val === "object" && "name" in val && typeof val.name === "string") {
-      parts.push(`${key}: ${val.name}`);
-    }
-  }
   if (Array.isArray(config.selectedOptions) && config.selectedOptions.length) {
     parts.push(
       config.selectedOptions
@@ -76,7 +71,7 @@ export function DocumentItems({
               return (
                 <tr key={line.id ?? index}>
                   <td>
-                    <span className="primary-cell">{line.productName}</span>
+                    <span className="primary-cell">{formatCustomerItemTitle(line.productName, line.configuration)}</span>
                     {line.isComplimentary ? (
                       <span className="status-pill status-approved" style={{ marginLeft: 6 }}>
                         Complimentary
@@ -133,7 +128,7 @@ export function DocumentItems({
           return (
             <div key={line.id ?? index} className="rt-item-card">
               <div className="rt-item-card__head">
-                <strong className="rt-item-card__title">{line.productName}</strong>
+                <strong className="rt-item-card__title">{formatCustomerItemTitle(line.productName, line.configuration)}</strong>
                 {line.isComplimentary ? <span className="status-pill status-approved">Complimentary</span> : null}
               </div>
               {descParts ? <p className="rt-item-card__desc">{descParts}</p> : null}

@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { BrandMark } from "@/components/brand-mark";
 import { Icon } from "@/components/icons";
 import { formatCurrency, formatDate } from "@/lib/format";
+import { formatCustomerItemTitle } from "@/lib/quotation-display";
 import { downloadPdfFromUrl, sharePdfFile } from "@/lib/share";
 import { TRANSPORT_CATEGORY_LABELS, TRANSPORT_EXPENSE_FIELDS, type TransportCategory } from "@/lib/transport";
 
@@ -20,6 +21,7 @@ type PreviewLine = {
   categoryName: string;
   productName: string;
   productDescription?: string | null;
+  configuration?: Record<string, unknown> | null;
   quantity: string;
   unitPrice: string;
   lineTotal: string;
@@ -64,6 +66,7 @@ type PreviewPayload = {
     totalAmount: string;
     notes?: string | null;
     terms?: string | null;
+    customerRequirements?: string | null;
   };
   invoice?: {
     invoiceNumber: string;
@@ -102,6 +105,7 @@ type PreviewPayload = {
     balanceAmount: string;
     notes?: string | null;
     terms?: string | null;
+    customerRequirements?: string | null;
   };
   receipt?: {
     receiptNumber: string;
@@ -346,7 +350,7 @@ export function DocumentPreviewModal({
                   <div className="portal-item-row" key={item.id}>
                     <div>
                       <div className="primary-cell">
-                        {item.productName}{" "}
+                        {formatCustomerItemTitle(item.productName, item.configuration)}{" "}
                         {item.isComplimentary ? <span className="status-pill status-approved" style={{ marginLeft: 4 }}>Complimentary</span> : null}
                       </div>
                       <div className="muted-cell">{item.categoryName}{item.productDescription ? ` · ${item.productDescription}` : ""}</div>
@@ -393,6 +397,9 @@ export function DocumentPreviewModal({
                 ) : null}
               </div>
 
+              {data?.quotation?.customerRequirements ? (
+                <p className="portal-message"><strong>Customer note / request:</strong> {data.quotation.customerRequirements}</p>
+              ) : null}
               {doc.notes ? <p className="portal-message"><strong>Notes:</strong> {doc.notes}</p> : null}
               {doc.terms ? <p className="portal-message"><strong>Terms:</strong> {doc.terms}</p> : null}
             </div>

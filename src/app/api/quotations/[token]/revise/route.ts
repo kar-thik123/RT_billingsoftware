@@ -23,6 +23,7 @@ import {
   calculateQuotationTotalsPaise,
   priceLineFromConfiguration,
 } from "@/lib/pricing";
+import { sanitizeCustomerProductName, sanitizeItemDescriptionForFlavour } from "@/lib/quotation-display";
 import { normalizeTransportPayload } from "@/lib/transport";
 import {
   formatPaiseToDecimal,
@@ -319,9 +320,20 @@ export async function POST(request: Request, { params }: RouteContext) {
           if (brand) configuration.brand = { id: brand.id, name: brand.name, priceModifier: brand.priceModifier };
         }
         const flavourId = asText(input.flavourId);
+        let selectedFlavourName: string | null = null;
+        let allProductFlavourNames: string[] = [];
         if (flavourId) {
-          const [flavour] = await tx.select().from(productFlavours).where(and(eq(productFlavours.id, flavourId), eq(productFlavours.productId, product.id))).limit(1);
-          if (flavour) configuration.flavour = { id: flavour.id, name: flavour.name, priceModifier: flavour.priceModifier };
+          const productFlavourRows = await tx.select({
+            id: productFlavours.id,
+            name: productFlavours.name,
+            priceModifier: productFlavours.priceModifier,
+          }).from(productFlavours).where(eq(productFlavours.productId, product.id));
+          allProductFlavourNames = productFlavourRows.map((f) => f.name);
+          const flavour = productFlavourRows.find((f) => f.id === flavourId);
+          if (flavour) {
+            selectedFlavourName = flavour.name;
+            configuration.flavour = { id: flavour.id, name: flavour.name, priceModifier: flavour.priceModifier };
+          }
         }
         const ingredientIds = Array.isArray(input.ingredientIds) ? input.ingredientIds.filter((id): id is string => typeof id === "string") : [];
         if (ingredientIds.length) {
@@ -336,11 +348,19 @@ export async function POST(request: Request, { params }: RouteContext) {
           isComplimentary,
         });
 
+        const priceOverrideReason = overrideUnitPrice !== undefined ? asText(input.priceOverrideReason) || null : null;
+        const cleanProductName = sanitizeCustomerProductName(product.name, updatedConfiguration, priceOverrideReason);
+        const cleanDescription = sanitizeItemDescriptionForFlavour({
+          description: product.description,
+          selectedFlavourName,
+          allProductFlavourNames,
+        });
+
         lineSnapshots.push({
           productId: product.id,
           categoryName: productRow.categoryName,
-          productName: product.name,
-          productDescription: product.description,
+          productName: cleanProductName,
+          productDescription: cleanDescription,
           configuration: updatedConfiguration,
           pricingMode: effectivePricingMode,
           quantityHundredths,
@@ -349,7 +369,7 @@ export async function POST(request: Request, { params }: RouteContext) {
           isComplimentary,
           complimentaryReason: isComplimentary ? asText(input.complimentaryReason) || null : null,
           notionalValuePaise,
-          priceOverrideReason: overrideUnitPrice !== undefined ? asText(input.priceOverrideReason) || null : null,
+          priceOverrideReason,
           packageIncludedQty: pricingSnapshot.packageIncludedQty ?? null,
           overageUnitPrice: pricingSnapshot.overageUnitPrice ?? null,
           allowCustomerCustomize: product.allowCustomerCustomize,

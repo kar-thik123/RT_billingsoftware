@@ -1,4 +1,5 @@
 import PDFDocument from "pdfkit";
+import { formatCustomerItemTitle } from "@/lib/quotation-display";
 import { TRANSPORT_CATEGORY_LABELS, TRANSPORT_EXPENSE_FIELDS, type TransportCategory } from "@/lib/transport";
 
 export type InvoicePdfItem = {
@@ -85,15 +86,6 @@ function asStr(val: unknown): string {
 function describeConfig(config: Record<string, unknown> | null | undefined): string {
   if (!config || typeof config !== "object") return "";
   const parts: string[] = [];
-  if (config.variant && typeof config.variant === "object" && "name" in config.variant) {
-    parts.push(`Variant: ${String(config.variant.name)}`);
-  }
-  if (config.brand && typeof config.brand === "object" && "name" in config.brand) {
-    parts.push(`Brand: ${String(config.brand.name)}`);
-  }
-  if (config.flavour && typeof config.flavour === "object" && "name" in config.flavour) {
-    parts.push(`Flavour: ${String(config.flavour.name)}`);
-  }
   if (Array.isArray(config.selectedOptions) && config.selectedOptions.length > 0) {
     const names = config.selectedOptions
       .map((o) => (o && typeof o === "object" && "name" in o ? String(o.name) : ""))
@@ -388,9 +380,10 @@ export function renderInvoicePdf(data: InvoicePdfData): Promise<Buffer> {
     data.items.forEach((item, index) => {
       const cfgText = describeConfig(item.configuration);
       const descText = [item.productDescription, cfgText].filter(Boolean).join("\n");
+      const displayProductName = formatCustomerItemTitle(item.productName, item.configuration);
       const titleLabel = item.isComplimentary
-        ? `${index + 1}. ${item.productName} (${item.categoryName}) [Complimentary]`
-        : `${index + 1}. ${item.productName} (${item.categoryName})`;
+        ? `${index + 1}. ${displayProductName} (${item.categoryName}) [Complimentary]`
+        : `${index + 1}. ${displayProductName} (${item.categoryName})`;
 
       pdf.font("Helvetica-Bold").fontSize(9.2);
       const titleH = pdf.heightOfString(titleLabel, { width: descTextW });

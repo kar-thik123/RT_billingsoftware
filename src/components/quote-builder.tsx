@@ -608,26 +608,41 @@ export function QuoteBuilder({
 
                 {product ? (
                   <>
-                    <details style={{ marginTop: 9 }} open={Boolean(item.overrideUnitPrice || effectiveMode === "bulk_package" || effectiveMode === "custom")}>
-                      <summary style={{ color: "#77685d", cursor: "pointer", fontSize: 12, fontWeight: 600 }}>
-                        Adjust pricing method / custom rate <span style={{ color: "#8c7758", fontWeight: 400 }}>({PRICING_MODE_LABELS.find((m) => m.value === effectiveMode)?.label ?? effectiveMode})</span>
-                      </summary>
-                      <div className="form-grid" style={{ marginTop: 8 }}>
-                        <label className="form-field"><span className="field-label">Pricing method</span><select className="select-field" value={effectiveMode} onChange={(e) => updateItem(item.key, { pricingMode: e.target.value })}>
+                    <div className="form-grid" style={{ marginTop: 10 }}>
+                      <label className="form-field">
+                        <span className="field-label">Pricing method</span>
+                        <select className="select-field" value={effectiveMode} onChange={(e) => updateItem(item.key, { pricingMode: e.target.value })}>
                           {PRICING_MODE_LABELS.map((m) => <option key={m.value} value={m.value}>{m.label}</option>)}
-                        </select></label>
-                        <label className="form-field"><span className="field-label">Custom rate (INR, optional)</span><input className="field" type="number" min="0" step="0.01" value={item.overrideUnitPrice} placeholder={`Catalog: ${tierRateForDisplay(product)}`} onChange={(e) => updateItem(item.key, { overrideUnitPrice: e.target.value })} /></label>
+                        </select>
+                      </label>
+                      <label className="form-field">
+                        <span className="field-label">
+                          Applied rate (INR){" "}
+                          <span style={{ color: "#8c7758", fontWeight: 400 }}>
+                            · Ref: {formatCurrency(tierRateForDisplay(product))}/{product.unitLabel}
+                          </span>
+                        </span>
+                        <input
+                          className="field"
+                          type="number"
+                          min="0"
+                          step="0.01"
+                          value={item.overrideUnitPrice}
+                          placeholder={`Default ${tierRateForDisplay(product)}`}
+                          onChange={(e) => updateItem(item.key, { overrideUnitPrice: e.target.value })}
+                          style={{ fontWeight: item.overrideUnitPrice ? 700 : 400 }}
+                        />
+                      </label>
+                    </div>
+                    {effectiveMode === "bulk_package" ? (
+                      <div style={{ marginTop: 9 }}>
+                        <div className="form-grid">
+                          <label className="form-field"><span className="field-label">Included quantity in package</span><input className="field" type="number" min="0.01" step="0.01" value={item.packageIncludedQty} placeholder="e.g. 500" onChange={(e) => updateItem(item.key, { packageIncludedQty: e.target.value })} /></label>
+                          <label className="form-field"><span className="field-label">Extra unit rate (INR)</span><input className="field" type="number" min="0" step="0.01" value={item.overageUnitPrice} placeholder="e.g. 18" onChange={(e) => updateItem(item.key, { overageUnitPrice: e.target.value })} /></label>
+                        </div>
+                        <p className="field-help" style={{ marginTop: 6 }}>Bulk package charges a flat package fee up to Included Qty. For rate × quantity (e.g. 700 × 20), choose &ldquo;Quantity based&rdquo;.</p>
                       </div>
-                      {effectiveMode === "bulk_package" ? (
-                        <>
-                          <div className="form-grid" style={{ marginTop: 9 }}>
-                            <label className="form-field"><span className="field-label">Included quantity in package</span><input className="field" type="number" min="0.01" step="0.01" value={item.packageIncludedQty} placeholder="e.g. 500" onChange={(e) => updateItem(item.key, { packageIncludedQty: e.target.value })} /></label>
-                            <label className="form-field"><span className="field-label">Extra unit rate (INR)</span><input className="field" type="number" min="0" step="0.01" value={item.overageUnitPrice} placeholder="e.g. 18" onChange={(e) => updateItem(item.key, { overageUnitPrice: e.target.value })} /></label>
-                          </div>
-                          <p className="field-help" style={{ marginTop: 6 }}>Bulk package charges a flat package fee up to Included Qty. For rate × quantity (e.g. 710 × 21), choose &ldquo;Quantity based&rdquo;.</p>
-                        </>
-                      ) : null}
-                    </details>
+                    ) : null}
 
                     {product.optionGroups?.length ? (
                       <div style={{ display: "grid", gap: 9, marginTop: 10 }}>
