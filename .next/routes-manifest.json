@@ -55,6 +55,22 @@
       "namedRegex": "^/api/events/(?<nxtPid>[^/]+?)(?:/)?$"
     },
     {
+      "page": "/api/invoices/id/[id]/pdf",
+      "regex": "^/api/invoices/id/([^/]+?)/pdf(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/api/invoices/id/(?<nxtPid>[^/]+?)/pdf(?:/)?$"
+    },
+    {
+      "page": "/api/invoices/id/[id]/preview",
+      "regex": "^/api/invoices/id/([^/]+?)/preview(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/api/invoices/id/(?<nxtPid>[^/]+?)/preview(?:/)?$"
+    },
+    {
       "page": "/api/invoices/[token]",
       "regex": "^/api/invoices/([^/]+?)(?:/)?$",
       "routeKeys": {
@@ -77,6 +93,46 @@
         "nxtPtoken": "nxtPtoken"
       },
       "namedRegex": "^/api/invoices/(?<nxtPtoken>[^/]+?)/share(?:/)?$"
+    },
+    {
+      "page": "/api/payments/id/[id]/pdf",
+      "regex": "^/api/payments/id/([^/]+?)/pdf(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/api/payments/id/(?<nxtPid>[^/]+?)/pdf(?:/)?$"
+    },
+    {
+      "page": "/api/payments/id/[id]/preview",
+      "regex": "^/api/payments/id/([^/]+?)/preview(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/api/payments/id/(?<nxtPid>[^/]+?)/preview(?:/)?$"
+    },
+    {
+      "page": "/api/payments/id/[id]/share",
+      "regex": "^/api/payments/id/([^/]+?)/share(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/api/payments/id/(?<nxtPid>[^/]+?)/share(?:/)?$"
+    },
+    {
+      "page": "/api/quotations/id/[id]/pdf",
+      "regex": "^/api/quotations/id/([^/]+?)/pdf(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/api/quotations/id/(?<nxtPid>[^/]+?)/pdf(?:/)?$"
+    },
+    {
+      "page": "/api/quotations/id/[id]/preview",
+      "regex": "^/api/quotations/id/([^/]+?)/preview(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/api/quotations/id/(?<nxtPid>[^/]+?)/preview(?:/)?$"
     },
     {
       "page": "/api/quotations/[token]",
@@ -287,6 +343,18 @@
       "namedRegex": "^/api/payments(?:/)?$"
     },
     {
+      "page": "/api/price-list/pdf",
+      "regex": "^/api/price\\-list/pdf(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/price\\-list/pdf(?:/)?$"
+    },
+    {
+      "page": "/api/price-list/save",
+      "regex": "^/api/price\\-list/save(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/price\\-list/save(?:/)?$"
+    },
+    {
       "page": "/api/quotations",
       "regex": "^/api/quotations(?:/)?$",
       "routeKeys": {},
@@ -321,6 +389,12 @@
       "regex": "^/login(?:/)?$",
       "routeKeys": {},
       "namedRegex": "^/login(?:/)?$"
+    },
+    {
+      "page": "/manifest.webmanifest",
+      "regex": "^/manifest\\.webmanifest(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/manifest\\.webmanifest(?:/)?$"
     }
   ],
   "dataRoutes": [],

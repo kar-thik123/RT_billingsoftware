@@ -4,12 +4,13 @@ import { useCallback, useEffect, useMemo, useState, type FormEvent, type ReactNo
 import { useRouter } from "next/navigation";
 import { DocumentPreviewModal, type PreviewTarget } from "@/components/document-preview-modal";
 import { Icon, type IconName } from "@/components/icons";
+import { PriceListEditor } from "@/components/price-list-editor";
 import { QuoteBuilder, type QuoteCustomer, type QuoteEvent, type QuoteInitialDraft, type QuoteProduct } from "@/components/quote-builder";
 import { formatCurrency, formatDate, initials } from "@/lib/format";
 import { MAX_NUMERIC_12_2_PAISE, formatInrFromPaise, parsePaise } from "@/lib/money";
 import { buildWhatsAppShareUrl, copyTextToClipboard, downloadPdfFromUrl, shareDocumentLink, sharePdfFile } from "@/lib/share";
 
-export type AdminSectionKey = "dashboard" | "quotations" | "customers" | "events" | "catalog" | "invoices" | "payments" | "reports" | "team" | "settings";
+export type AdminSectionKey = "dashboard" | "quotations" | "customers" | "events" | "catalog" | "price-list" | "invoices" | "payments" | "reports" | "team" | "settings";
 type UserRole = "administrator" | "staff";
 type ApiOption = { id: string; name: string; priceModifier?: string; price?: string; isAvailable?: boolean };
 type CustomerRow = {
@@ -115,6 +116,7 @@ const sectionMeta: Record<AdminSectionKey, { eyebrow: string; title: string; sub
   customers: { eyebrow: "PEOPLE & CELEBRATIONS", title: "Customers", subtitle: "Manage reusable customer contacts and view all their celebrations.", icon: "users" },
   events: { eyebrow: "CELEBRATIONS & VENUES", title: "Events", subtitle: "Track every birthday, wedding and corporate event independently.", icon: "calendar" },
   catalog: { eyebrow: "YOUR TREATS MENU", title: "Service catalog", subtitle: "Manage counters, products, options and the prices behind them.", icon: "box" },
+  "price-list": { eyebrow: "CATALOGUE & BROCHURE STUDIO", title: "Price List Editor", subtitle: "Edit Client or Caterer rates, customize terms, and export branded PDFs.", icon: "receipt" },
   invoices: { eyebrow: "BILLING & DOCUMENTS", title: "Invoices", subtitle: "Turn approved quotations into clear, shareable bills.", icon: "receipt" },
   payments: { eyebrow: "PAYMENTS & RECEIPTS", title: "Payments", subtitle: "Record advances and keep every outstanding balance visible.", icon: "wallet" },
   reports: { eyebrow: "BUSINESS PERFORMANCE", title: "Reports", subtitle: "Explore sales and revenue from the records in your workspace.", icon: "chart" },
@@ -1022,6 +1024,7 @@ export function AdminSection({ section, role }: { section: AdminSectionKey; role
     case "customers": content = renderCustomers(); break;
     case "events": content = renderEvents(); break;
     case "catalog": content = renderCatalog(); break;
+    case "price-list": return <PriceListEditor role={role} />;
     case "quotations": content = renderQuotations(); break;
     case "invoices": content = renderInvoices(); break;
     case "payments": content = renderPayments(); break;

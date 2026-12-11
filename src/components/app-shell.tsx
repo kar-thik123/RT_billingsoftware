@@ -14,6 +14,7 @@ const primaryLinks: { href: string; label: string; icon: IconName }[] = [
   { href: "/customers", label: "Customers", icon: "users" },
   { href: "/events", label: "Events", icon: "calendar" },
   { href: "/catalog", label: "Service catalog", icon: "box" },
+  { href: "/price-list", label: "Price List Editor", icon: "receipt" },
   { href: "/invoices", label: "Invoices", icon: "receipt" },
   { href: "/payments", label: "Payments", icon: "wallet" },
 ];
@@ -23,7 +24,7 @@ const managementLinks: { href: string; label: string; icon: IconName }[] = [
   { href: "/settings", label: "Business settings", icon: "settings" },
 ];
 const routeNames: Record<string, string> = {
-  dashboard: "Overview", quotations: "Quotations", customers: "Customers", events: "Events", catalog: "Service catalog",
+  dashboard: "Overview", quotations: "Quotations", customers: "Customers", events: "Events", catalog: "Service catalog", "price-list": "Price List Editor",
   invoices: "Invoices", payments: "Payments", reports: "Reports", team: "Team & access", settings: "Business settings",
 };
 

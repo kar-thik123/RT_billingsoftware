@@ -1,3 +1,0 @@
-{
-  "/api/invoices/[token]/share/route": "app/api/invoices/[token]/share/route.js"
-}

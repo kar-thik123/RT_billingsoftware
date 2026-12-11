@@ -1,3 +1,0 @@
-{
-  "/api/quotations/[token]/route": "app/api/quotations/[token]/route.js"
-}

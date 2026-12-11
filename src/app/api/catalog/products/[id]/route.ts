@@ -63,6 +63,7 @@ export async function PATCH(request: Request, { params }: RouteContext) {
   if (!body) return NextResponse.json({ error: "Invalid request body" }, { status: 400 });
 
   const values: Partial<typeof products.$inferInsert> = { updatedAt: new Date() };
+  if (typeof body.categoryId === "string" && body.categoryId.trim()) values.categoryId = body.categoryId.trim();
   if (typeof body.name === "string") {
     const name = body.name.trim();
     if (name.length < 2 || name.length > 180) return NextResponse.json({ error: "Product name must be at least 2 characters" }, { status: 400 });

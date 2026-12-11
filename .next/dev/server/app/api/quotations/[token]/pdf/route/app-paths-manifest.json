@@ -1,3 +1,0 @@
-{
-  "/api/quotations/[token]/pdf/route": "app/api/quotations/[token]/pdf/route.js"
-}

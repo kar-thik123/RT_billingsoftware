@@ -15,13 +15,14 @@ export async function PATCH(request: Request, { params }: RouteContext) {
   if (forbidden) return forbidden;
   const { id } = await params;
   const body = (await request.json().catch(() => null)) as Record<string, unknown> | null;
-  const values: { name?: string; description?: string | null; isActive?: boolean; updatedAt: Date } = { updatedAt: new Date() };
+  const values: { name?: string; description?: string | null; displayOrder?: number; isActive?: boolean; updatedAt: Date } = { updatedAt: new Date() };
   if (typeof body?.name === "string") {
     const name = body.name.trim();
     if (name.length < 2 || name.length > 120) return NextResponse.json({ error: "Category name must be at least 2 characters" }, { status: 400 });
     values.name = name;
   }
   if (typeof body?.description === "string") values.description = body.description.trim() || null;
+  if (typeof body?.displayOrder === "number" && Number.isInteger(body.displayOrder)) values.displayOrder = body.displayOrder;
   if (typeof body?.isActive === "boolean") values.isActive = body.isActive;
   const [category] = await db.update(counterCategories).set(values).where(and(eq(counterCategories.id, id), isNull(counterCategories.deletedAt))).returning();
   if (!category) return NextResponse.json({ error: "Category not found" }, { status: 404 });
