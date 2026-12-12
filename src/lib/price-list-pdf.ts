@@ -35,14 +35,13 @@ export type PriceListPdfData = {
 
 const PALETTE = {
   burgundy: "#550F1E",
-  burgundyDark: "#3F0915",
   ivory: "#FAF1DF",
   ivorySoft: "#FDF9F0",
   gold: "#C89D4C",
   goldBorder: "#DFC388",
   ink: "#2A181B",
   muted: "#6B5549",
-  line: "#EAD8B8",
+  line: "#E5D3B3",
 };
 
 function asStr(val: unknown): string {
@@ -95,7 +94,7 @@ export function renderPriceListPdf(data: PriceListPdfData): Promise<Buffer> {
 
     const left = 36;
     const right = pdf.page.width - 36;
-    const width = right - left;
+    const width = right - left; // 523.28pt on A4
     const pageBottomLimit = pdf.page.height - 54;
 
     const biz = data.business ?? {};
@@ -107,74 +106,78 @@ export function renderPriceListPdf(data: PriceListPdfData): Promise<Buffer> {
     const bizWebsite = asStr(biz.website) || "https://royaltreats.in.net/";
     const bizAddress = asStr(biz.address) || "Kanuvai, Coimbatore - 641108";
 
-    // Top Royal Treats accent bars
-    pdf.rect(left, 28, width, 6).fill(PALETTE.burgundy);
-    pdf.rect(left, 34, width, 2).fill(PALETTE.gold);
+    // Top accent bar
+    pdf.rect(left, 26, width, 5).fill(PALETTE.burgundy);
+    pdf.rect(left, 31, width, 2).fill(PALETTE.gold);
 
     // Header Hero Card
-    const headerTop = 36;
-    const headerHeight = 96;
+    const headerTop = 33;
+    const headerHeight = 84;
     pdf.rect(left, headerTop, width, headerHeight).fill(PALETTE.ivory);
     pdf.rect(left, headerTop, width, headerHeight).strokeColor(PALETTE.goldBorder).lineWidth(0.9).stroke();
 
-    const panelW = 190;
+    const panelW = 192;
     pdf.rect(right - panelW, headerTop, panelW, headerHeight).fill(PALETTE.burgundy);
     pdf.rect(right - panelW, headerTop, 2.5, headerHeight).fill(PALETTE.gold);
 
-    drawRoyalEmblem(pdf, left + 14, headerTop + 12);
+    drawRoyalEmblem(pdf, left + 14, headerTop + 14);
     pdf
       .fillColor(PALETTE.burgundy)
       .font("Times-Bold")
       .fontSize(24)
-      .text(bizName, left + 54, headerTop + 12, { width: width - panelW - 70 });
+      .text(bizName, left + 54, headerTop + 12, { width: width - panelW - 68 });
     pdf
       .fillColor(PALETTE.muted)
       .font("Helvetica-Bold")
       .fontSize(7.5)
-      .text("PARTY & EVENT TREATS", left + 55, headerTop + 39, { characterSpacing: 1.8 });
+      .text("PARTY & EVENT TREATS", left + 55, headerTop + 40, { characterSpacing: 1.8 });
     pdf
       .fillColor(PALETTE.ink)
       .font("Times-Italic")
       .fontSize(10.5)
-      .text(bizSlogan, left + 14, headerTop + 54);
-    pdf
-      .fillColor(PALETTE.muted)
-      .font("Helvetica")
-      .fontSize(8)
-      .text(`${bizAddress}  |  ${bizEmail}`, left + 14, headerTop + 70, { width: width - panelW - 26 })
-      .text(`Ph: ${bizPhones}  |  ${bizWebsite}`, left + 14, headerTop + 81, { width: width - panelW - 26 });
+      .text(bizSlogan, left + 14, headerTop + 56);
 
-    // Right Burgundy Panel: Price List Title, Rate Tier, Proprietor
     pdf
       .fillColor(PALETTE.gold)
       .font("Helvetica-Bold")
-      .fontSize(8.5)
-      .text(data.rateType === "caterer" ? "CATERER PRICE LIST" : "CLIENT PRICE LIST", right - panelW + 12, headerTop + 12, {
+      .fontSize(8)
+      .text(data.rateType === "caterer" ? "CATERER PRICE LIST" : "CLIENT PRICE LIST", right - panelW + 12, headerTop + 11, {
         width: panelW - 24,
         align: "right",
-        characterSpacing: 1.4,
+        characterSpacing: 1.3,
       });
     pdf
       .fillColor("#FFFFFF")
       .font("Times-Bold")
-      .fontSize(12.5)
-      .text(titleText, right - panelW + 12, headerTop + 26, {
+      .fontSize(12)
+      .text(titleText, right - panelW + 12, headerTop + 25, {
         width: panelW - 24,
         align: "right",
-        height: 36,
+        height: 34,
       });
     pdf
       .fillColor("#F2D492")
       .font("Times-Bold")
       .fontSize(8.5)
-      .text(`Proprietor: ${bizProprietor}`, right - panelW + 12, headerTop + 72, {
+      .text(`Proprietor: ${bizProprietor}`, right - panelW + 12, headerTop + 64, {
         width: panelW - 24,
         align: "right",
       });
 
-    let y = headerTop + headerHeight + 14;
+    // Centered contact strip matching reference PDF
+    let y = headerTop + headerHeight + 8;
+    pdf
+      .fillColor(PALETTE.muted)
+      .font("Helvetica")
+      .fontSize(7.8)
+      .text(`Proprietor: ${bizProprietor}  |  Phone: ${bizPhones}`, left, y, { width, align: "center" })
+      .text(`Email: ${bizEmail}  |  Website: ${bizWebsite}  |  Address: ${bizAddress}`, left, y + 11, {
+        width,
+        align: "center",
+      });
+    y += 28;
 
-    // Subtitle / Client / Event / Date Strip (if any)
+    // Optional Subtitle / Client / Event / Date Strip
     const clientLine = [
       asStr(data.clientName) ? `Prepared for: ${asStr(data.clientName)}` : "",
       asStr(data.eventName) ? `Occasion: ${asStr(data.eventName)}` : "",
@@ -187,76 +190,87 @@ export function renderPriceListPdf(data: PriceListPdfData): Promise<Buffer> {
     if (subtitleStr || clientLine) {
       let metaH = 14;
       if (subtitleStr) {
-        pdf.font("Times-Bold").fontSize(12);
+        pdf.font("Times-Bold").fontSize(11.5);
         metaH += pdf.heightOfString(subtitleStr, { width: width - 24 }) + 4;
       }
       if (clientLine) {
-        pdf.font("Helvetica").fontSize(8.8);
+        pdf.font("Helvetica").fontSize(8.6);
         metaH += pdf.heightOfString(clientLine, { width: width - 24 }) + 2;
       }
       pdf.rect(left, y, width, metaH).fill(PALETTE.ivorySoft);
       pdf.rect(left, y, width, metaH).strokeColor(PALETTE.goldBorder).lineWidth(0.7).stroke();
-      let my = y + 8;
+      let my = y + 7;
       if (subtitleStr) {
-        pdf.fillColor(PALETTE.burgundy).font("Times-Bold").fontSize(12).text(subtitleStr, left + 12, my, { width: width - 24 });
+        pdf.fillColor(PALETTE.burgundy).font("Times-Bold").fontSize(11.5).text(subtitleStr, left + 12, my, { width: width - 24 });
         my += pdf.heightOfString(subtitleStr, { width: width - 24 }) + 4;
       }
       if (clientLine) {
-        pdf.fillColor(PALETTE.ink).font("Helvetica").fontSize(8.8).text(clientLine, left + 12, my, { width: width - 24 });
+        pdf.fillColor(PALETTE.ink).font("Helvetica").fontSize(8.6).text(clientLine, left + 12, my, { width: width - 24 });
       }
-      y += metaH + 12;
+      y += metaH + 10;
     }
 
     // Optional Introductory Message
     const introStr = asStr(data.introMessage);
     if (introStr) {
-      pdf.font("Helvetica").fontSize(9.2);
+      pdf.font("Helvetica").fontSize(9);
       const introH = pdf.heightOfString(introStr, { width });
       pdf.fillColor(PALETTE.muted).text(introStr, left, y, { width });
-      y += introH + 14;
+      y += introH + 12;
     }
 
-    // Column geometry
-    const itemColW = 195;
-    const descColW = 175;
-    const unitColW = 72;
-    const rateColW = width - itemColW - descColW - unitColW;
-    const itemX = left + 8;
-    const descX = left + itemColW + 6;
-    const unitX = left + itemColW + descColW + 4;
-    const rateX = left + itemColW + descColW + unitColW;
+    // Strict 4-column geometry summing exactly to `width` (523.28pt)
+    const col1W = 152; // ITEM / PACKAGE
+    const col2W = 196; // DESCRIPTION / FLAVOURS
+    const col3W = 86;  // UNIT / RATE TYPE
+    const col4W = width - col1W - col2W - col3W; // PRICE (~89pt)
+
+    const col1X = left;
+    const col2X = left + col1W;
+    const col3X = col2X + col2W;
+    const col4X = col3X + col3W;
+    const cellPadX = 8;
+    const cellPadY = 7;
 
     const drawCategoryBanner = (catName: string, catDesc: string | null | undefined, continued = false) => {
       const label = continued ? `${catName} (Continued)` : catName;
-      pdf.rect(left, y, width, 24).fill(PALETTE.burgundy);
-      pdf.rect(left, y + 24, width, 1.5).fill(PALETTE.gold);
+      pdf.rect(left, y, width, 23).fill(PALETTE.burgundy);
       pdf
         .fillColor(PALETTE.ivory)
         .font("Times-Bold")
         .fontSize(11.5)
-        .text(label, left + 10, y + 6, { width: width - 20 });
-      y += 26;
+        .text(label, left + 10, y + 5.5, { width: width - 20 });
+      y += 23;
 
       if (!continued && catDesc) {
-        pdf.font("Helvetica-Oblique").fontSize(8);
-        const cdH = pdf.heightOfString(catDesc, { width: width - 16 });
-        pdf.fillColor(PALETTE.muted).text(catDesc, left + 8, y + 4, { width: width - 16 });
-        y += cdH + 6;
+        pdf.font("Helvetica-Oblique").fontSize(8.2);
+        const cdH = pdf.heightOfString(catDesc, { width: width - 8 });
+        pdf.fillColor(PALETTE.burgundy).text(catDesc, left + 2, y + 4, { width: width - 8 });
+        y += cdH + 7;
+      } else {
+        y += 4;
       }
     };
 
     const drawTableHeader = () => {
-      pdf.rect(left, y, width, 20).fill(PALETTE.ivory);
-      pdf.rect(left, y, width, 20).strokeColor(PALETTE.goldBorder).lineWidth(0.6).stroke();
+      const hdrH = 22;
+      pdf.rect(left, y, width, hdrH).fill(PALETTE.ivory);
+      pdf.rect(left, y, width, hdrH).strokeColor(PALETTE.goldBorder).lineWidth(0.7).stroke();
+      // Vertical column dividers
+      pdf.strokeColor(PALETTE.goldBorder).lineWidth(0.5);
+      pdf.moveTo(col2X, y).lineTo(col2X, y + hdrH).stroke();
+      pdf.moveTo(col3X, y).lineTo(col3X, y + hdrH).stroke();
+      pdf.moveTo(col4X, y).lineTo(col4X, y + hdrH).stroke();
+
       pdf
         .fillColor(PALETTE.burgundy)
         .font("Helvetica-Bold")
-        .fontSize(7.6)
-        .text("ITEM / COUNTER", itemX, y + 6, { width: itemColW - 10, characterSpacing: 0.6 })
-        .text("DESCRIPTION / FLAVOURS", descX, y + 6, { width: descColW - 10, characterSpacing: 0.6 })
-        .text("UNIT", unitX, y + 6, { width: unitColW - 8, align: "center", characterSpacing: 0.6 })
-        .text("PRICE", rateX, y + 6, { width: rateColW - 10, align: "right", characterSpacing: 0.6 });
-      y += 20;
+        .fontSize(7.4)
+        .text("ITEM / PACKAGE", col1X + cellPadX, y + 7, { width: col1W - cellPadX * 2 })
+        .text("DESCRIPTION / FLAVOURS", col2X + cellPadX, y + 7, { width: col2W - cellPadX * 2 })
+        .text("UNIT / RATE TYPE", col3X + cellPadX, y + 7, { width: col3W - cellPadX * 2 })
+        .text("PRICE", col4X + cellPadX, y + 7, { width: col4W - cellPadX * 2, align: "right" });
+      y += hdrH;
     };
 
     const measureRow = (item: PriceListPdfProduct) => {
@@ -271,78 +285,87 @@ export function renderPriceListPdf(data: PriceListPdfData): Promise<Buffer> {
           detailParts.push(`Flavours: ${joined}`);
         }
       }
-      const detailText = detailParts.join("\n");
+      const detailText = detailParts.join("\n") || "—";
+      const unitText = item.unitLabel || "serving";
+      const priceText = formatInr(item.rate);
 
-      pdf.font("Helvetica-Bold").fontSize(9.2);
-      const nameH = pdf.heightOfString(item.name, { width: itemColW - 12 });
-      pdf.font("Helvetica").fontSize(8);
-      const detailH = detailText ? pdf.heightOfString(detailText, { width: descColW - 12 }) : 10;
-      const rowH = Math.max(24, Math.max(nameH, detailH) + 12);
-      return { detailText, rowH };
+      pdf.font("Helvetica-Bold").fontSize(8.8);
+      const h1 = pdf.heightOfString(item.name, { width: col1W - cellPadX * 2 });
+      pdf.font("Helvetica").fontSize(8.2);
+      const h2 = pdf.heightOfString(detailText, { width: col2W - cellPadX * 2 });
+      pdf.font("Helvetica").fontSize(8.2);
+      const h3 = pdf.heightOfString(unitText, { width: col3W - cellPadX * 2 });
+      pdf.font("Helvetica-Bold").fontSize(8.8);
+      const h4 = pdf.heightOfString(priceText, { width: col4W - cellPadX * 2 });
+
+      const rowH = Math.max(24, Math.max(h1, h2, h3, h4) + cellPadY * 2);
+      return { detailText, unitText, priceText, rowH };
     };
 
-    for (const cat of data.categories) {
+    for (let cIdx = 0; cIdx < data.categories.length; cIdx += 1) {
+      const cat = data.categories[cIdx];
       if (!cat.items.length) continue;
 
+      const numberedName = /^\d+[A-Za-z]?\./.test(cat.name) ? cat.name : `${cIdx + 1}. ${cat.name}`;
       const firstMeasured = measureRow(cat.items[0]);
-      const catDescH = cat.description ? pdf.font("Helvetica-Oblique").fontSize(8).heightOfString(cat.description, { width: width - 16 }) + 6 : 0;
-      const minBlockH = 26 + catDescH + 20 + firstMeasured.rowH;
+      const catDescH = cat.description
+        ? pdf.font("Helvetica-Oblique").fontSize(8.2).heightOfString(cat.description, { width: width - 8 }) + 7
+        : 4;
+      const minBlockH = 23 + catDescH + 22 + firstMeasured.rowH;
 
-      // Keep category header + table header + first row together
       if (y + minBlockH > pageBottomLimit) {
         pdf.addPage();
         y = 38;
       }
 
-      drawCategoryBanner(cat.name, cat.description, false);
+      drawCategoryBanner(numberedName, cat.description, false);
       drawTableHeader();
 
       cat.items.forEach((item, idx) => {
-        const { detailText, rowH } = measureRow(item);
+        const { detailText, unitText, priceText, rowH } = measureRow(item);
 
         if (y + rowH > pageBottomLimit) {
           pdf.addPage();
           y = 38;
-          drawCategoryBanner(cat.name, null, true);
+          drawCategoryBanner(numberedName, null, true);
           drawTableHeader();
         }
 
-        if (idx % 2 === 1) {
-          pdf.rect(left, y, width, rowH).fill(PALETTE.ivorySoft);
-        }
+        pdf.rect(left, y, width, rowH).fill(idx % 2 === 1 ? PALETTE.ivorySoft : "#FFFFFF");
+        pdf.rect(left, y, width, rowH).strokeColor(PALETTE.line).lineWidth(0.55).stroke();
+
+        // Crisp vertical column lines matching the reference table
+        pdf.strokeColor(PALETTE.line).lineWidth(0.5);
+        pdf.moveTo(col2X, y).lineTo(col2X, y + rowH).stroke();
+        pdf.moveTo(col3X, y).lineTo(col3X, y + rowH).stroke();
+        pdf.moveTo(col4X, y).lineTo(col4X, y + rowH).stroke();
 
         pdf
           .fillColor(PALETTE.ink)
           .font("Helvetica-Bold")
-          .fontSize(9.2)
-          .text(item.name, itemX, y + 6, { width: itemColW - 12 });
-
-        if (detailText) {
-          pdf
-            .fillColor(PALETTE.muted)
-            .font("Helvetica")
-            .fontSize(8)
-            .text(detailText, descX, y + 6, { width: descColW - 12 });
-        }
+          .fontSize(8.8)
+          .text(item.name, col1X + cellPadX, y + cellPadY, { width: col1W - cellPadX * 2 });
 
         pdf
           .fillColor(PALETTE.muted)
           .font("Helvetica")
           .fontSize(8.2)
-          .text(item.unitLabel || "serving", unitX, y + 6, { width: unitColW - 8, align: "center" });
+          .text(detailText, col2X + cellPadX, y + cellPadY, { width: col2W - cellPadX * 2 });
+
+        pdf
+          .fillColor(PALETTE.muted)
+          .font("Helvetica")
+          .fontSize(8.2)
+          .text(unitText, col3X + cellPadX, y + cellPadY, { width: col3W - cellPadX * 2 });
 
         pdf
           .fillColor(PALETTE.burgundy)
           .font("Helvetica-Bold")
-          .fontSize(9.2)
-          .text(formatInr(item.rate), rateX, y + 6, { width: rateColW - 10, align: "right" });
-
-        pdf
-          .strokeColor(PALETTE.line)
-          .lineWidth(0.5)
-          .moveTo(left, y + rowH)
-          .lineTo(right, y + rowH)
-          .stroke();
+          .fontSize(8.8)
+          .text(priceText, col4X + cellPadX, y + cellPadY, {
+            width: col4W - cellPadX * 2,
+            align: "right",
+          });
 
         y += rowH;
       });
@@ -372,7 +395,6 @@ export function renderPriceListPdf(data: PriceListPdfData): Promise<Buffer> {
       cleanTerms.forEach((term, tIdx) => {
         const th = termHeights[tIdx];
         if (y + th > pageBottomLimit) {
-          // Close current box border cleanly before page break
           pdf.rect(left, boxTop, width, y - boxTop + 6).strokeColor(PALETTE.goldBorder).lineWidth(0.8).stroke();
           pdf.addPage();
           y = 38;
@@ -418,10 +440,10 @@ export function renderPriceListPdf(data: PriceListPdfData): Promise<Buffer> {
         .fillColor(PALETTE.muted)
         .font("Helvetica")
         .fontSize(7.5)
-        .text(`${bizName} · ${bizSlogan} · ${bizWebsite} · Ph: ${bizPhones}`, left, fy, {
+        .text(`${bizName} · ${bizSlogan} · ${bizWebsite}`, left, fy, {
           width: width - 64,
         })
-        .text(`Page ${i + 1} of ${pageRange.count}`, right - 60, fy, { width: 60, align: "right" });
+        .text(`PAGE ${i + 1} OF ${pageRange.count}`, right - 60, fy, { width: 60, align: "right" });
     }
 
     pdf.end();

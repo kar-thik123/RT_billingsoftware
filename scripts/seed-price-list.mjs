@@ -20,6 +20,8 @@ let categoriesCreated = 0;
 let productsCreated = 0;
 let productsUpdated = 0;
 let flavoursInserted = 0;
+const activeCategoryIds = [];
+const activeProductIds = [];
 
 try {
   await client.query("BEGIN");
@@ -48,10 +50,18 @@ try {
           [catDef.name],
         );
       }
+    } else {
+      await client.query(
+        `UPDATE counter_categories
+         SET description = $1, display_order = $2, is_active = true, updated_at = NOW()
+         WHERE id = $3`,
+        [catDef.description, catDef.displayOrder, catRes.rows[0].id],
+      );
     }
 
     const categoryId = catRes.rows[0]?.id;
     if (!categoryId) continue;
+    activeCategoryIds.push(categoryId);
 
     for (const item of catDef.items) {
       const existing = await client.query(
@@ -85,6 +95,7 @@ try {
                base_price = $3,
                caterer_price = $4,
                unit_label = $5,
+               is_available = true,
                updated_at = NOW()
            WHERE id = $6`,
           [
@@ -98,6 +109,8 @@ try {
         );
         productsUpdated += 1;
       }
+
+      if (productId) activeProductIds.push(productId);
 
       if (productId && Array.isArray(item.flavours) && item.flavours.length > 0) {
         for (const flavourName of item.flavours) {
@@ -113,14 +126,30 @@ try {
     }
   }
 
+  // Safely mark removed items (such as Devin, Jeff, or obsolete duplicates) unavailable without deleting historical references.
+  const deactivatedProducts = await client.query(
+    `UPDATE products
+     SET is_available = false, updated_at = NOW()
+     WHERE deleted_at IS NULL AND is_available = true AND NOT (id = ANY($1::uuid[]))`,
+    [activeProductIds],
+  );
+  const deactivatedCategories = await client.query(
+    `UPDATE counter_categories
+     SET is_active = false, updated_at = NOW()
+     WHERE deleted_at IS NULL AND is_active = true AND NOT (id = ANY($1::uuid[]))`,
+    [activeCategoryIds],
+  );
+
   await client.query("COMMIT");
 
   const totalItems = priceList.reduce((acc, c) => acc + c.items.length, 0);
   console.log("Royal Treats price list seed complete:");
-  console.log(`- Categories created: ${categoriesCreated} (total in list: ${priceList.length})`);
-  console.log(`- Products created:   ${productsCreated}`);
-  console.log(`- Products updated:   ${productsUpdated} (total in list: ${totalItems})`);
-  console.log(`- Flavours added:     ${flavoursInserted}`);
+  console.log(`- Categories created:     ${categoriesCreated} (active in list: ${priceList.length})`);
+  console.log(`- Products created:       ${productsCreated}`);
+  console.log(`- Products updated:       ${productsUpdated} (active in list: ${totalItems})`);
+  console.log(`- Flavours added:         ${flavoursInserted}`);
+  console.log(`- Old products disabled:  ${deactivatedProducts.rowCount ?? 0}`);
+  console.log(`- Old categories hidden:  ${deactivatedCategories.rowCount ?? 0}`);
 } catch (error) {
   await client.query("ROLLBACK");
   console.error("Failed to seed Royal Treats price list:", error);

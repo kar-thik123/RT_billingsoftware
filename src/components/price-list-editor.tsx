@@ -1,9 +1,10 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useState } from "react";
+import { BrandMark } from "@/components/brand-mark";
 import { Icon } from "@/components/icons";
 import { formatCurrency } from "@/lib/format";
-import { sharePdfFile, triggerBlobDownload } from "@/lib/share";
+import { triggerBlobDownload } from "@/lib/share";
 
 type RateType = "client" | "caterer";
 
@@ -64,16 +65,16 @@ type EditableProduct = {
   flavours: EditableFlavour[];
 };
 
-const SUGGESTED_TERM_PRESETS: Array<{ group: string; label: string; text: string }> = [
-  { group: "Transport", label: "Transport Included", text: "Transport is included for this event location." },
-  { group: "Transport", label: "Transport Extra", text: "Transport and logistics charges are extra as applicable." },
-  { group: "Transport", label: "Transport – Custom Based", text: "Transport charges will be finalized based on venue distance and setup requirements." },
-  { group: "Stall & Counter", label: "New Stall Required", text: "A dedicated new stall setup is required at the venue." },
-  { group: "Stall & Counter", label: "New Counter Required", text: "A dedicated new live counter setup is required at the venue." },
-  { group: "Stall & Counter", label: "Existing Stall / Counter", text: "Service will be arranged using the existing stall/counter space at the venue." },
-  { group: "Service", label: "Booking Confirmation", text: "Booking is confirmed upon receipt of advance payment." },
-  { group: "Service", label: "Service Duration", text: "Standard live counter service duration applies as agreed for the event." },
-  { group: "Service", label: "Additional Setup / Power", text: "Client/venue to provide required electrical power point and table space for live counters." },
+const SUGGESTED_TERM_PRESETS: Array<{ label: string; text: string }> = [
+  { label: "Transport Included", text: "Transport is included for this event location." },
+  { label: "Transport Extra", text: "Transport and logistics charges are extra as applicable." },
+  { label: "Transport – Custom Based", text: "Transport charges will be finalized based on venue distance and setup requirements." },
+  { label: "New Stall Required", text: "A dedicated new stall setup is required at the venue." },
+  { label: "New Counter Required", text: "A dedicated new live counter setup is required at the venue." },
+  { label: "Existing Stall / Counter", text: "Service will be arranged using the existing stall/counter space at the venue." },
+  { label: "Booking Confirmation", text: "Booking is confirmed upon receipt of advance payment." },
+  { label: "Service Duration", text: "Standard live counter service duration applies as agreed for the event." },
+  { label: "Setup & Power", text: "Client/venue to provide required electrical power point and table space for live counters." },
 ];
 
 function makeKey(prefix: string) {
@@ -91,6 +92,7 @@ export function PriceListEditor({ role }: { role: "administrator" | "staff" }) {
   const [documentDate, setDocumentDate] = useState("");
   const [introMessage, setIntroMessage] = useState("");
   const [closingMessage, setClosingMessage] = useState("");
+  const [showDocOptions, setShowDocOptions] = useState(false);
   const [terms, setTerms] = useState<string[]>([]);
   const [newTermInput, setNewTermInput] = useState("");
 
@@ -219,14 +221,29 @@ export function PriceListEditor({ role }: { role: "administrator" | "staff" }) {
   function addCategory() {
     setDirty(true);
     const nextOrder = categories.length + 1;
+    const newKey = makeKey("cat");
     setCategories((prev) => [
       ...prev,
       {
-        key: makeKey("cat"),
+        key: newKey,
         name: `New Category ${nextOrder}`,
         description: "",
         displayOrder: nextOrder,
         isActive: true,
+      },
+    ]);
+    setProducts((prev) => [
+      ...prev,
+      {
+        key: makeKey("prod"),
+        categoryKey: newKey,
+        name: "New Item",
+        description: "",
+        unitLabel: "serving",
+        basePrice: "0.00",
+        catererPrice: "0.00",
+        isAvailable: true,
+        flavours: [],
       },
     ]);
   }
@@ -250,7 +267,7 @@ export function PriceListEditor({ role }: { role: "administrator" | "staff" }) {
       {
         key: makeKey("prod"),
         categoryKey,
-        name: "New Product",
+        name: "New Item",
         description: "",
         unitLabel: "serving",
         basePrice: "0.00",
@@ -335,8 +352,6 @@ export function PriceListEditor({ role }: { role: "administrator" | "staff" }) {
       });
       const json = (await res.json().catch(() => ({}))) as {
         error?: string;
-        categoriesCreated?: number;
-        categoriesUpdated?: number;
         productsCreated?: number;
         productsUpdated?: number;
       };
@@ -486,130 +501,55 @@ export function PriceListEditor({ role }: { role: "administrator" | "staff" }) {
   if (loading) {
     return (
       <section className="panel">
-        <div className="empty-inline">Loading Royal Treats catalogue for Price List Editor…</div>
+        <div className="empty-inline">Loading Royal Treats price list sheet…</div>
       </section>
     );
   }
 
   return (
-    <div style={{ display: "grid", gap: 16 }}>
-      {/* Top Action Bar */}
-      <div className="page-header">
-        <div>
-          <p className="eyebrow">Catalogue &amp; Brochure Studio</p>
-          <h1 className="page-title">Price List Editor</h1>
-          <p className="page-subtitle">
-            Edit original Client or Caterer rates, organize categories &amp; flavours, customize terms, and export a branded Royal Treats PDF.
-          </p>
-        </div>
-        <div className="header-actions" style={{ flexWrap: "wrap" }}>
-          <button type="button" className="button button-quiet button-small" onClick={resetDocumentFields}>
-            Clear client terms
+    <div className="rt-ple-wrap">
+      {/* Top Toolbar */}
+      <div className="rt-ple-top-bar">
+        <div className="rt-ple-tier-switch" role="group" aria-label="Select rate type">
+          <button
+            type="button"
+            className={`button button-small ${rateType === "client" ? "button-primary" : "button-secondary"}`}
+            onClick={() => setRateType("client")}
+          >
+            Client Rate
           </button>
+          <button
+            type="button"
+            className={`button button-small ${rateType === "caterer" ? "button-primary" : "button-secondary"}`}
+            onClick={() => setRateType("caterer")}
+          >
+            Caterer Rate
+          </button>
+        </div>
+
+        <div className="rt-ple-actions">
           <button type="button" className="button button-secondary button-small" disabled={pdfBusy} onClick={() => void handlePreviewPdf()}>
-            Preview PDF
+            Preview
           </button>
           <button type="button" className="button button-secondary button-small" disabled={pdfBusy} onClick={() => void handleDownloadPdf()}>
             <Icon name="download" size={13} /> Download PDF
           </button>
-          <button type="button" className="button button-secondary button-small" disabled={pdfBusy} onClick={handlePrintPdf}>
-            <Icon name="printer" size={13} /> Print
-          </button>
           <button type="button" className="button button-secondary button-small" disabled={pdfBusy} onClick={() => void handleSharePdf()}>
             <Icon name="send" size={13} /> Share PDF
           </button>
+          <button type="button" className="button button-quiet button-small" disabled={pdfBusy} onClick={handlePrintPdf}>
+            <Icon name="printer" size={13} /> Print
+          </button>
           {isAdmin ? (
-            <button
-              type="button"
-              className="button button-primary"
-              disabled={saving}
-              onClick={() => setConfirmSaveOpen(true)}
-            >
-              <Icon name="check" size={14} /> {saving ? "Saving…" : dirty ? "Save Catalogue *" : "Save Catalogue"}
+            <button type="button" className="button button-primary button-small" disabled={saving} onClick={() => setConfirmSaveOpen(true)}>
+              <Icon name="check" size={13} /> {saving ? "Saving…" : dirty ? "Save *" : "Save"}
             </button>
           ) : null}
         </div>
       </div>
 
-      {/* Document Details & Rate Tier Selector */}
-      <section className="panel">
-        <header className="panel-header">
-          <div>
-            <h2 className="panel-title">Document details &amp; rate selection</h2>
-            <p className="panel-subtitle">
-              Document fields customize this PDF only — they never overwrite shared catalogue items or other clients&apos; documents.
-            </p>
-          </div>
-          <div style={{ display: "flex", gap: 6 }}>
-            <button
-              type="button"
-              className={`button button-small ${rateType === "client" ? "button-primary" : "button-secondary"}`}
-              onClick={() => setRateType("client")}
-            >
-              Client Rate (base_price)
-            </button>
-            <button
-              type="button"
-              className={`button button-small ${rateType === "caterer" ? "button-primary" : "button-secondary"}`}
-              onClick={() => setRateType("caterer")}
-            >
-              Caterer Rate (caterer_price)
-            </button>
-          </div>
-        </header>
-        <div className="panel-body">
-          <div className="form-grid">
-            <label className="form-field">
-              <span className="field-label">Price List Name *</span>
-              <input className="field" value={title} onChange={(e) => setTitle(e.target.value)} placeholder="e.g. Royal Treats — Wedding Menu 2026" />
-            </label>
-            <label className="form-field">
-              <span className="field-label">Subtitle (optional)</span>
-              <input className="field" value={subtitle} onChange={(e) => setSubtitle(e.target.value)} placeholder="e.g. Live Counters, Fruit Bowls & Bulk Ice Creams" />
-            </label>
-            <label className="form-field">
-              <span className="field-label">Client Name (optional)</span>
-              <input className="field" value={clientName} onChange={(e) => setClientName(e.target.value)} placeholder="e.g. Aarav &amp; Meera / Caterer Name" />
-            </label>
-            <label className="form-field">
-              <span className="field-label">Event Name / Occasion (optional)</span>
-              <input className="field" value={eventName} onChange={(e) => setEventName(e.target.value)} placeholder="e.g. Wedding Reception" />
-            </label>
-            <label className="form-field">
-              <span className="field-label">Date (optional)</span>
-              <input className="field" type="date" value={documentDate} onChange={(e) => setDocumentDate(e.target.value)} />
-            </label>
-            <label className="form-field">
-              <span className="field-label">Introductory Message (optional)</span>
-              <input className="field" value={introMessage} onChange={(e) => setIntroMessage(e.target.value)} placeholder="Warm greeting or overview shown before categories" />
-            </label>
-            <label className="form-field span-2">
-              <span className="field-label">Closing Message (optional)</span>
-              <input className="field" value={closingMessage} onChange={(e) => setClosingMessage(e.target.value)} placeholder="e.g. Thank you for choosing Royal Treats for your celebration!" />
-            </label>
-          </div>
-        </div>
-      </section>
-
-      {/* Shared Catalogue Notice */}
-      <div
-        role="note"
-        style={{
-          padding: "10px 14px",
-          border: "1px solid #dfC388",
-          borderRadius: 8,
-          background: "#faf1df",
-          color: "#550f1e",
-          fontSize: 12,
-          lineHeight: 1.5,
-        }}
-      >
-        <strong>Shared catalogue notice:</strong> Product names, descriptions, categories, units, and flavours are shared catalogue details — changes to them reflect in both Client and Caterer price lists. Editing prices below updates{" "}
-        <strong>{rateType === "client" ? "Client Rate (base_price) only" : "Caterer Rate (caterer_price) only"}</strong>.
-      </div>
-
-      {/* Catalogue Toolbar */}
-      <div className="toolbar">
+      {/* Filter & Quick Add Bar */}
+      <div className="toolbar" style={{ marginBottom: 10 }}>
         <div className="toolbar-left">
           <div className="search-box">
             <Icon name="search" size={14} className="search-icon" />
@@ -617,408 +557,536 @@ export function PriceListEditor({ role }: { role: "administrator" | "staff" }) {
               className="search-input"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Filter categories, products, or flavours…"
+              placeholder="Search item, category, or flavour…"
             />
           </div>
           <label style={{ display: "inline-flex", alignItems: "center", gap: 6, fontSize: 12, color: "var(--muted)" }}>
             <input type="checkbox" checked={showInactive} onChange={(e) => setShowInactive(e.target.checked)} />
-            Show inactive / unavailable ({inactiveCount})
+            Show hidden ({inactiveCount})
           </label>
         </div>
         <div className="toolbar-right">
+          <button type="button" className="button button-quiet button-small" onClick={resetDocumentFields}>
+            Clear client details
+          </button>
           <button type="button" className="button button-primary button-small" onClick={addCategory}>
-            <Icon name="plus" size={13} /> Add category
+            <Icon name="plus" size={13} /> New category
           </button>
         </div>
       </div>
 
-      {/* Category-Wise Editable Sections */}
-      {visibleCategories.map((cat) => {
-        const catIndex = categories.findIndex((c) => c.key === cat.key);
-        const catProducts = products.filter((p) => {
-          if (p.categoryKey !== cat.key) return false;
-          if (!showInactive && !p.isAvailable) return false;
-          const q = searchQuery.trim().toLowerCase();
-          if (!q || cat.name.toLowerCase().includes(q)) return true;
-          return (
-            p.name.toLowerCase().includes(q) ||
-            p.description.toLowerCase().includes(q) ||
-            p.flavours.some((f) => f.name.toLowerCase().includes(q))
-          );
-        });
+      {/* WYSIWYG Printable Sheet */}
+      <article className="rt-ple-sheet">
+        {/* Royal Treats PDF-Style Branded Header */}
+        <header className="rt-ple-hero">
+          <div className="rt-ple-hero-left">
+            <BrandMark proprietorName="S. Ganesan" tagline="Treats for Every Celebration" />
+          </div>
+          <div className="rt-ple-hero-right">
+            <span className="rt-ple-tier-badge">
+              {rateType === "caterer" ? "CATERER PRICE LIST" : "CLIENT PRICE LIST"}
+            </span>
+            <input
+              className="rt-ple-title-input"
+              value={title}
+              onChange={(e) => setTitle(e.target.value)}
+              aria-label="Price List Title"
+              placeholder="Price List Title"
+            />
+            <input
+              className="rt-ple-subtitle-input"
+              value={subtitle}
+              onChange={(e) => setSubtitle(e.target.value)}
+              aria-label="Subtitle"
+              placeholder="Optional subtitle…"
+            />
+          </div>
+        </header>
 
-        return (
-          <section
-            key={cat.key}
-            className="panel"
-            style={{ opacity: cat.isActive ? 1 : 0.72, borderColor: cat.isActive ? undefined : "#d8c7b8" }}
+        <div className="rt-ple-contact-strip">
+          Proprietor: S. Ganesan · Phone: 9486384911, 9080220839, 7904100277 · Email: royaltreats.booking@gmail.com · https://royaltreats.in.net/
+        </div>
+
+        {/* Optional Client / Event / Intro Details */}
+        <div className="rt-ple-meta-toggle">
+          <button
+            type="button"
+            className="button button-quiet button-small"
+            onClick={() => setShowDocOptions((prev) => !prev)}
           >
-            <header className="panel-header" style={{ flexWrap: "wrap", gap: 10 }}>
-              <div style={{ flex: "1 1 320px", display: "grid", gap: 6 }}>
-                <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-                  <input
-                    className="field"
-                    value={cat.name}
-                    onChange={(e) => {
-                      setDirty(true);
-                      setCategories((prev) => prev.map((c) => (c.key === cat.key ? { ...c, name: e.target.value } : c)));
-                    }}
-                    style={{ fontWeight: 700, fontSize: 15 }}
-                    aria-label="Category name"
-                  />
-                  {!cat.isActive ? <span className="status-pill status-draft">Inactive</span> : null}
+            {showDocOptions ? "Hide client / event / intro fields" : "+ Add client name, occasion, date or intro note"}
+          </button>
+          <span className="rt-ple-shared-note">
+            Editing rates updates <strong>{rateType === "client" ? "Client (base_price)" : "Caterer (caterer_price)"}</strong> only. Names &amp; categories are shared.
+          </span>
+        </div>
+
+        {showDocOptions ? (
+          <div className="rt-ple-doc-meta">
+            <div className="form-grid">
+              <label className="form-field">
+                <span className="field-label">Client Name (optional)</span>
+                <input className="field" value={clientName} onChange={(e) => setClientName(e.target.value)} placeholder="e.g. Aarav &amp; Meera" />
+              </label>
+              <label className="form-field">
+                <span className="field-label">Occasion / Event (optional)</span>
+                <input className="field" value={eventName} onChange={(e) => setEventName(e.target.value)} placeholder="e.g. Wedding Reception" />
+              </label>
+              <label className="form-field">
+                <span className="field-label">Date (optional)</span>
+                <input className="field" type="date" value={documentDate} onChange={(e) => setDocumentDate(e.target.value)} />
+              </label>
+              <label className="form-field">
+                <span className="field-label">Introductory Message (optional)</span>
+                <input className="field" value={introMessage} onChange={(e) => setIntroMessage(e.target.value)} placeholder="Shown above categories in PDF" />
+              </label>
+              <label className="form-field span-2">
+                <span className="field-label">Closing Message (optional)</span>
+                <input className="field" value={closingMessage} onChange={(e) => setClosingMessage(e.target.value)} placeholder="Shown below Terms &amp; Conditions in PDF" />
+              </label>
+            </div>
+          </div>
+        ) : null}
+
+        {/* Category Sections (matching the PDF design directly!) */}
+        <div className="rt-ple-categories">
+          {visibleCategories.map((cat, visibleIdx) => {
+            const catIndex = categories.findIndex((c) => c.key === cat.key);
+            const catProducts = products.filter((p) => {
+              if (p.categoryKey !== cat.key) return false;
+              if (!showInactive && !p.isAvailable) return false;
+              const q = searchQuery.trim().toLowerCase();
+              if (!q || cat.name.toLowerCase().includes(q)) return true;
+              return (
+                p.name.toLowerCase().includes(q) ||
+                p.description.toLowerCase().includes(q) ||
+                p.flavours.some((f) => f.name.toLowerCase().includes(q))
+              );
+            });
+
+            return (
+              <section
+                key={cat.key}
+                className="rt-ple-cat-block"
+                style={{ opacity: cat.isActive ? 1 : 0.65 }}
+              >
+                {/* Burgundy Category Header */}
+                <div className="rt-ple-cat-bar">
+                  <div className="rt-ple-cat-title-wrap">
+                    <span className="rt-ple-cat-num">{visibleIdx + 1}.</span>
+                    <input
+                      className="rt-ple-cat-input"
+                      value={cat.name}
+                      onChange={(e) => {
+                        setDirty(true);
+                        setCategories((prev) => prev.map((c) => (c.key === cat.key ? { ...c, name: e.target.value } : c)));
+                      }}
+                      aria-label="Category name"
+                    />
+                    {!cat.isActive ? <span className="status-pill status-draft">Hidden</span> : null}
+                  </div>
+                  <div className="rt-ple-cat-btns">
+                    <button
+                      type="button"
+                      className="rt-ple-bar-btn"
+                      disabled={catIndex === 0}
+                      onClick={() => moveCategory(catIndex, -1)}
+                      title="Move category up"
+                    >
+                      ↑
+                    </button>
+                    <button
+                      type="button"
+                      className="rt-ple-bar-btn"
+                      disabled={catIndex === categories.length - 1}
+                      onClick={() => moveCategory(catIndex, 1)}
+                      title="Move category down"
+                    >
+                      ↓
+                    </button>
+                    <button
+                      type="button"
+                      className="rt-ple-bar-btn"
+                      onClick={() => addProduct(cat.key)}
+                    >
+                      + Item
+                    </button>
+                    <button
+                      type="button"
+                      className="rt-ple-bar-btn"
+                      onClick={() => {
+                        if (cat.isActive && !window.confirm(`Hide "${cat.name}" from quotations and PDFs?`)) return;
+                        setDirty(true);
+                        setCategories((prev) => prev.map((c) => (c.key === cat.key ? { ...c, isActive: !c.isActive } : c)));
+                      }}
+                    >
+                      {cat.isActive ? "Hide" : "Restore"}
+                    </button>
+                  </div>
                 </div>
+
+                {/* Optional Category Note */}
                 <input
-                  className="field"
+                  className="rt-ple-cat-desc"
                   value={cat.description}
                   onChange={(e) => {
                     setDirty(true);
                     setCategories((prev) => prev.map((c) => (c.key === cat.key ? { ...c, description: e.target.value } : c)));
                   }}
-                  placeholder="Category description (optional)"
-                  style={{ fontSize: 12 }}
+                  placeholder="Optional category note (e.g. 1,000+ bowls rate; +₹5 below 1,000)…"
                   aria-label="Category description"
                 />
-              </div>
-              <div style={{ display: "flex", flexWrap: "wrap", gap: 6, alignItems: "center" }}>
-                <button
-                  type="button"
-                  className="button button-quiet button-small"
-                  disabled={catIndex === 0}
-                  onClick={() => moveCategory(catIndex, -1)}
-                  title="Move category up"
-                >
-                  ↑
-                </button>
-                <button
-                  type="button"
-                  className="button button-quiet button-small"
-                  disabled={catIndex === categories.length - 1}
-                  onClick={() => moveCategory(catIndex, 1)}
-                  title="Move category down"
-                >
-                  ↓
-                </button>
-                <button
-                  type="button"
-                  className="button button-secondary button-small"
-                  onClick={() => addProduct(cat.key)}
-                >
-                  <Icon name="plus" size={12} /> Add product
-                </button>
-                <button
-                  type="button"
-                  className={`button button-small ${cat.isActive ? "button-quiet" : "button-secondary"}`}
-                  onClick={() => {
-                    if (cat.isActive && !window.confirm(`Mark "${cat.name}" inactive? It will be hidden from future quotations and PDFs until restored.`)) {
-                      return;
-                    }
-                    setDirty(true);
-                    setCategories((prev) => prev.map((c) => (c.key === cat.key ? { ...c, isActive: !c.isActive } : c)));
-                  }}
-                >
-                  {cat.isActive ? "Mark inactive" : "Restore"}
-                </button>
-              </div>
-            </header>
 
-            <div className="panel-body" style={{ padding: 0 }}>
-              {catProducts.length === 0 ? (
-                <div className="empty-inline">
-                  No active products in this category.{" "}
-                  <button type="button" className="button button-secondary button-small" onClick={() => addProduct(cat.key)}>
-                    + Add product
-                  </button>
-                </div>
-              ) : (
-                <div className="table-wrap">
-                  <table className="data-table">
-                    <thead>
-                      <tr>
-                        <th style={{ minWidth: 200 }}>Product Name</th>
-                        <th style={{ minWidth: 210 }}>Description</th>
-                        <th style={{ width: 110 }}>Unit</th>
-                        <th style={{ width: 130 }}>{rateType === "client" ? "Client Rate (₹)" : "Caterer Rate (₹)"}</th>
-                        <th style={{ minWidth: 150 }}>Category</th>
-                        <th style={{ width: 220 }}>Actions &amp; Flavours</th>
-                      </tr>
-                    </thead>
-                    <tbody>
+                {/* Desktop 4-Column Bordered Table matching PDF */}
+                {catProducts.length === 0 ? (
+                  <div className="empty-inline">
+                    No items here yet.{" "}
+                    <button type="button" className="button button-secondary button-small" onClick={() => addProduct(cat.key)}>
+                      + Add item
+                    </button>
+                  </div>
+                ) : (
+                  <>
+                    <div className="rt-ple-desktop-table">
+                      <table className="rt-ple-table">
+                        <thead>
+                          <tr>
+                            <th style={{ width: "28%" }}>ITEM / PACKAGE</th>
+                            <th style={{ width: "38%" }}>DESCRIPTION / FLAVOURS</th>
+                            <th style={{ width: "16%" }}>UNIT / RATE TYPE</th>
+                            <th style={{ width: "18%", textAlign: "right" }}>PRICE (₹)</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {catProducts.map((prod, idx) => {
+                            const isFlavoursOpen = expandedFlavoursKey === prod.key;
+                            return (
+                              <tr key={prod.key} style={{ opacity: prod.isAvailable ? 1 : 0.58 }}>
+                                <td>
+                                  <input
+                                    className="rt-ple-cell-input is-bold"
+                                    value={prod.name}
+                                    onChange={(e) => updateProductField(prod.key, { name: e.target.value })}
+                                    aria-label="Item name"
+                                  />
+                                  <div className="rt-ple-row-tools">
+                                    <button type="button" disabled={idx === 0} onClick={() => moveProductInCategory(cat.key, prod.key, -1)} title="Move up">↑</button>
+                                    <button type="button" disabled={idx === catProducts.length - 1} onClick={() => moveProductInCategory(cat.key, prod.key, 1)} title="Move down">↓</button>
+                                    <button type="button" onClick={() => setExpandedFlavoursKey(isFlavoursOpen ? null : prod.key)}>
+                                      Flavours ({prod.flavours.filter((f) => f.isAvailable).length})
+                                    </button>
+                                    <select
+                                      value={prod.categoryKey}
+                                      onChange={(e) => updateProductField(prod.key, { categoryKey: e.target.value })}
+                                      aria-label="Move to category"
+                                      className="rt-ple-mini-select"
+                                    >
+                                      {categories.map((c) => (
+                                        <option key={c.key} value={c.key}>{c.name}</option>
+                                      ))}
+                                    </select>
+                                    <button
+                                      type="button"
+                                      onClick={() => {
+                                        if (prod.isAvailable && !window.confirm(`Hide "${prod.name}" from quotations and PDFs?`)) return;
+                                        updateProductField(prod.key, { isAvailable: !prod.isAvailable });
+                                      }}
+                                    >
+                                      {prod.isAvailable ? "Hide" : "Restore"}
+                                    </button>
+                                  </div>
+                                  {isFlavoursOpen ? (
+                                    <div className="rt-ple-flavour-pop">
+                                      {prod.flavours.map((flv) => (
+                                        <div key={flv.key} className="rt-ple-flavour-row">
+                                          <input
+                                            type="checkbox"
+                                            checked={flv.isAvailable}
+                                            onChange={(e) =>
+                                              updateProductField(prod.key, {
+                                                flavours: prod.flavours.map((f) =>
+                                                  f.key === flv.key ? { ...f, isAvailable: e.target.checked } : f,
+                                                ),
+                                              })
+                                            }
+                                          />
+                                          <input
+                                            className="field"
+                                            value={flv.name}
+                                            onChange={(e) =>
+                                              updateProductField(prod.key, {
+                                                flavours: prod.flavours.map((f) =>
+                                                  f.key === flv.key ? { ...f, name: e.target.value } : f,
+                                                ),
+                                              })
+                                            }
+                                            style={{ minHeight: 28, fontSize: 12 }}
+                                          />
+                                          <button
+                                            type="button"
+                                            className="icon-button"
+                                            onClick={() =>
+                                              updateProductField(prod.key, {
+                                                flavours: prod.flavours.filter((f) => f.key !== flv.key),
+                                              })
+                                            }
+                                          >
+                                            <Icon name="close" size={11} />
+                                          </button>
+                                        </div>
+                                      ))}
+                                      <div style={{ display: "flex", gap: 4 }}>
+                                        <input
+                                          className="field"
+                                          value={newFlavourInputs[prod.key] ?? ""}
+                                          onChange={(e) =>
+                                            setNewFlavourInputs((prev) => ({ ...prev, [prod.key]: e.target.value }))
+                                          }
+                                          placeholder="Add flavour…"
+                                          style={{ minHeight: 28, fontSize: 12 }}
+                                        />
+                                        <button
+                                          type="button"
+                                          className="button button-secondary button-small"
+                                          onClick={() => {
+                                            const val = (newFlavourInputs[prod.key] ?? "").trim();
+                                            if (!val) return;
+                                            updateProductField(prod.key, {
+                                              flavours: [
+                                                ...prod.flavours,
+                                                { key: makeKey("flv"), name: val, priceModifier: "0.00", isAvailable: true },
+                                              ],
+                                            });
+                                            setNewFlavourInputs((prev) => ({ ...prev, [prod.key]: "" }));
+                                          }}
+                                        >
+                                          Add
+                                        </button>
+                                      </div>
+                                    </div>
+                                  ) : null}
+                                </td>
+                                <td>
+                                  <textarea
+                                    className="rt-ple-cell-textarea"
+                                    rows={2}
+                                    value={prod.description}
+                                    onChange={(e) => updateProductField(prod.key, { description: e.target.value })}
+                                    placeholder="Description / flavours…"
+                                    aria-label="Description"
+                                  />
+                                </td>
+                                <td>
+                                  <input
+                                    className="rt-ple-cell-input"
+                                    value={prod.unitLabel}
+                                    onChange={(e) => updateProductField(prod.key, { unitLabel: e.target.value })}
+                                    aria-label="Unit"
+                                  />
+                                </td>
+                                <td style={{ textAlign: "right" }}>
+                                  <input
+                                    className="rt-ple-cell-input is-price"
+                                    type="number"
+                                    min="0"
+                                    step="0.01"
+                                    value={getSelectedRate(prod)}
+                                    onChange={(e) => updateProductRate(prod.key, e.target.value)}
+                                    aria-label="Price"
+                                  />
+                                  <div className="rt-ple-other-rate">
+                                    {rateType === "client"
+                                      ? `Caterer: ${formatCurrency(prod.catererPrice)}`
+                                      : `Client: ${formatCurrency(prod.basePrice)}`}
+                                  </div>
+                                </td>
+                              </tr>
+                            );
+                          })}
+                        </tbody>
+                      </table>
+                    </div>
+
+                    {/* Mobile Stacked Cards (Touch-Friendly, Zero Overflow) */}
+                    <div className="rt-ple-mobile-list">
                       {catProducts.map((prod, idx) => {
                         const isFlavoursOpen = expandedFlavoursKey === prod.key;
                         return (
-                          <tr key={prod.key} style={{ opacity: prod.isAvailable ? 1 : 0.6 }}>
-                            <td>
+                          <div key={prod.key} className="rt-ple-mobile-card" style={{ opacity: prod.isAvailable ? 1 : 0.6 }}>
+                            <label className="form-field">
+                              <span className="field-label">Item / Package</span>
                               <input
                                 className="field"
                                 value={prod.name}
                                 onChange={(e) => updateProductField(prod.key, { name: e.target.value })}
-                                aria-label="Product name"
+                                style={{ fontWeight: 600 }}
                               />
-                              {!prod.isAvailable ? (
-                                <span className="status-pill status-draft" style={{ marginTop: 4, display: "inline-block" }}>
-                                  Unavailable
-                                </span>
-                              ) : null}
-                            </td>
-                            <td>
+                            </label>
+                            <label className="form-field">
+                              <span className="field-label">Description / Flavours</span>
                               <input
                                 className="field"
                                 value={prod.description}
                                 onChange={(e) => updateProductField(prod.key, { description: e.target.value })}
-                                placeholder="Description"
-                                aria-label="Product description"
+                                placeholder="Description or flavours…"
                               />
-                            </td>
-                            <td>
-                              <input
-                                className="field"
-                                value={prod.unitLabel}
-                                onChange={(e) => updateProductField(prod.key, { unitLabel: e.target.value })}
-                                aria-label="Unit"
-                              />
-                            </td>
-                            <td>
-                              <input
-                                className="field"
-                                type="number"
-                                min="0"
-                                step="0.01"
-                                value={getSelectedRate(prod)}
-                                onChange={(e) => updateProductRate(prod.key, e.target.value)}
-                                style={{ fontWeight: 700, color: "#550F1E" }}
-                                aria-label="Rate"
-                              />
-                              <span className="muted-cell" style={{ fontSize: 11 }}>
-                                {rateType === "client"
-                                  ? `Caterer: ${formatCurrency(prod.catererPrice)}`
-                                  : `Client: ${formatCurrency(prod.basePrice)}`}
-                              </span>
-                            </td>
-                            <td>
-                              <select
-                                className="select-field"
-                                value={prod.categoryKey}
-                                onChange={(e) => updateProductField(prod.key, { categoryKey: e.target.value })}
-                                aria-label="Move to category"
+                            </label>
+                            <div className="rt-ple-mobile-pair">
+                              <label className="form-field">
+                                <span className="field-label">Unit</span>
+                                <input
+                                  className="field"
+                                  value={prod.unitLabel}
+                                  onChange={(e) => updateProductField(prod.key, { unitLabel: e.target.value })}
+                                />
+                              </label>
+                              <label className="form-field">
+                                <span className="field-label">
+                                  {rateType === "client" ? "Client Price (₹)" : "Caterer Price (₹)"}
+                                </span>
+                                <input
+                                  className="field"
+                                  type="number"
+                                  min="0"
+                                  step="0.01"
+                                  value={getSelectedRate(prod)}
+                                  onChange={(e) => updateProductRate(prod.key, e.target.value)}
+                                  style={{ fontWeight: 700, color: "#550F1E" }}
+                                />
+                              </label>
+                            </div>
+                            <div className="rt-ple-mobile-actions">
+                              <button type="button" className="button button-quiet button-small" disabled={idx === 0} onClick={() => moveProductInCategory(cat.key, prod.key, -1)}>↑</button>
+                              <button type="button" className="button button-quiet button-small" disabled={idx === catProducts.length - 1} onClick={() => moveProductInCategory(cat.key, prod.key, 1)}>↓</button>
+                              <button type="button" className="button button-secondary button-small" onClick={() => setExpandedFlavoursKey(isFlavoursOpen ? null : prod.key)}>
+                                Flavours ({prod.flavours.filter((f) => f.isAvailable).length})
+                              </button>
+                              <button
+                                type="button"
+                                className="button button-quiet button-small"
+                                onClick={() => {
+                                  if (prod.isAvailable && !window.confirm(`Hide "${prod.name}" from quotations and PDFs?`)) return;
+                                  updateProductField(prod.key, { isAvailable: !prod.isAvailable });
+                                }}
                               >
-                                {categories.map((c) => (
-                                  <option key={c.key} value={c.key}>
-                                    {c.name}
-                                  </option>
-                                ))}
-                              </select>
-                            </td>
-                            <td>
-                              <div style={{ display: "flex", flexWrap: "wrap", gap: 4 }}>
-                                <button
-                                  type="button"
-                                  className="button button-quiet button-small"
-                                  disabled={idx === 0}
-                                  onClick={() => moveProductInCategory(cat.key, prod.key, -1)}
-                                  title="Move up"
-                                >
-                                  ↑
-                                </button>
-                                <button
-                                  type="button"
-                                  className="button button-quiet button-small"
-                                  disabled={idx === catProducts.length - 1}
-                                  onClick={() => moveProductInCategory(cat.key, prod.key, 1)}
-                                  title="Move down"
-                                >
-                                  ↓
-                                </button>
-                                <button
-                                  type="button"
-                                  className="button button-secondary button-small"
-                                  onClick={() => setExpandedFlavoursKey(isFlavoursOpen ? null : prod.key)}
-                                >
-                                  Flavours ({prod.flavours.filter((f) => f.isAvailable).length})
-                                </button>
-                                <button
-                                  type="button"
-                                  className={`button button-small ${prod.isAvailable ? "button-quiet" : "button-secondary"}`}
-                                  onClick={() => {
-                                    if (
-                                      prod.isAvailable &&
-                                      !window.confirm(`Mark "${prod.name}" unavailable? It will be hidden from future quotations and PDFs until restored.`)
-                                    ) {
-                                      return;
-                                    }
-                                    updateProductField(prod.key, { isAvailable: !prod.isAvailable });
-                                  }}
-                                >
-                                  {prod.isAvailable ? "Unavailable" : "Restore"}
-                                </button>
-                              </div>
-
-                              {isFlavoursOpen ? (
-                                <div
-                                  style={{
-                                    marginTop: 8,
-                                    padding: 8,
-                                    border: "1px solid var(--line)",
-                                    borderRadius: 6,
-                                    background: "#fffefa",
-                                    display: "grid",
-                                    gap: 6,
-                                  }}
-                                >
-                                  {prod.flavours.map((flv) => (
-                                    <div key={flv.key} style={{ display: "flex", gap: 4, alignItems: "center" }}>
-                                      <input
-                                        type="checkbox"
-                                        checked={flv.isAvailable}
-                                        onChange={(e) => {
-                                          updateProductField(prod.key, {
-                                            flavours: prod.flavours.map((f) =>
-                                              f.key === flv.key ? { ...f, isAvailable: e.target.checked } : f,
-                                            ),
-                                          });
-                                        }}
-                                        title="Toggle flavour availability"
-                                      />
-                                      <input
-                                        className="field"
-                                        value={flv.name}
-                                        onChange={(e) => {
-                                          updateProductField(prod.key, {
-                                            flavours: prod.flavours.map((f) =>
-                                              f.key === flv.key ? { ...f, name: e.target.value } : f,
-                                            ),
-                                          });
-                                        }}
-                                        style={{ minHeight: 30, fontSize: 12 }}
-                                      />
-                                      <button
-                                        type="button"
-                                        className="icon-button"
-                                        title="Remove flavour"
-                                        onClick={() =>
-                                          updateProductField(prod.key, {
-                                            flavours: prod.flavours.filter((f) => f.key !== flv.key),
-                                          })
-                                        }
-                                      >
-                                        <Icon name="close" size={12} />
-                                      </button>
-                                    </div>
-                                  ))}
-                                  <div style={{ display: "flex", gap: 4 }}>
+                                {prod.isAvailable ? "Hide" : "Restore"}
+                              </button>
+                            </div>
+                            {isFlavoursOpen ? (
+                              <div className="rt-ple-flavour-pop">
+                                {prod.flavours.map((flv) => (
+                                  <div key={flv.key} className="rt-ple-flavour-row">
+                                    <input
+                                      type="checkbox"
+                                      checked={flv.isAvailable}
+                                      onChange={(e) =>
+                                        updateProductField(prod.key, {
+                                          flavours: prod.flavours.map((f) =>
+                                            f.key === flv.key ? { ...f, isAvailable: e.target.checked } : f,
+                                          ),
+                                        })
+                                      }
+                                    />
                                     <input
                                       className="field"
-                                      value={newFlavourInputs[prod.key] ?? ""}
+                                      value={flv.name}
                                       onChange={(e) =>
-                                        setNewFlavourInputs((prev) => ({ ...prev, [prod.key]: e.target.value }))
+                                        updateProductField(prod.key, {
+                                          flavours: prod.flavours.map((f) =>
+                                            f.key === flv.key ? { ...f, name: e.target.value } : f,
+                                          ),
+                                        })
                                       }
-                                      placeholder="Add flavour…"
-                                      style={{ minHeight: 30, fontSize: 12 }}
+                                      style={{ minHeight: 34, fontSize: 13 }}
                                     />
                                     <button
                                       type="button"
-                                      className="button button-secondary button-small"
-                                      onClick={() => {
-                                        const val = (newFlavourInputs[prod.key] ?? "").trim();
-                                        if (!val) return;
+                                      className="icon-button"
+                                      onClick={() =>
                                         updateProductField(prod.key, {
-                                          flavours: [
-                                            ...prod.flavours,
-                                            { key: makeKey("flv"), name: val, priceModifier: "0.00", isAvailable: true },
-                                          ],
-                                        });
-                                        setNewFlavourInputs((prev) => ({ ...prev, [prod.key]: "" }));
-                                      }}
+                                          flavours: prod.flavours.filter((f) => f.key !== flv.key),
+                                        })
+                                      }
                                     >
-                                      Add
+                                      <Icon name="close" size={12} />
                                     </button>
                                   </div>
+                                ))}
+                                <div style={{ display: "flex", gap: 6 }}>
+                                  <input
+                                    className="field"
+                                    value={newFlavourInputs[prod.key] ?? ""}
+                                    onChange={(e) =>
+                                      setNewFlavourInputs((prev) => ({ ...prev, [prod.key]: e.target.value }))
+                                    }
+                                    placeholder="Add flavour…"
+                                    style={{ minHeight: 34, fontSize: 13 }}
+                                  />
+                                  <button
+                                    type="button"
+                                    className="button button-secondary button-small"
+                                    onClick={() => {
+                                      const val = (newFlavourInputs[prod.key] ?? "").trim();
+                                      if (!val) return;
+                                      updateProductField(prod.key, {
+                                        flavours: [
+                                          ...prod.flavours,
+                                          { key: makeKey("flv"), name: val, priceModifier: "0.00", isAvailable: true },
+                                        ],
+                                      });
+                                      setNewFlavourInputs((prev) => ({ ...prev, [prod.key]: "" }));
+                                    }}
+                                  >
+                                    Add
+                                  </button>
                                 </div>
-                              ) : null}
-                            </td>
-                          </tr>
+                              </div>
+                            ) : null}
+                          </div>
                         );
                       })}
-                    </tbody>
-                  </table>
-                </div>
-              )}
-            </div>
-          </section>
-        );
-      })}
+                    </div>
+                  </>
+                )}
+              </section>
+            );
+          })}
 
-      {/* Custom Terms & Conditions Section */}
-      <section className="panel">
-        <header className="panel-header">
-          <div>
-            <h2 className="panel-title">Custom Terms &amp; Conditions (this PDF only)</h2>
-            <p className="panel-subtitle">
-              Only the terms added below will appear in this PDF. Click a suggested option to insert it, or write completely custom wording.
-            </p>
+          <div style={{ display: "flex", justifyContent: "center", paddingTop: 4 }}>
+            <button type="button" className="button button-secondary" onClick={addCategory}>
+              <Icon name="plus" size={14} /> Add New Category to Price List
+            </button>
           </div>
-          <span className="status-pill status-quoted">{terms.length} active</span>
-        </header>
-        <div className="panel-body" style={{ display: "grid", gap: 12 }}>
-          <div style={{ display: "flex", flexWrap: "wrap", gap: 6 }}>
+        </div>
+
+        {/* Custom Terms & Conditions Box */}
+        <section className="rt-ple-terms-box">
+          <div className="rt-ple-terms-head">
+            <strong>TERMS &amp; CONDITIONS (THIS PDF ONLY)</strong>
+            <span>{terms.length} added</span>
+          </div>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginBottom: 10 }}>
             {SUGGESTED_TERM_PRESETS.map((preset) => (
               <button
                 key={preset.label}
                 type="button"
                 className="button button-quiet button-small"
                 onClick={() => setTerms((prev) => [...prev, preset.text])}
-                title={`Insert: ${preset.text}`}
               >
                 + {preset.label}
               </button>
             ))}
           </div>
-
-          {terms.length === 0 ? (
-            <p className="muted-cell" style={{ margin: 0 }}>
-              No terms added yet. Leave empty to omit Terms &amp; Conditions from the PDF, or add custom terms below.
-            </p>
-          ) : (
-            <div style={{ display: "grid", gap: 8 }}>
+          {terms.length > 0 ? (
+            <div style={{ display: "grid", gap: 6, marginBottom: 10 }}>
               {terms.map((term, idx) => (
                 <div key={idx} style={{ display: "flex", gap: 6, alignItems: "center" }}>
-                  <span className="muted-cell" style={{ width: 22, textAlign: "right", fontSize: 12 }}>
-                    {idx + 1}.
-                  </span>
+                  <span className="muted-cell" style={{ fontSize: 12 }}>{idx + 1}.</span>
                   <input
                     className="field"
                     value={term}
                     onChange={(e) => setTerms((prev) => prev.map((t, i) => (i === idx ? e.target.value : t)))}
-                    aria-label={`Term ${idx + 1}`}
                   />
-                  <button
-                    type="button"
-                    className="button button-quiet button-small"
-                    disabled={idx === 0}
-                    onClick={() =>
-                      setTerms((prev) => {
-                        const next = [...prev];
-                        [next[idx - 1], next[idx]] = [next[idx], next[idx - 1]];
-                        return next;
-                      })
-                    }
-                  >
-                    ↑
-                  </button>
-                  <button
-                    type="button"
-                    className="button button-quiet button-small"
-                    disabled={idx === terms.length - 1}
-                    onClick={() =>
-                      setTerms((prev) => {
-                        const next = [...prev];
-                        [next[idx + 1], next[idx]] = [next[idx], next[idx + 1]];
-                        return next;
-                      })
-                    }
-                  >
-                    ↓
-                  </button>
                   <button
                     type="button"
                     className="icon-button"
@@ -1030,14 +1098,13 @@ export function PriceListEditor({ role }: { role: "administrator" | "staff" }) {
                 </div>
               ))}
             </div>
-          )}
-
+          ) : null}
           <div style={{ display: "flex", gap: 8 }}>
             <input
               className="field"
               value={newTermInput}
               onChange={(e) => setNewTermInput(e.target.value)}
-              placeholder="Write a custom transport, stall, counter, setup, or payment term…"
+              placeholder="Write a custom transport, stall, counter, or payment term…"
               onKeyDown={(e) => {
                 if (e.key === "Enter") {
                   e.preventDefault();
@@ -1059,13 +1126,31 @@ export function PriceListEditor({ role }: { role: "administrator" | "staff" }) {
                 setNewTermInput("");
               }}
             >
-              Add term
+              Add
             </button>
           </div>
-        </div>
-      </section>
+        </section>
+      </article>
 
-      {/* Confirmation Modal for Catalogue Save */}
+      {/* Sticky Mobile Action Bar */}
+      <div className="rt-ple-sticky-bar">
+        <button type="button" className="button button-secondary button-small" disabled={pdfBusy} onClick={() => void handlePreviewPdf()}>
+          Preview
+        </button>
+        <button type="button" className="button button-secondary button-small" disabled={pdfBusy} onClick={() => void handleDownloadPdf()}>
+          <Icon name="download" size={13} /> PDF
+        </button>
+        <button type="button" className="button button-secondary button-small" disabled={pdfBusy} onClick={() => void handleSharePdf()}>
+          <Icon name="send" size={13} /> Share
+        </button>
+        {isAdmin ? (
+          <button type="button" className="button button-primary button-small" disabled={saving} onClick={() => setConfirmSaveOpen(true)}>
+            <Icon name="check" size={13} /> {saving ? "…" : dirty ? "Save *" : "Save"}
+          </button>
+        ) : null}
+      </div>
+
+      {/* Save Confirmation Modal */}
       {confirmSaveOpen ? (
         <div
           className="modal-backdrop"
@@ -1076,7 +1161,7 @@ export function PriceListEditor({ role }: { role: "administrator" | "staff" }) {
             if (ev.target === ev.currentTarget && !saving) setConfirmSaveOpen(false);
           }}
         >
-          <div className="modal-panel" style={{ maxWidth: 480 }}>
+          <div className="modal-panel" style={{ maxWidth: 460 }}>
             <div className="modal-header">
               <div>
                 <h2 className="modal-title">Save changes to Royal Treats catalogue?</h2>
@@ -1090,8 +1175,8 @@ export function PriceListEditor({ role }: { role: "administrator" | "staff" }) {
             </div>
             <div className="modal-body">
               <p style={{ fontSize: 13, color: "var(--ink)", lineHeight: 1.6, margin: 0 }}>
-                This will save <strong>{categories.length}</strong> categories and <strong>{products.length}</strong> products to the master catalogue.
-                Only <strong>{rateType === "client" ? "base_price" : "caterer_price"}</strong> will be updated for rates; existing quotations and invoices are unaffected.
+                Saves <strong>{categories.length}</strong> categories and <strong>{products.length}</strong> products.
+                Only <strong>{rateType === "client" ? "base_price" : "caterer_price"}</strong> is updated for rates; existing quotations and invoices remain untouched.
               </p>
             </div>
             <div className="modal-footer">
