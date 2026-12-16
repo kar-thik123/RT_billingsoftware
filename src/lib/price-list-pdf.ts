@@ -10,6 +10,7 @@ export type PriceListPdfProduct = {
   description?: string | null;
   unitLabel: string;
   rate: string | number;
+  pricingMode?: string | null;
   flavours?: PriceListPdfFlavour[];
 };
 
@@ -48,8 +49,17 @@ function asStr(val: unknown): string {
   return typeof val === "string" ? val.trim() : "";
 }
 
-function formatInr(value: string | number): string {
+function formatInr(value: string | number, pricingMode?: string | null): string {
+  if (typeof value === "string") {
+    const raw = value.trim();
+    if (raw && !/^-?\d+(?:\.\d+)?$/.test(raw)) {
+      return raw;
+    }
+  }
   const num = Number(value ?? 0);
+  if (pricingMode === "custom" && (!Number.isFinite(num) || num === 0)) {
+    return "Custom Quote";
+  }
   if (!Number.isFinite(num)) return "Rs. 0";
   const hasDecimals = Math.abs(num - Math.round(num)) > 0.001;
   return `Rs. ${num.toLocaleString("en-IN", {
@@ -141,7 +151,7 @@ export function renderPriceListPdf(data: PriceListPdfData): Promise<Buffer> {
       .fillColor(PALETTE.gold)
       .font("Helvetica-Bold")
       .fontSize(8)
-      .text(data.rateType === "caterer" ? "CATERER PRICE LIST" : "CLIENT PRICE LIST", right - panelW + 12, headerTop + 11, {
+      .text("PRICE LIST", right - panelW + 12, headerTop + 11, {
         width: panelW - 24,
         align: "right",
         characterSpacing: 1.3,
@@ -287,7 +297,7 @@ export function renderPriceListPdf(data: PriceListPdfData): Promise<Buffer> {
       }
       const detailText = detailParts.join("\n") || "—";
       const unitText = item.unitLabel || "serving";
-      const priceText = formatInr(item.rate);
+      const priceText = formatInr(item.rate, item.pricingMode);
 
       pdf.font("Helvetica-Bold").fontSize(8.8);
       const h1 = pdf.heightOfString(item.name, { width: col1W - cellPadX * 2 });

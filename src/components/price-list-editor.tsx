@@ -29,6 +29,7 @@ type ApiProduct = {
   categoryName: string;
   name: string;
   description: string | null;
+  pricingMode?: string;
   basePrice: string;
   catererPrice: string | null;
   unitLabel: string;
@@ -58,6 +59,7 @@ type EditableProduct = {
   categoryKey: string;
   name: string;
   description: string;
+  pricingMode: string;
   unitLabel: string;
   basePrice: string;
   catererPrice: string;
@@ -136,23 +138,29 @@ export function PriceListEditor({ role }: { role: "administrator" | "staff" }) {
         };
       });
 
-      const nextProds: EditableProduct[] = (json.products ?? []).map((p) => ({
-        key: p.id,
-        id: p.id,
-        categoryKey: catKeyById.get(p.categoryId) ?? p.categoryId,
-        name: p.name,
-        description: p.description ?? "",
-        unitLabel: p.unitLabel || "serving",
-        basePrice: p.basePrice ?? "0.00",
-        catererPrice: p.catererPrice ?? p.basePrice ?? "0.00",
-        isAvailable: p.isAvailable,
-        flavours: (p.flavours ?? []).map((f) => ({
-          key: f.id,
-          name: f.name,
-          priceModifier: f.priceModifier ?? "0.00",
-          isAvailable: f.isAvailable !== false,
-        })),
-      }));
+      const nextProds: EditableProduct[] = (json.products ?? []).map((p) => {
+        const mode = p.pricingMode || "per_serving";
+        const baseVal = mode === "custom" && Number(p.basePrice ?? 0) === 0 ? "Custom Quote" : (p.basePrice ?? "0.00");
+        const catVal = mode === "custom" && Number(p.catererPrice ?? p.basePrice ?? 0) === 0 ? "Custom Quote" : (p.catererPrice ?? p.basePrice ?? "0.00");
+        return {
+          key: p.id,
+          id: p.id,
+          categoryKey: catKeyById.get(p.categoryId) ?? p.categoryId,
+          name: p.name,
+          description: p.description ?? "",
+          pricingMode: mode,
+          unitLabel: p.unitLabel || "serving",
+          basePrice: baseVal,
+          catererPrice: catVal,
+          isAvailable: p.isAvailable,
+          flavours: (p.flavours ?? []).map((f) => ({
+            key: f.id,
+            name: f.name,
+            priceModifier: f.priceModifier ?? "0.00",
+            isAvailable: f.isAvailable !== false,
+          })),
+        };
+      });
 
       setCategories(nextCats);
       setProducts(nextProds);
@@ -239,6 +247,7 @@ export function PriceListEditor({ role }: { role: "administrator" | "staff" }) {
         categoryKey: newKey,
         name: "New Item",
         description: "",
+        pricingMode: "per_serving",
         unitLabel: "serving",
         basePrice: "0.00",
         catererPrice: "0.00",
@@ -269,6 +278,7 @@ export function PriceListEditor({ role }: { role: "administrator" | "staff" }) {
         categoryKey,
         name: "New Item",
         description: "",
+        pricingMode: "per_serving",
         unitLabel: "serving",
         basePrice: "0.00",
         catererPrice: "0.00",
@@ -392,6 +402,7 @@ export function PriceListEditor({ role }: { role: "administrator" | "staff" }) {
               description: p.description || null,
               unitLabel: p.unitLabel || "serving",
               rate: getSelectedRate(p),
+              pricingMode: p.pricingMode,
               flavours: p.flavours.filter((f) => f.isAvailable).map((f) => ({ name: f.name, isAvailable: true })),
             })),
         }))
@@ -583,9 +594,7 @@ export function PriceListEditor({ role }: { role: "administrator" | "staff" }) {
             <BrandMark proprietorName="S. Ganesan" tagline="Treats for Every Celebration" />
           </div>
           <div className="rt-ple-hero-right">
-            <span className="rt-ple-tier-badge">
-              {rateType === "caterer" ? "CATERER PRICE LIST" : "CLIENT PRICE LIST"}
-            </span>
+            <span className="rt-ple-tier-badge">PRICE LIST</span>
             <input
               className="rt-ple-title-input"
               value={title}
@@ -887,17 +896,17 @@ export function PriceListEditor({ role }: { role: "administrator" | "staff" }) {
                                 <td style={{ textAlign: "right" }}>
                                   <input
                                     className="rt-ple-cell-input is-price"
-                                    type="number"
-                                    min="0"
-                                    step="0.01"
+                                    type="text"
+                                    inputMode="decimal"
+                                    placeholder="Rate or -"
                                     value={getSelectedRate(prod)}
                                     onChange={(e) => updateProductRate(prod.key, e.target.value)}
                                     aria-label="Price"
                                   />
                                   <div className="rt-ple-other-rate">
                                     {rateType === "client"
-                                      ? `Caterer: ${formatCurrency(prod.catererPrice)}`
-                                      : `Client: ${formatCurrency(prod.basePrice)}`}
+                                      ? `Caterer: ${/^\d+(?:\.\d+)?$/.test(prod.catererPrice.trim()) ? formatCurrency(prod.catererPrice) : prod.catererPrice}`
+                                      : `Client: ${/^\d+(?:\.\d+)?$/.test(prod.basePrice.trim()) ? formatCurrency(prod.basePrice) : prod.basePrice}`}
                                   </div>
                                 </td>
                               </tr>
@@ -942,13 +951,13 @@ export function PriceListEditor({ role }: { role: "administrator" | "staff" }) {
                               </label>
                               <label className="form-field">
                                 <span className="field-label">
-                                  {rateType === "client" ? "Client Price (₹)" : "Caterer Price (₹)"}
+                                  Price (₹ or custom)
                                 </span>
                                 <input
                                   className="field"
-                                  type="number"
-                                  min="0"
-                                  step="0.01"
+                                  type="text"
+                                  inputMode="decimal"
+                                  placeholder="Amount, -, or Custom Quote"
                                   value={getSelectedRate(prod)}
                                   onChange={(e) => updateProductRate(prod.key, e.target.value)}
                                   style={{ fontWeight: 700, color: "#550F1E" }}

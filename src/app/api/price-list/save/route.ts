@@ -127,9 +127,11 @@ export async function POST(request: Request) {
           throw new Error(`Product "${name}" is missing a valid category`);
         }
 
-        const formattedRate = formatPaiseToDecimal(
-          parsePaise(prod.rate ?? 0, `Rate for ${name}`, { minPaise: 0n }),
-        );
+        const rawRateStr = prod.rate !== undefined && prod.rate !== null ? String(prod.rate).trim() : "0";
+        const isNumericRate = /^\d+(?:\.\d{1,2})?$/.test(rawRateStr);
+        const formattedRate = isNumericRate
+          ? formatPaiseToDecimal(parsePaise(rawRateStr, `Rate for ${name}`, { minPaise: 0n }))
+          : "0.00";
 
         const id = typeof prod.id === "string" && UUID_RE.test(prod.id) ? prod.id : null;
         let savedProductId: string;
