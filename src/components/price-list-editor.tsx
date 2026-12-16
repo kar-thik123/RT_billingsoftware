@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { BrandMark } from "@/components/brand-mark";
 import { Icon } from "@/components/icons";
 import { formatCurrency } from "@/lib/format";
@@ -83,10 +83,37 @@ function makeKey(prefix: string) {
   return `${prefix}-${Math.random().toString(36).slice(2, 10)}`;
 }
 
+function numericSortKey(rate: string, pricingMode: string): number | null {
+  const raw = rate.trim();
+  if (!raw || !/^-?\d+(?:\.\d+)?$/.test(raw)) return null;
+  const num = Number(raw);
+  if (!Number.isFinite(num)) return null;
+  if (pricingMode === "custom" && num === 0) return null;
+  return num;
+}
+
+function sortProductsByTierAscending(list: EditableProduct[], tier: RateType): EditableProduct[] {
+  return [...list].sort((a, b) => {
+    const aRate = tier === "caterer" ? a.catererPrice : a.basePrice;
+    const bRate = tier === "caterer" ? b.catererPrice : b.basePrice;
+    const aNum = numericSortKey(aRate, a.pricingMode);
+    const bNum = numericSortKey(bRate, b.pricingMode);
+    if (aNum === null && bNum === null) return a.name.localeCompare(b.name);
+    if (aNum === null) return 1;
+    if (bNum === null) return -1;
+    if (aNum !== bNum) return aNum - bNum;
+    return a.name.localeCompare(b.name);
+  });
+}
+
 export function PriceListEditor({ role }: { role: "administrator" | "staff" }) {
   const isAdmin = role === "administrator";
 
   const [rateType, setRateType] = useState<RateType>("client");
+  const rateTypeRef = useRef<RateType>("client");
+  useEffect(() => {
+    rateTypeRef.current = rateType;
+  }, [rateType]);
   const [title, setTitle] = useState("Royal Treats — Event Price List");
   const [subtitle, setSubtitle] = useState("");
   const [clientName, setClientName] = useState("");
@@ -163,7 +190,7 @@ export function PriceListEditor({ role }: { role: "administrator" | "staff" }) {
       });
 
       setCategories(nextCats);
-      setProducts(nextProds);
+      setProducts(sortProductsByTierAscending(nextProds, rateTypeRef.current));
       setDirty(false);
     } catch (err) {
       setToast({ message: err instanceof Error ? err.message : "Unable to load catalogue", error: true });
@@ -525,14 +552,20 @@ export function PriceListEditor({ role }: { role: "administrator" | "staff" }) {
           <button
             type="button"
             className={`button button-small ${rateType === "client" ? "button-primary" : "button-secondary"}`}
-            onClick={() => setRateType("client")}
+            onClick={() => {
+              setRateType("client");
+              setProducts((prev) => sortProductsByTierAscending(prev, "client"));
+            }}
           >
             Client Rate
           </button>
           <button
             type="button"
             className={`button button-small ${rateType === "caterer" ? "button-primary" : "button-secondary"}`}
-            onClick={() => setRateType("caterer")}
+            onClick={() => {
+              setRateType("caterer");
+              setProducts((prev) => sortProductsByTierAscending(prev, "caterer"));
+            }}
           >
             Caterer Rate
           </button>
@@ -577,6 +610,14 @@ export function PriceListEditor({ role }: { role: "administrator" | "staff" }) {
           </label>
         </div>
         <div className="toolbar-right">
+          <button
+            type="button"
+            className="button button-quiet button-small"
+            onClick={() => setProducts((prev) => sortProductsByTierAscending(prev, rateType))}
+            title="Sort items inside every category from lowest price to highest (text/symbols last)"
+          >
+            Sort price ↑
+          </button>
           <button type="button" className="button button-quiet button-small" onClick={resetDocumentFields}>
             Clear client details
           </button>

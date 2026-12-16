@@ -49,6 +49,31 @@ function asStr(val: unknown): string {
   return typeof val === "string" ? val.trim() : "";
 }
 
+function numericRateSortValue(rate: string | number, pricingMode?: string | null): number | null {
+  if (typeof rate === "string") {
+    const raw = rate.trim();
+    if (!raw || !/^-?\d+(?:\.\d+)?$/.test(raw)) return null;
+  }
+  const num = Number(rate);
+  if (!Number.isFinite(num)) return null;
+  if (pricingMode === "custom" && num === 0) return null;
+  return num;
+}
+
+export function sortPriceListItemsAscending<T extends { rate: string | number; pricingMode?: string | null; name?: string }>(
+  items: T[],
+): T[] {
+  return [...items].sort((a, b) => {
+    const aNum = numericRateSortValue(a.rate, a.pricingMode);
+    const bNum = numericRateSortValue(b.rate, b.pricingMode);
+    if (aNum === null && bNum === null) return (a.name ?? "").localeCompare(b.name ?? "");
+    if (aNum === null) return 1;
+    if (bNum === null) return -1;
+    if (aNum !== bNum) return aNum - bNum;
+    return (a.name ?? "").localeCompare(b.name ?? "");
+  });
+}
+
 function formatInr(value: string | number, pricingMode?: string | null): string {
   if (typeof value === "string") {
     const raw = value.trim();
@@ -316,8 +341,9 @@ export function renderPriceListPdf(data: PriceListPdfData): Promise<Buffer> {
       const cat = data.categories[cIdx];
       if (!cat.items.length) continue;
 
+      const sortedItems = sortPriceListItemsAscending(cat.items);
       const numberedName = /^\d+[A-Za-z]?\./.test(cat.name) ? cat.name : `${cIdx + 1}. ${cat.name}`;
-      const firstMeasured = measureRow(cat.items[0]);
+      const firstMeasured = measureRow(sortedItems[0]);
       const catDescH = cat.description
         ? pdf.font("Helvetica-Oblique").fontSize(8.2).heightOfString(cat.description, { width: width - 8 }) + 7
         : 4;
@@ -331,7 +357,7 @@ export function renderPriceListPdf(data: PriceListPdfData): Promise<Buffer> {
       drawCategoryBanner(numberedName, cat.description, false);
       drawTableHeader();
 
-      cat.items.forEach((item, idx) => {
+      sortedItems.forEach((item, idx) => {
         const { detailText, unitText, priceText, rowH } = measureRow(item);
 
         if (y + rowH > pageBottomLimit) {
